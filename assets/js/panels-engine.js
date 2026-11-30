@@ -286,7 +286,7 @@
     },
     languages: {
       id: 'languages',
-      note: 'Language families and archive-named rancher\u00edas over the pre-1850 shoreline, as the Native California map documents them.',
+      note: 'The Native nations across every period: language-family homelands, archive-named rancher\u00edas, and Native resistance, diplomacy and land claims from 1769 on, over the pre-1850 shoreline.',
       phase2: '',
       files: [{ f: '../data/native-california.json' }]
     }

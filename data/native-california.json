@@ -1,11 +1,11 @@
 {
  "id": "native-california",
  "title": "Native California",
- "subtitle": "Territories of the nations of California at contact, after the Handbook of North American Indians; with the rancherías the colonial archive names",
- "abstract": "The nations whose country the other maps on this site cross, with territory boundaries following the standard scholarly map: the Handbook of North American Indians, digitized by the University of Redlands. Most territories follow vol. 8, California (1978); the Colorado River and desert peoples follow vol. 10, Southwest (1983), and the Great Basin peoples vol. 11 (1986), as each polygon's own citation records. A note on the lines: they are the best available reconstruction, not exact borders. Territories interlocked, shifted over time, and are drawn differently by different scholars and by the nations themselves. Language-family colors follow the Handbook's groupings; the larger groupings (Hokan, Penutian) are conventional and linguists treat them as unproven. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index for named individuals and communities in this site's sources. A toggleable Subgroups layer adds the prominent regional communities and languages within the larger nations; these are labels at approximate centers, not bounded territories. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
+ "subtitle": "The Native nations of California across every period: their homelands, the rancherías the colonial archive names, and their resistance, diplomacy and claims to land from 1769 onward. These are living nations.",
+ "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The American period, with its violence, the unratified treaties of 1851–52 and the land claims that followed, is not yet mapped here from checked sources; it is the next part of this map to be built. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
  "date_range": [
   1769,
-  1848
+  1846
  ],
  "center": [
   37.3,
@@ -15,6 +15,11 @@
  "cite_key": "native",
  "last_updated": "2026-10-16",
  "layers": [
+  {
+   "id": "through-time",
+   "label": "Native history through time, 1769–1846",
+   "color": "#7a2e5a"
+  },
   {
    "id": "penutian",
    "label": "Penutian-family peoples (conventional)",
@@ -21714,6 +21719,1086 @@
    "tags": [],
    "notes": "⚠ CONJECTURAL. The document gives no location; the pin sits in the San Joaquín interior, where San Francisco-district pursuits of runaways usually went. Read at the leaf 2026-11-25 (Savage p. 66, scan n65): an earlier version made this a Monterey matter and had the corporal reprimanded; the letter is to the San Francisco commandant who sent the party.",
    "symbol": "rancheria"
+  },
+  {
+   "id": "time-reg-1-battle-at-san-diego-mission",
+   "register_no": null,
+   "name": "Attack on the Spanish camp at San Diego, 1769",
+   "date": {
+    "iso": "1769-08",
+    "display": "August 1769",
+    "confidence": "month"
+   },
+   "coords": [
+    32.7534,
+    -117.1962
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "In August 1769 the Native people of the San Diego country, Kumeyaay country on this map's territory layer, attacked the Spanish camp at Cosoy: the first armed clash in Alta California. Three of the attackers were killed.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (reg-1-battle-at-san-diego-mission); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. I (1542–1800) (San Francisco: History Company, 1886), 137–39 · the attack of 15 August 1769 on the camp/mission at Cosoy.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "San Diego, Libro de Misión, MS., 65 (mission register; Bancroft's manuscript authority for the identity of the man killed).",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Francisco Palóu, Relación histórica de la vida... de Junípero Serra (Mexico, 1787), 84 · reports earlier assaults, 12–13 Aug. 1769.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "NO Archives of California record attests this engagement. [null result, recorded deliberately]",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Contact, 1769–1780"
+   ],
+   "symbol": "swords",
+   "notes": "Period: Contact, 1769–1780. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-reg-2-destruction-of-san-diego-mission",
+   "register_no": null,
+   "name": "The San Diego rising, 1775",
+   "date": {
+    "iso": "1775-11-05",
+    "display": "November 5, 1775",
+    "confidence": "exact"
+   },
+   "coords": [
+    32.757,
+    -117.191
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "On 5 November 1775, 800 to 1,000 people from nine or more rancherías of the San Diego country attacked Mission San Diego, with a second strike planned against the presidio; Fr. Jayme was killed.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (reg-2-destruction-of-san-diego-mission); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Tte. José Francisco de Ortega to Tte.-Col. Juan Bautista de Anza, San Diego, 30 Nov. 1775, 'Expediente de investigación' on the burning of Mission San Diego and the death of Fr. Luis Jayme (certified copy by Capt. Fernando de Rivera y Moncada) · Prov. St. Pap., Benicia Mil. (C-A 15), orig. pp.1–7 / Savage pp.2–9, scan n2–n8, Doc 1.",
+     "ca_record": "ca15-d1",
+     "ia_leaf_url": "https://archive.org/details/168035972_79_17_2/page/n1"
+    },
+    {
+     "citation": "Comandante Fernando de Rivera y Moncada and Sgt. Mariano Carrillo, expediente on an Indian conspiracy which uncovered the confessions to the Nov. 1775 revolt, San Diego, 10 Aug.–4 Sept. 1776 · Prov. St. Pap. (C-A 1), tomo i. 221–232 / Savage pp.526–539, scan n223–n234, Doc 100.",
+     "ca_record": "ca1-d100",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_3_2/page/n223"
+    },
+    {
+     "citation": "Capt. Fernando de Rivera y Moncada, interrogation of the imprisoned leaders of the San Diego revolt, San Diego, 31 May–18 June 1776 · Prov. St. Pap., Benicia Mil. (C-A 15), orig. pp.327–343 / Savage pp.24–25, scan n23–n24, Doc 28.",
+     "ca_record": "ca15-d28",
+     "ia_leaf_url": "https://archive.org/details/168035972_79_17_2/page/n23"
+    },
+    {
+     "citation": "Tte. José Francisco de Ortega, interrogation of 'el indio Carlos', capitán of the mission ranchería and principal ringleader of the 5 Nov. 1775 revolt, declarations of 11, 13 and 15 Apr. 1776 · Prov. St. Pap., Benicia Mil. (C-A 15), orig. pp.294–327 / Savage p.24, scan n23, Doc 27.",
+     "ca_record": "ca15-d27",
+     "ia_leaf_url": "https://archive.org/details/168035972_79_17_2/page/n23"
+    },
+    {
+     "citation": "Fr. Vicente Fuster, Registro de Defunciones / San Diego, Libro de Misión, MS., 74–75 (eyewitness burial entries for Fr. Luis Jayme, the blacksmith Arroyo and the carpenter Urselino).",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, I:249–54 ('Destruction of San Diego').",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Contact, 1769–1780"
+   ],
+   "symbol": "flame",
+   "notes": "Period: Contact, 1769–1780. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-reg-5½-yuma-revolt-colorado-river-massacre",
+   "register_no": null,
+   "name": "The Quechan victory on the Colorado, 1781",
+   "date": {
+    "iso": "1781",
+    "display": "July 17–18, 1781",
+    "confidence": "range"
+   },
+   "coords": [
+    32.726,
+    -114.6293
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "On 17–18 July 1781 the Quechan (Yuma) destroyed the two mission-pueblos planted at their crossing of the Colorado, killing at least 46, four friars among them, and closing the overland road from Sonora for some forty years.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (reg-5½-yuma-revolt-colorado-river-massacre); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Deposition of José Reyes Pacheco, soldier of the Presidio del Altar, survivor from San Pedro y San Pablo de Bicuñer (the leaf gives no age; the catalogue's 22 is the next deponent's), taken at Sonoitac (Sonoyta), 31 Oct. 1781 · Prov. St. Pap. (C-A 2), tomo iii. 319–321 / Savage pp.320–322, scan n323–n325, Doc 170.",
+     "ca_record": "ca2-d170",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_4_2/page/n323"
+    },
+    {
+     "citation": "Deposition of Pedro Solares, soldier, survivor from La Purísima Concepción, taken at Sonoitac (Sonoyta), 31 Oct. 1781 · Prov. St. Pap. (C-A 2), tomo iii. 321–323 / Savage pp.322–324, scan n325–n327, Doc 171.",
+     "ca_record": "ca2-d171",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_4_2/page/n324"
+    },
+    {
+     "citation": "Deposition of Miguel Antonio Romero, soldier of the Presidio de San Carlos de Buenavista, survivor from San Pedro y San Pablo, taken at Sonoitac, 31 Oct. 1781 · Prov. St. Pap. (C-A 2), tomo iii. 322–324 / Savage pp.323–325, scan n326–n328, Doc 172.",
+     "ca_record": "ca2-d172",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_4_2/page/n326"
+    },
+    {
+     "citation": "Deposition of Matías de Castro, settler (poblador) of La Purísima Concepción, aged 46, taken at Sonoitac, 31 Oct. 1781 · Prov. St. Pap. (C-A 2), tomo iii. 324–326 / Savage pp.325–327, scan n328–n330, Doc 173.",
+     "ca_record": "ca2-d173",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_4_2/page/n328"
+    },
+    {
+     "citation": "Deposition of Juan José Mirandes, carpenter and settler of San Pedro y San Pablo, aged 33, taken at Sonoitac, 31 Oct. 1781 · Prov. St. Pap. (C-A 2), tomo iii. 327–328 / Savage pp.328–329, scan n331–n332, Doc 174.",
+     "ca_record": "ca2-d174",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_4_2/page/n331"
+    },
+    {
+     "citation": "Deposition of José Ygnacio de Bengochea, Jalchedún Indian raised at the Presidio del Altar, aged 20, survivor from San Pedro y San Pablo, taken at Sonoitac, 31 Oct. 1781 · Prov. St. Pap. (C-A 2), tomo iii. 329–330 / Savage pp.330–331, scan n333–n334, Doc 175.",
+     "ca_record": "ca2-d175",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_4_2/page/n333"
+    },
+    {
+     "citation": "Deposition of José Urrea, salaried Indian interpreter raised by Bernardo de Urrea, survivor from San Pedro y San Pablo, taken at Sonoitac, 31 Oct. 1781, with Neve's order forwarding the testimony to Croix · Prov. St. Pap. (C-A 2), tomo iii. 330–331 / Savage pp.331–332, scan n334–n335, Doc 176.",
+     "ca_record": "ca2-d176",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_4_2/page/n334"
+    },
+    {
+     "citation": "Gov. Felipe de Neve to the Comandante General (per Velázquez), narrative of the Yuma massacre, 1781 · Provincial Records (C-A 22), tomo ii. 294+ / Savage pp.294–296, scan n294–n296, Doc 2027.",
+     "ca_record": "ca22-d2027",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_4_2/page/n294"
+    },
+    {
+     "citation": "Gov. Felipe de Neve to the Comandante General, 'Antecedentes de una mortandad' · the causes of the Yuma revolt, San Gabriel, 18 Nov. 1781 · Provincial Records (C-A 22), tomo ii. 213–216 / Savage pp.286–288, scan n286–n288, Doc 2024.",
+     "ca_record": "ca22-d2024",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_4_2/page/n287"
+    },
+    {
+     "citation": "Comandante General Teodoro de Croix to Gov. Felipe de Neve, Arizpe, 2 Oct. 1781 · Prov. St. Pap. (C-A 2), orig. pp.533–535 / Savage pp.285–286, scan n288–n289, Doc 159.",
+     "ca_record": "ca2-d159",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_4_2/page/n288"
+    },
+    {
+     "citation": "Alférez Cayetano Limón's expedition to the Colorado, report to the Governor, San Gabriel, Sept. 1781 (the leaf heading reads 'Sbre'; catalogued as Dec.; it records no ransom of captives, which was Fages's) · Prov. St. Pap., Benicia Mil. (C-A 15), orig. pp.115–116 / Savage p.76, scan n77, Doc 97.",
+     "ca_record": "ca15-d97",
+     "ia_leaf_url": "https://archive.org/details/168035972_79_17_2/page/n77"
+    },
+    {
+     "citation": "Juan Domingo Arricivita, Crónica seráfica y apostólica del Colegio de Propaganda Fide de la Santa Cruz de Querétaro, segunda parte (Mexico, 1792).",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, I, ch. XVII ('Pueblo-Missions on the Rio Colorado, 1780-1782'), pp. 353-371 · the Colorado River establishments and their destruction.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Contact, 1769–1780"
+   ],
+   "symbol": "swords",
+   "notes": "Period: Contact, 1769–1780. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-toypurina-s-revolt-at-san-gabriel",
+   "register_no": null,
+   "name": "Toypurina and the San Gabriel plot, 1785",
+   "date": {
+    "iso": "1785-10-25",
+    "display": "October 25, 1785",
+    "confidence": "exact"
+   },
+   "coords": [
+    34.1,
+    -118.11
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "Toypurina, a Tongva woman, organized several villages with the neophyte alcalde Nicolás José in a plan against Mission San Gabriel; the escort corporal broke up the gathering before any weapons were used.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (toypurina-s-revolt-at-san-gabriel); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Gov. Pedro Fages to the Comandante General, San Gabriel, 30 Dec. 1785 (4 docs), with the continuation of 5 Jan. 1786 · Provincial Records (C-A 22), tomo ii, ff.131–133 (orig. pp.521–526, the San Gabriel entries at orig. pp.528–531) / Savage pp.348–351, scan n349–n351, Doc 2042.",
+     "ca_record": "ca22-d2042",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_4_2/page/n349"
+    },
+    {
+     "citation": "Gov. Pedro Fages to Tte. José de Zúñiga, 22 Nov. 1785, ordering the Indian justicias of San Gabriel deposed, the ringleaders arrested and 15–20 lashes given to the rebellious · Provincial Records (C-A 23), tomo iii, orig. p.637 / Savage p.261, scan n262, Doc 685.",
+     "ca_record": "ca23-d685",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_5_2/page/n262",
+     "link_note": "link probable, not confirmed by the record itself"
+    },
+    {
+     "citation": "Gov. Pedro Fages to the Comandante General, Santa Bárbara / Monterey, 1786, on Sgt. Ignacio Olivera having punished two San Gabriel rebels without authority · Provincial Records (C-A 22), tomo ii, orig. pp.540–544 / Savage pp.352–355, scan n352–n355, Doc 2043.",
+     "ca_record": "ca22-d2043",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_4_2/page/n353"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, I:460 and n.21 · 'In October 1785 the neophytes and gentiles were tempted by a woman, so at least said the men, into a plan to attack the mission and kill the friars... Two years later came General Ugarte's order condemning one native, Nicolás, to six years of work at the presidio followed by exile to a distant mission. The woman was sent into perpetual exile.'",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Rose Marie Beebe and Robert M. Senkewicz, Lands of Promise and Despair: Chronicles of Early California, 1535–1846, 247–49.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Comandante General Jacobo Ugarte y Loyola to Gov. Pedro Fages, 14 Dec. 1787, sentencing the conspirators · Archivo del Arzobispado / Archives of Santa Bárbara, MS., vi. 110–17.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Hugo Reid, letters on the Indians of Los Angeles County, Los Angeles Star, February–July 1852 (22 letters).",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Spanish missions and presidios, 1781–1821"
+   ],
+   "symbol": "scroll",
+   "notes": "Period: Spanish missions and presidios, 1781–1821. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-coast-miwok-intelligence-to-sal",
+   "register_no": null,
+   "name": "A Native informant on foreign ships, 1792",
+   "date": {
+    "iso": "1792-10-08",
+    "display": "October 8, 1792",
+    "confidence": "exact"
+   },
+   "coords": [
+    37.79,
+    -122.457
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "A man 'de las Islas' came to the San Francisco presidio and told the commandant that two ships had lain at Bodega for four moons, taking water and wood, killing deer and asking the Indians for cattle: Native knowledge of the coast reaching the presidio ahead of the official channel.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Bay Area Imperial Frontier map (coast-miwok-intelligence-to-sal); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "St. Pap., Sac. (BANC MSS C-A 55), tomos VI-IX, orig. p. i. 296 / Savage pp. 67-68 / scan n66-n67, Doc 124. Hermenegildo Sal, San Francisco, 8 October 1792, «Buques ingleses en Bodega». Savage prints Sal's first-person report inside quotation marks; leaf re-read at full resolution.",
+     "ca_record": "ca55-d124",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_81_17/page/n66"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Spanish missions and presidios, 1781–1821"
+   ],
+   "symbol": "scroll",
+   "notes": "Period: Spanish missions and presidios, 1781–1821. Summary written for this map from the checked Bay Area Imperial Frontier point; see that point for the full account."
+  },
+  {
+   "id": "time-reg-50-indian-killed-at-monterey-presidio",
+   "register_no": null,
+   "name": "Choychí at the Monterey presidio, 1797",
+   "date": {
+    "iso": "1797-02-23",
+    "display": "February 23, 1797 (afternoon)",
+    "confidence": "exact"
+   },
+   "coords": [
+    36.6,
+    -121.895
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "Choychí, a man from near San Luis Obispo held twenty-two days in the Monterey guardhouse, seized a musket and was killed.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (reg-50-indian-killed-at-monterey-presidio); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Prov. St. Pap. (C-A 9), tomo xvi, orig. pp. 796-820 / scan n217-n219, Doc 365. Sal to Borica, Monterey, 28 Feb. 1797, with witness depositions.",
+     "ca_record": "ca9-d365",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_79_11/page/n217"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Spanish missions and presidios, 1781–1821"
+   ],
+   "symbol": "swords",
+   "notes": "Period: Spanish missions and presidios, 1781–1821. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-reg-21-battle-of-suisun",
+   "register_no": null,
+   "name": "The Suisun stand at Carquinez, 1810",
+   "date": {
+    "iso": "1810-05-22",
+    "display": "May 22, 1810",
+    "confidence": "exact"
+   },
+   "coords": [
+    38.27,
+    -122.13
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "The Suisun (southern Patwin) fought Moraga's troops after they crossed the strait; survivors in the last houses chose to die in the flames rather than surrender.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (reg-21-battle-of-suisun); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Prov. Rec. (BANC MSS C-A 25), tomo ix, orig. pp. 367-71 [= Bancroft's ix. 122-3, hand folio] / Savage pp. 371-372, scan leaves n374-n375, Doc 686. Arrillaga to the Viceroy, 28 June 1810, 'Sobre encuentro y campaña con gentiles'. The leaf gives neither the date of the action nor a troop count.",
+     "ca_record": "ca25-d686",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_7_2/page/n374"
+    },
+    {
+     "citation": "Prov. St. Pap. (BANC MSS C-A 12), tomo xix, orig. pp. 1016-1019 / Savage p. 313 [Bancroft cites xix. 314], scan leaf n319, Doc 395. Viceroy Venegas to the Governor, México, 12 November 1811: transmits the royal order rewarding the action of 22 May 1810.",
+     "ca_record": "ca12-d395",
+     "ia_leaf_url": "https://archive.org/details/168036075_79_14/page/n319"
+    },
+    {
+     "citation": "Prov. Rec. (BANC MSS C-A 26), tomo xi, orig. pp. 723-24 / Savage pp. 223-24 [= Bancroft's xi. 222-3], scan leaves n223-n224, Doc 831. Governor to the commandant [Estudillo], La Soledad, 26 June 1812: transmits the viceroy's note of 12 November 1811 on Moraga's 'gloriosa acción' of 22 May 1810.",
+     "ca_record": "ca26-d831",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_8_2/page/n223"
+    },
+    {
+     "citation": "Prov. Rec. (BANC MSS C-A 26), tomo xi, orig. p. 593 / Savage B-593, scan leaf n447, Doc 1218. Arrillaga to the Comandante de San Francisco, Monterey, 16 June 1812: the real decreto granting Moraga the grade of Teniente de Caballería (⚠ this entry dates the action 20 May, not 22 May).",
+     "ca_record": "ca26-d1218",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_8_2/page/n447"
+    },
+    {
+     "citation": "Prov. Rec. (BANC MSS C-A 26), tomo xi, orig. pp. 363-66 / Savage B-363-366, scan leaf n432, Doc 1203. Arrillaga to the Comandante de San Francisco, Monterey, 5 May / 5 June 1810: among the register items, 'salida del Alférez Gabriel Moraga con 17 hombres a aprehender la ranchería de [Suymaya]'. The leaf reads 'Suyusuyu' (a florid hand), not clearly Suymaya; ca25-d686 names it 'Sespesuyu'.",
+     "ca_record": "ca26-d1203",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_8_2/page/n432",
+     "link_note": "link probable, not confirmed by the record itself"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. ii, 1801-1824 (1885), 91-92 and n.24.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Mariano Guadalupe Vallejo, Recuerdos Históricos y Personales tocantes á la Alta California, MS. (Bancroft Library dictation; Bancroft short-titles it 'Vallejo, Hist. Cal., MS.'), i. 151-55. NOT part of the Archives of California series.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Juan Bautista Alvarado, Historia de California, MS. (Bancroft Library dictation), i. 69-70. NOT part of the Archives of California series.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Spanish missions and presidios, 1781–1821"
+   ],
+   "symbol": "swords",
+   "notes": "Period: Spanish missions and presidios, 1781–1821. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-suispaques-evade-cabo-ortega",
+   "register_no": null,
+   "name": "Capitán Quipaquix, 1811–12",
+   "date": {
+    "iso": "1811",
+    "display": "1811",
+    "confidence": "year"
+   },
+   "coords": [
+    34.62,
+    -119.9
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "The Santa Bárbara-district ranchería of Quipaquix evaded a corporal's pursuit in 1811; in 1812 its captain himself asked for troops to take back fugitive neophytes held there.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Bay Area Imperial Frontier map (suispaques-evade-cabo-ortega); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Prov. Rec. (BANC MSS C-A 26), tomo xi, orig. p. 63 / Savage p. 16 / scan n15, Doc 53. Arrillaga, Soledad, 2 October 1811, approving the despatch of Cabo Juan Ortega in pursuit of the gentiles of the ranchería of Quipaquix (Savage: «Ranch.a de Quipaquix»), to the Comandante of Santa Bárbara.",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_8_2/page/n15",
+     "ca_record": "ca26-d53"
+    },
+    {
+     "citation": "Prov. Rec. (C-A 26), tomo xi, orig. pp. 64-66 / Savage p. 17 / scan n16, Doc 56. Arrillaga, Soledad, 31 October 1811: Cabo Ortega returned without having taken the gentile «Quipaquix».",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_8_2/page/n16",
+     "ca_record": "ca26-d56"
+    },
+    {
+     "citation": "Prov. Rec. (C-A 26), tomo xi, orig. pp. 67-68 / Savage p. 17 / scan n16: Arrillaga, Monterey, 29 April 1812, «Quedar enterado de q.e Cap.n Quipaquix solicitó tropa p.a conducir neófitos fugitivos q.e se hallan en su Ranch.a».",
+     "ca_record": "ca26-d59",
+     "ia_leaf_url": "https://archive.org/details/168036074_80_8_2/page/n16"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Spanish missions and presidios, 1781–1821"
+   ],
+   "symbol": "rancheria",
+   "notes": "Period: Spanish missions and presidios, 1781–1821. Summary written for this map from the checked Bay Area Imperial Frontier point; see that point for the full account."
+  },
+  {
+   "id": "time-chumash-revolt-santa-ines",
+   "register_no": null,
+   "name": "The Chumash revolt, 1824",
+   "date": {
+    "iso": "1824-02-21",
+    "display": "February 21, 1824",
+    "confidence": "exact"
+   },
+   "coords": [
+    34.6135,
+    -120.07
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "On 21 February 1824, after the flogging of a neophyte, the Chumash of Santa Inés attacked the soldiers and set fire to much of the mission; the rising spread the same day to La Purísima and then to Santa Bárbara.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (chumash-revolt-santa-ines); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. II: 1801-1824 (San Francisco: History Company, 1886), 527-36.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Rose Marie Beebe and Robert M. Senkewicz, eds., Lands of Promise and Despair: Chronicles of Early California, 1535-1846 (Santa Clara/Berkeley, 2001), 323-65 (Rafael González narrative).",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Antonio Ripoll, 'Levantamiento de Indios en Santa Bárbara, 1824,' MS (Bancroft Library) · Ripoll's report of 5 May 1824 to Fr. Sarría.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Departmental Records (BANC MSS C-A 46), tomo I, orig. pp. 148-150 / scan n219-n221 (Savage 216-218), Doc 285: Gov. Luis Argüello to the Ministro de Guerra y Marina, Monterey, 21 April 1824 · official report of the revolt.",
+     "ca_record": "ca46-d285",
+     "ia_leaf_url": "https://archive.org/details/168036065_81_8_regular/page/n219"
+    },
+    {
+     "citation": "Departmental Records (BANC MSS C-A 46), tomo I, orig. p. 72 / scan n100 (Savage 101/100), Doc 134: Argüello to Comte. Ramírez, Monterey, 10 March 1824.",
+     "ca_record": "ca46-d134",
+     "ia_leaf_url": "https://archive.org/details/168036065_81_8_regular/page/n100",
+     "link_note": "link probable, not confirmed by the record itself"
+    },
+    {
+     "citation": "Departmental Records (BANC MSS C-A 46), tomo I, orig. pp. 75-76 / scan n105-n106 (Savage 106/105), Doc 140: Argüello to Vallejo, Monterey, 24 March 1824, the 2 a.m. dispatch. Leaf-verified: the copyist heads it only 'Argüello á Vallejo' and gives no forename. Argüello encloses Fr. Blas Ordaz's letter of the 21st and, if Estrada's division 'no hace mayor en esa Mis.n de la Purisima', orders it sent in by San Miguel 'y q.e acaben con esta chusma p.r q.e de lo contrario, nada adelantamos y podremos ser victimas de estos Bárb.s' — with the division, the cañón violento already out of the presidio, and '100 cartuchos de bala rasa y 100 de metralla, q.e en estos dias he mandado hacer'.",
+     "ca_record": "ca46-d140",
+     "ia_leaf_url": "https://archive.org/details/168036065_81_8_regular/page/n105"
+    },
+    {
+     "citation": "Departmental State Papers (BANC MSS C-A 27), tomo I, orig. pp. 112-115, 130-131 / scan n31 (Savage 32), Doc 41: Capt. José Romero to Gov. Argüello, San Gabriel, 17 April 1824.",
+     "ca_record": "ca27-d41",
+     "ia_leaf_url": "https://archive.org/details/168036073_80_9_2/page/n31",
+     "link_note": "link probable, not confirmed by the record itself"
+    },
+    {
+     "citation": "Departmental Records (BANC MSS C-A 46), tomo I, orig. p. 75 / scan n105, Doc 141: Argüello to Vallejo, Monterey, 21 April 1824 — scattered Purísima and Santa Inés Indians near Mission San Luis, one of San Luis itself named Berano; Vallejo to work with Fr. Luis Martínez for news of their course, and to take the precautions needed 'p.a q.e no haga ning.a desgracia'. On the same leaf as the 2 a.m. dispatch.",
+     "ca_record": "ca46-d141",
+     "ia_leaf_url": "https://archive.org/details/168036065_81_8_regular/page/n105"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "flame",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-reg-114-ibarra-s-punitive-battle-at-santa-isabel-veinte",
+   "register_no": null,
+   "name": "The attack at Santa Isabel, 1826",
+   "date": {
+    "iso": "1826-04-05",
+    "display": "April 5, 1826 (dawn to noon)",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.11,
+    -116.67
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "At dawn on 5 April 1826 more than a hundred Kumeyaay attacked the soldiers' post at Santa Isabel and were driven off after a morning's fighting.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (reg-114-ibarra-s-punitive-battle-at-santa-isabel-veinte); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Juan Ma. Ibarra to the Comandante General, Santa Isabel, 5 Apr. 1826. Dep. St. Pap., Benicia, Pref. y Juzg. (BANC MSS C-A 42), tomo iii, orig. pp. 683-684 / Savage 81-83, scan n312-n314, Doc 914 (Expanded Entry 26).",
+     "ca_record": "ca42-d914",
+     "ia_leaf_url": "https://archive.org/details/168036068_81_4/page/n312"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. III: 1825-1840 (San Francisco: The History Company, 1886), 109 and n.68.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "San Diego, Libro de Mision, MS., 96 (mission register, Mission San Diego de Alcala), cited in Bancroft, History of California, III:109 n.68.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Kumeyaay",
+    "Cahuilla"
+   ],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "swords",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-estanislao-s-first-revolt-sanchez-defeated",
+   "register_no": null,
+   "name": "Estanislao, 1829",
+   "date": {
+    "iso": "1829",
+    "display": "May 7–8, 1829",
+    "confidence": "range"
+   },
+   "coords": [
+    37.71,
+    -121.12
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "Estanislao, once alcalde of Mission San José, left the mission with Cipriano, challenged the soldiers from the river country now named for him, and in May 1829 turned back Alférez Sánchez's expedition.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (estanislao-s-first-revolt-sanchez-defeated); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "José Sánchez, 'Campaña contra Estanislao y sus Indios sublevados, 1829,' MS (Bancroft Library), dated San José, 10 May 1829.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Fr. Narciso Durán and Fr. José Viader to Comte. Ignacio Martínez, 9 November 1828; Martínez to Echeandía, 20 November 1828 · Archivo del Arzobispado, Santa Bárbara, MS., v. pt. i. 68-70.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Beebe and Senkewicz, eds., Lands of Promise and Despair, 366-412.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Bancroft, History of California, vol. III: 1825-1840 (San Francisco, 1885), 110-12.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "State Papers, Missions and Colonization (BANC MSS C-A 53), tomo II, orig. pp. 37-44 / scan n15-n20 (Savage 16-21), Doc 10: Alférez José Sánchez to Comte. Ignacio Martínez, San José, 10 May 1829 · report of the first expedition against Estanislao. ⚠ Leaf-verified at n15: the copyist's heading reads '1829. Mayo 10 S. José'; 16 May was an error here.",
+     "ca_record": "ca53-d10",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_81_15/page/n15"
+    },
+    {
+     "citation": "Departmental Records (BANC MSS C-A 48), tomo VII, orig. pp. 546-547 / scan n149, Doc 353: Gov. José Mª Echeandía to the Comandante of San Francisco, 8 May 1829 · order for the expedition.",
+     "ca_record": "ca48-d353",
+     "ia_leaf_url": "https://archive.org/details/168036065_81_10/page/n149",
+     "link_note": "link probable, not confirmed by the record itself"
+    },
+    {
+     "citation": "Departmental Records (BANC MSS C-A 48), tomo VII, orig. pp. 606-608 / scan n172, Doc 423: Echeandía to the Comandante of San Francisco, 3 June 1829.",
+     "ca_record": "ca48-d423",
+     "ia_leaf_url": "https://archive.org/details/168036065_81_10/page/n172"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "swords",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-reg-98-san-diego-indian-uprising-conspiracy",
+   "register_no": null,
+   "name": "\"To govern themselves,\" 1833",
+   "date": {
+    "iso": "1833",
+    "display": "1833",
+    "confidence": "year"
+   },
+   "coords": [
+    32.678,
+    -117.24
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "A planned rising against the San Diego presidio and the missions as far as San Gabriel, whose stated aim was 'acabar con los blancos p[ar]a ser independientes, y gobernarse ellos mismos'; the authorities conceded ill treatment as a probable motive.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (reg-98-san-diego-indian-uprising-conspiracy); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Dep. State Papers, Benicia (Military) (C-A 19), tomo LXIX–LXXVII, orig. pp. 314–528 / Savage pp. 370–373, scan n375–n378, Doc 206: sentence in the San Diego Indian-uprising conspiracy, Gen. Jose Figueroa with fiscal Nicolas Gutierrez, Monterey / San Diego, confirmed 22 Nov 1833.",
+     "ca_record": "ca19-d206",
+     "ia_leaf_url": "https://archive.org/details/168035972_80_1_2/page/n375"
+    },
+    {
+     "citation": "Departmental State Papers (C-A 28), tomo III, orig. iii. 348–351 / Savage pp. 117–118, scan n118–n119, Doc 148: Santiago Arguello, Cmdte. Militar of San Diego, to Figueroa reporting the conspiracy, 15 Jun 1833.",
+     "ca_record": "ca28-d148",
+     "ia_leaf_url": "https://archive.org/details/168036073_80_10/page/n118"
+    },
+    {
+     "citation": "Departmental State Papers (C-A 28), tomo III, orig. iii. 373–378 / Savage p. 123, scan n124, Doc 156: Santiago Arguello (San Diego) to Figueroa reporting the capture of Tomas Tajochi, 1 Jul 1833.",
+     "ca_record": "ca28-d156",
+     "ia_leaf_url": "https://archive.org/details/168036073_80_10/page/n124"
+    },
+    {
+     "citation": "Departmental State Papers (C-A 28), tomo III, orig. iii. 273–275 / Savage p. 90, scan n90, Doc 115: Ignacio del Valle, Comisionado at San Gabriel, to Cmdte. Gral. Figueroa transcribing Capt. Portilla's warning of 9 Feb, 10 Feb 1833.",
+     "ca_record": "ca28-d115",
+     "ia_leaf_url": "https://archive.org/details/168036073_80_10/page/n90",
+     "link_note": "link probable, not confirmed by the record itself"
+    },
+    {
+     "citation": "Dep. State Papers, Benicia (Military) (C-A 20), tomo LXXVIII–LXXXVIII, orig. p. 137 / Savage pp. 74–75, scan n73–n74, Doc 66: Figueroa (Monterey) to the Santa Barbara military commander, 22 Jun 1833.",
+     "ca_record": "ca20-d66",
+     "ia_leaf_url": "https://archive.org/details/168035972_80_2_2/page/n73"
+    },
+    {
+     "citation": "Departmental State Papers, Benicia (C-A 42), Prefecturas y Juzgados I–VI, orig. pp. 916–919 / Savage stamp 491 (ink 75), scan n491, Doc 1435: Figueroa to Capt. Pablo de la Portilla, Monterey, 18 Feb 1833. Checked at the leaf: this document does not attest the engagement.",
+     "ca_record": "ca42-d1435",
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. III: 1825–1840 (San Francisco: The History Company, 1885), p. 359 ('Indian Hostilities'), with n. 47.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Archivo del Arzobispado (Santa Barbara), MS., v. pt. i. 74–76, 107–109: the complaints of the San Diego Indian Tomas Tajochi against Santiago Arguello, forwarded by Echeandia, 1833.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "scroll",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-mercado-massacre-san-rafael-1833",
+   "register_no": null,
+   "name": "Toribio and the San Rafael killings, 1833",
+   "date": {
+    "iso": "1833-11-20",
+    "display": "November 20, 1833",
+    "confidence": "exact"
+   },
+   "coords": [
+    37.9735,
+    -122.5312
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "Fifteen gentiles under Toribio who came to talk at Governor Figueroa's encouragement were seized at San Rafael; on 20 November 1833 the padre sent 37 armed neophytes against the strangers, killing twenty-one and capturing twenty men, women and children. Figueroa held that his assurances to them had been violated.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (mercado-massacre-san-rafael-1833); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. III: 1825-1840 (San Francisco: A. L. Bancroft & Co., 1885), 322-324 and note 43.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Dep. St. Pap., Benicia (C-A 39), tomo II (Miscellaneous), orig. pp. 111-112 / Savage 130-131, scan n130-n131, Doc 18 - Jose Figueroa to Asesor Rafael Gomez, Monterey, 5 Dec. 1833, 'Asesinato de Indios'.",
+     "ca_record": "ca39-d18",
+     "ia_leaf_url": "https://archive.org/details/168036071_80_20/page/n130"
+    },
+    {
+     "citation": "Dep. St. Pap. (C-A 28), tomo III, orig. iii.532-533 / Savage 137, scan n138, Doc 179 - M. G. Vallejo, San Rafael, 22 Dec. 1833, to the Padre Ministro of San Rafael: expulsion of mayordomo Jose Molina.",
+     "ca_record": "ca28-d179",
+     "ia_leaf_url": "https://archive.org/details/168036073_80_10/page/n138",
+     "link_note": "link probable, not confirmed by the record itself"
+    },
+    {
+     "citation": "Dep. St. Pap. (C-A 28), tomo III, orig. iii.534-545 / Savage 138, scan n139, Doc 180 - M. G. Vallejo, San Francisco, 1 Jan. 1834, to Figueroa: San Rafael and its neighbourhood pacified.",
+     "ca_record": "ca28-d180",
+     "ia_leaf_url": "https://archive.org/details/168036073_80_10/page/n139"
+    }
+   ],
+   "native_groups": [
+    "Coast Miwok gentiles (rancherías incl. \"Pulia\"[?])"
+   ],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "flame",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-sec-san-rafael",
+   "register_no": null,
+   "name": "Mission stock divided among 343 people, 1834",
+   "date": {
+    "iso": "1834-12-31",
+    "display": "inventoried December 31, 1834",
+    "confidence": "exact"
+   },
+   "coords": [
+    37.9735,
+    -122.5311
+   ],
+   "coord_precision": "exact",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "At San Rafael's secularization, by the governor's order, 343 Indians of the new pueblo shared the mission's rams, ewes, horses and mares.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Secularization map (sec-san-rafael); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "St. Pap., Missions (C-A 51), Doc 117: inventory of the extinguished Mission San Rafael at handover, 1836, with a credits and debits ledger.",
+     "ca_record": "ca51-d117",
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "St. Pap., Missions (C-A 50) Doc 472 (the 1834 inventory).",
+     "ca_record": "ca50-d472",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_81_12/page/n420"
+    },
+    {
+     "citation": "Secularization year per the standard accounts (Krell; cross-checked against CA State Parks / NPS) · year grain.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "house",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Secularization point; see that point for the full account."
+  },
+  {
+   "id": "time-voice-las-flores-1835",
+   "register_no": null,
+   "name": "The free pueblo of Las Flores, 1835",
+   "date": {
+    "iso": "1835-08-22",
+    "display": "1835 (Figueroa's oficio of May 29)",
+    "confidence": "circa"
+   },
+   "coords": [
+    33.29,
+    -117.496
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "The neophytes of San Luis Rey's asistencia at Las Flores became a free Indian pueblo, accepting liberty in exchange for living by their own labor.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Secularization map (voice-las-flores-1835); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Unbound Docs. (C-A 63) Doc 13 (transcribing the 29 May 1835 oficio).",
+     "ca_record": "ca63-d13",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n5"
+    }
+   ],
+   "native_groups": [
+    "Luiseño"
+   ],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "pueblo",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Secularization point; see that point for the full account."
+  },
+  {
+   "id": "time-reg-121-the-jacum-battle-capitanejo-charagui-defeats-the",
+   "register_no": null,
+   "name": "Charagui at Jacum, 1837",
+   "date": {
+    "iso": "1837-05",
+    "display": "May 1837",
+    "confidence": "month"
+   },
+   "coords": [
+    32.617,
+    -116.19
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "At Jacum in 1837 the capitanejo Charagui 'cargó con toda su gente' and forced a column of twenty-five soldiers and fifty Native auxiliaries to withdraw, leaving the field to his people.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (reg-121-the-jacum-battle-capitanejo-charagui-defeats-the); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Dep. St. Pap., Angeles (C-A 37), Official Correspondence, orig. pp. 420-424 / Savage 86-89, scan n87-n90, Doc 188 - Zamorano to the Ayuntamiento, San Diego, 29 May 1837: the Jacum battle and the extermination letter.",
+     "ca_record": "ca37-d188",
+     "ia_leaf_url": "https://archive.org/details/168036072_80_19/page/n87"
+    },
+    {
+     "citation": "Dep. St. Pap., Angeles (C-A 37), Official Correspondence, orig. pp. 433-434 / Savage 92, scan n93, Doc 193 - Alvarado to the Alcalde, Santa Barbara, 3 Aug. 1837: all aid to Capt. Pablo de la Portilla for the pursuit.",
+     "ca_record": "ca37-d193",
+     "ia_leaf_url": "https://archive.org/details/168036072_80_19/page/n93",
+     "link_note": "link probable, not confirmed by the record itself"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "swords",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Military Engagements point; see that point for the full account."
+  },
+  {
+   "id": "time-vis-southern-1839",
+   "register_no": null,
+   "name": "\"Entitled to the land they claim,\" 1839",
+   "date": {
+    "iso": "1839-06-24",
+    "display": "June 24, 1839",
+    "confidence": "exact"
+   },
+   "coords": [
+    34.3083,
+    -118.417
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "The visitador Hartnell found that the San Dieguito Indians 'son acreedores á la tierra que reclaman', and the community of San Juan Capistrano sent its own memorial against its administrator.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Secularization map (vis-southern-1839); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "St. Pap., Missions (BANC MSS C-A 51), Doc 421: Hartnell's southern-visitation report, «Sobre estado en que ha encontrado las misiones desde Sn Diego hasta Sn Fernando inclusive», 24 June 1839, scan n300-n307 / orig. pp. 334-341.",
+     "ca_record": "ca51-d421",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_81_13/page/n300"
+    },
+    {
+     "citation": "Gurcke and Farris (eds.), The Diary and Copybook of William E. P. Hartnell, Visitador General of the Missions of Alta California, 1839-1840 (CMSA / Arthur H. Clark, 2004). Page references for this entry are not yet recorded.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Dep. Rec. (C-A 49), Doc 470: the Visitador Hartnell sets out, 1839.",
+     "ca_record": "ca49-d470",
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Kumeyaay",
+    "Acjachemen",
+    "Tataviam"
+   ],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "scroll",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Secularization point; see that point for the full account."
+  },
+  {
+   "id": "time-rancho-suisun-83",
+   "register_no": null,
+   "name": "Rancho Suisun to Francisco Solano, 1842",
+   "date": {
+    "iso": "1842",
+    "display": "1842",
+    "confidence": "year"
+   },
+   "coords": [
+    38.24176,
+    -122.06587
+   ],
+   "coord_precision": "exact",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "Rancho Suisun was granted on 28 January 1842 by Governor Alvarado to the Patwin/Suisun leader Francisco Solano (Sem-Yeto): one of the few Mexican grants to a Native Californian.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Ranchos map (rancho-suisun-83); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Diseño (Bancroft Land Case Maps)",
+     "url": "../gallery/disenos.html#dise-o-del-rancho-suisun-solano-co-calif--rec78550"
+    },
+    {
+     "citation": "Boundary: NAHC/CNRA California Land Grants (PLSS reconstruction)",
+     "url": null
+    },
+    {
+     "citation": "Hoffman, Reports of Land Cases Determined in the U.S. District Court (1862), Appendix (checked 2026-11-26)",
+     "url": "https://archive.org/details/reportsoflandcas01hoff/page/n460/mode/1up"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "house",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Ranchos point; see that point for the full account."
+  },
+  {
+   "id": "time-rancho-olompali-344",
+   "register_no": null,
+   "name": "Rancho Olompali to Camilo Ynitia, 1843",
+   "date": {
+    "iso": "1843",
+    "display": "1843",
+    "confidence": "year"
+   },
+   "coords": [
+    38.17106,
+    -122.59544
+   ],
+   "coord_precision": "exact",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "Rancho Olompali was granted to the Coast Miwok headman Camilo Ynitia, and his claim was confirmed by the U.S. Land Commission in 1852.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Ranchos map (rancho-olompali-344); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Diseño (Bancroft Land Case Maps)",
+     "url": "../gallery/disenos.html#dise-o-del-rancho-san-pedro-santa-margarita-y-las-gallinas-c--rec78418"
+    },
+    {
+     "citation": "Boundary: NAHC/CNRA California Land Grants (PLSS reconstruction)",
+     "url": null
+    },
+    {
+     "citation": "Hoffman, Reports of Land Cases Determined in the U.S. District Court (1862), Appendix (checked 2026-11-26)",
+     "url": "https://archive.org/details/reportsoflandcas01hoff/page/n469/mode/1up"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "house",
+   "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Ranchos point; see that point for the full account."
   }
  ],
  "symbol_min_zoom": 5,
@@ -21723,6 +22808,31 @@
    "symbol": "rancheria",
    "label": "Ranchería named in the colonial archive",
    "color": "#c0392b"
+  },
+  {
+   "symbol": "flame",
+   "label": "A rising or a killing",
+   "color": "#7a2e5a"
+  },
+  {
+   "symbol": "swords",
+   "label": "Armed resistance or clash",
+   "color": "#7a2e5a"
+  },
+  {
+   "symbol": "scroll",
+   "label": "Diplomacy, testimony or a recorded claim",
+   "color": "#7a2e5a"
+  },
+  {
+   "symbol": "house",
+   "label": "Land held by Native people under Mexican law",
+   "color": "#7a2e5a"
+  },
+  {
+   "symbol": "pueblo",
+   "label": "A free Indian pueblo",
+   "color": "#7a2e5a"
   }
  ]
 }
