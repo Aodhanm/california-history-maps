@@ -2,10 +2,10 @@
  "id": "native-california",
  "title": "Native California",
  "subtitle": "The Native nations of California across every period: their homelands, the rancherías the colonial archive names, and their resistance, diplomacy and claims to land from 1769 onward. These are living nations.",
- "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The American period, with its violence, the unratified treaties of 1851–52 and the land claims that followed, is not yet mapped here from checked sources; it is the next part of this map to be built. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
+ "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to the end of Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The 'Native history under U.S. rule' layer carries the story from the war of 1846 to the Modoc War of 1873: the killings of the Gold Rush, the state's 1850 Indian law and the forced labor it allowed, armed resistance from the Colorado to the Klamath, the eighteen treaties of 1851–52 that the Senate never ratified, and the reservations and removals that followed. Its sources are Bancroft's chapter on Indian affairs (History of California, vii, ch. 18) and the 1899 federal schedule of land cessions by C. C. Royce, each read page by page; Bancroft wrote in the language of his time, and the summaries here say what he records, not how he judged it. The census figures he gives show the scale: about 32,000 Native people counted in 1852, under 18,000 in 1860, and a little over 16,000 in 1880, counts he himself says missed many. Lyon's 1850 report on Clear Lake and the later decades are still to be checked. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
  "date_range": [
   1769,
-  1846
+  1873
  ],
  "center": [
   37.3,
@@ -13,12 +13,17 @@
  ],
  "zoom": 6,
  "cite_key": "native",
- "last_updated": "2026-10-16",
+ "last_updated": "2026-11-30",
  "layers": [
   {
    "id": "through-time",
    "label": "Native history through time, 1769–1846",
    "color": "#7a2e5a"
+  },
+  {
+   "id": "us-period",
+   "label": "Native history under U.S. rule, 1846–1873",
+   "color": "#3d4f7a"
   },
   {
    "id": "penutian",
@@ -22799,6 +22804,1481 @@
    ],
    "symbol": "house",
    "notes": "Period: Mexican California, 1822–1846. Summary written for this map from the checked Ranchos point; see that point for the full account."
+  },
+  {
+   "id": "time-clear-lake-1843",
+   "register_no": null,
+   "name": "Clear Lake massacre, 1843",
+   "date": {
+    "iso": "1843-03-12",
+    "display": "12 March 1843",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.0,
+    -122.8
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "through-time",
+   "summary": "A Mexican expedition under Salvador Vallejo, 70 Californios and 200 Indian auxiliaries, attacked a people on an island in Clear Lake on the night of 12 March 1843 after they refused to give up their weapons; about 170 were killed. Juan Bojorges, who was there, said the aim from the first was to take Indian laborers and servants. The governor ordered an inquiry; its result is not known.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Checked on this site's Military Engagements map (clear-lake-massacre-salvador-vallejo); the sources below are that point's own.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. IV (1840–1845) (San Francisco: History Company, 1886), 362–63 · the expedition, the fight on the island, the 170 dead, Bojorges's and Sandels's accounts, and the inquiry.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Pomo (the Mottiyomi and others named in Vallejo's report)"
+   ],
+   "tags": [
+    "Mexican California, 1822–1846"
+   ],
+   "symbol": "flame",
+   "notes": "Period: Mexican California, 1822–1846. The official report placed the island \"in the ocean near Cape Mendocino\"; Bancroft identifies Clear Lake."
+  },
+  {
+   "id": "us-pauma-1846",
+   "register_no": null,
+   "name": "Killings at Pauma and the reprisal, 1846–47",
+   "date": {
+    "iso": "1846-12",
+    "display": "December 1846 – January 1847",
+    "confidence": "month"
+   },
+   "coords": [
+    33.3064,
+    -116.993
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "In December 1846, during the U.S. war, a band of Cahuillas and former San Luis Rey neophytes killed eleven Californio men who had withdrawn to Pauma rancho to keep out of the fighting. Bancroft names the band as Garra's and says they were urged on by William Marshall, who was later hanged for it. In January a force of allied Indians and Californios under Lugo drew the band into an ambush and killed most of those held responsible.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. V (1846–1848) (San Francisco: History Company, 1886), 567–68 · the eleven killed at Pauma, Marshall's part, and the January ambush under Lugo.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Also on this site's Military Engagements map (reg-136-pauma-massacre), with Bancroft's manuscript authorities.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Cahuilla",
+    "Luiseño (San Luis Rey)"
+   ],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "flame",
+   "notes": "Bancroft (v. 568) says the January ambush was made by \"friendly Indians and Californians under Lugo\"."
+  },
+  {
+   "id": "us-subagents-1847",
+   "register_no": null,
+   "name": "The first U.S. Indian sub-agents, 1847",
+   "date": {
+    "iso": "1847",
+    "display": "1847",
+    "confidence": "year"
+   },
+   "coords": [
+    33.2318,
+    -117.3165
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "The U.S. military government began naming Indian agents in 1847: M. G. Vallejo as sub-agent for the Sonoma region to Clear Lake, Sutter for the Sacramento and San Joaquin, and J. D. Hunter for the south with headquarters at San Luis Rey. Bancroft says they had power only to admonish and watch over the people in their charge.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 477 and n. · the 1847 appointments, the salaries, and the limits of the agents' power.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "scroll",
+   "notes": "Point at San Luis Rey, Hunter's headquarters; the appointments covered the whole territory."
+  },
+  {
+   "id": "us-coloma-killings",
+   "register_no": null,
+   "name": "Killings near Coloma",
+   "date": {
+    "iso": "1849",
+    "display": "spring 1848 or 1849 (see note)",
+    "confidence": "circa"
+   },
+   "coords": [
+    38.8005,
+    -120.8916
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "After some thirty killings of miners were blamed on Indians, armed parties went out. One of about sixty men overtook Indians near Coloma and killed a number of them; several men suspected were then brought into Coloma, \"tried\", and killed, thirty in all by Bancroft's count. A pursuit toward the Cosumnes killed a whole band on suspicion alone.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 479 and n. · Bancroft's text and his authorities (Placer Times, 28 Apr. and 12 May 1849; Buffum; Ryan).",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "flame",
+   "notes": "Date uncertain: Bancroft's text says \"the spring of 1848\", but the newspapers he cites for it are of April and May 1849. The sixty-man party and the thirty killed are his figures."
+  },
+  {
+   "id": "us-clear-lake-1849",
+   "register_no": null,
+   "name": "Stone and Kelsey killed at Clear Lake, 1849",
+   "date": {
+    "iso": "1849",
+    "display": "1849",
+    "confidence": "year"
+   },
+   "coords": [
+    39.0,
+    -122.84
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "The first settlers at Clear Lake, Stone and Kelsey, were killed by the Indians they held there in 1849. Bancroft says they were killed \"for their cruelty\".",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VI (1848–1859) (San Francisco: History Company, 1888), 609 · Lake County annals: Stone and Kelsey, their killing in 1849, and the expedition of 1850.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Pomo"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "flame",
+   "notes": "Bancroft gives no month and no names of the Pomo people involved; the point is the lake shore, not a site."
+  },
+  {
+   "id": "us-lyon-1850",
+   "register_no": null,
+   "name": "The U.S. Army expedition to Clear Lake, 1850 (Bloody Island)",
+   "date": {
+    "iso": "1850",
+    "display": "1850",
+    "confidence": "year"
+   },
+   "coords": [
+    39.155,
+    -122.925
+   ],
+   "coord_precision": "conjectural",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "In 1850 a U.S. Army force under Lt. Lyon was sent to Clear Lake to avenge Stone and Kelsey. This is the attack on the Pomo remembered as the Bloody Island massacre. Bancroft gives it one line and no figures.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VI (1848–1859) (San Francisco: History Company, 1888), 609 · \"an avenging military expedition in 1850, under Lt Lyons\".",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Pomo"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "flame",
+   "notes": "Not yet checked: Lyon's own report and the casualty figures, which Bancroft does not give. The name Bloody Island and the point at the north end of the lake are this map's identification of the event Bancroft describes, not his words."
+  },
+  {
+   "id": "us-act-1850",
+   "register_no": null,
+   "name": "The Act for the Government and Protection of Indians, 1850",
+   "date": {
+    "iso": "1850-04-22",
+    "display": "22 April 1850",
+    "confidence": "exact"
+   },
+   "coords": [
+    37.3382,
+    -121.8863
+   ],
+   "coord_precision": "conjectural",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "The new state legislature passed its Indian law on 22 April 1850. It left Native people in their villages only at the landowner's pleasure, gave them no land rights and no citizenship, and barred convicting a white man on Indian testimony. Local officials could arrest anyone they called a vagrant and hire him out to the highest bidder for up to four months. Bancroft calls it a legal cover for enslaving the natives. Superintendent Beale reported in 1852 that Indians were caught like cattle for the harvest near the towns, and that in Los Angeles Indian laborers jailed after a Sunday debauch were sold off on Monday for $1 to $3 a week.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 477–78 and nn. · the act and its terms, Beale's 1852 report, and the Los Angeles weekly sale (from Bell's Reminiscences).",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Point at San José, the state capital in 1850 (this map's placing; the law applied statewide)."
+  },
+  {
+   "id": "us-colorado-ferry-1850",
+   "register_no": null,
+   "name": "Quechan attack on the Colorado ferry, 1850",
+   "date": {
+    "iso": "1850-04",
+    "display": "April 1850",
+    "confidence": "month"
+   },
+   "coords": [
+    32.7253,
+    -114.6155
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "In April 1850 Quechan (Yuma) warriors, provoked by the conduct of the Americans who ran the ferry at the Colorado crossing, killed eleven of them in a night attack. The state sent out about a hundred militia under Morehead; they found the river quiet, but provoked a fight in which about twenty Indians were killed. A federal post was then set up at the crossing.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 481–82 and n. · the April attack, the eleven killed, Morehead's expedition and the skirmish.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Quechan"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "swords",
+   "notes": "Bancroft writes of the ferrymen's \"outrageous conduct\" without saying what it was."
+  },
+  {
+   "id": "us-yuba-peace-1850",
+   "register_no": null,
+   "name": "Yuba River peoples make peace, May 1850",
+   "date": {
+    "iso": "1850-05-25",
+    "display": "25 May 1850",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.22,
+    -121.2
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "After a winter and spring of killings on both sides along the Sacramento's eastern tributaries, in which Bancroft counts seven white men and some seventy Indians dead on the Yuba, troops and militia forced the leading peoples of the Yuba region to accept peace on 25 May 1850.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 479–80 n. · the Yuba fighting, the losses, and the peace of 25 May.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Nisenan (Yuba River)"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Bancroft does not name the peoples or the place of the peace; the point is the Yuba country."
+  },
+  {
+   "id": "us-mariposa-war-1850",
+   "register_no": null,
+   "name": "The Mariposa War begins, December 1850",
+   "date": {
+    "iso": "1850-12",
+    "display": "December 1850",
+    "confidence": "month"
+   },
+   "coords": [
+    37.12,
+    -119.75
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "In December 1850 the peoples of the southern Sierra foothills rose to drive out the miners. They destroyed James Savage's trading station on the Fresno and attacked along the Stanislaus, Tuolumne and Merced and southward to the Kaweah, Kern and Owens Lake. The governor called out 200 men from Mariposa; the federal treaty commissioners came here first, in January 1851.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 480–83 and nn. · the December rising, Savage's Fresno station, the militia call, and the commissioners' arrival.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "swords",
+   "notes": "Point near Savage's Fresno River station; the rising covered the whole foothill belt."
+  },
+  {
+   "id": "us-garra-1851",
+   "register_no": null,
+   "name": "Antonio Garra's rising, 1851",
+   "date": {
+    "iso": "1851-11",
+    "display": "November 1851",
+    "confidence": "month"
+   },
+   "coords": [
+    33.33,
+    -116.43
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "In November 1851, angered by county taxes newly enforced on them, the people led by Antonio Garra declared war; Garra claimed some 3,000 warriors were ready. Martial law was proclaimed at San Diego. Juan Antonio, chief of the Cahuilla, took Garra and several followers and handed them over; Garra was tried and executed, and a body of his people was defeated at Los Coyotes. On the Colorado, the Quechan forced the troops there to withdraw.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 482 n. · the tax grievance, Garra's war, Juan Antonio's capture of him, his execution, and Los Coyotes.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Cupeño and Luiseño (Garra's following)",
+    "Cahuilla (Juan Antonio)",
+    "Quechan"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "swords",
+   "notes": "Bancroft calls Garra a San Luis Rey chief. Point in Los Coyotes canyon, where Bancroft places the defeat."
+  },
+  {
+   "id": "us-treaty-1851-03-19",
+   "register_no": null,
+   "name": "Treaty of 19 March 1851",
+   "date": {
+    "iso": "1851-03-19",
+    "display": "19 March 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    37.58,
+    -120.25
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with six peoples of the upper Tuolumne, Merced and Mariposa: the Si-yan-te, Po-to-yan-ti, Co-co-noon, A-pang-asse, Aplache and A-wall-a-che. Royce records it as: a tract reserved between the Merced and Tuolumne rivers, all other land ceded. It was the first treaty, made by the three commissioners together. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 780 · date, tribes and reserved tract (a tract reserved between the Merced and Tuolumne rivers, all other land ceded).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n267/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 483 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-04-29",
+   "register_no": null,
+   "name": "Treaty of 29 April 1851",
+   "date": {
+    "iso": "1851-04-29",
+    "display": "29 April 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    37.05,
+    -119.62
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with sixteen peoples between the Mariposa and Kings rivers, among them the Chowchilla, Chook-cha-nee, Po-ho-nee-chee and Cas-son. Royce records it as: a tract reserved between the Chowchilla and Kaweah rivers. Bancroft gives their number as 2,000 or 3,000 and the reserve as a foothill strip about 15 miles by 50. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 782 · date, tribes and reserved tract (a tract reserved between the Chowchilla and Kaweah rivers).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n269/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 483 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-05-13",
+   "register_no": null,
+   "name": "Treaty of 13 May 1851",
+   "date": {
+    "iso": "1851-05-13",
+    "display": "13 May 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    36.68,
+    -119.38
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with twelve peoples between the Kings and Kaweah rivers, among them the Ta-che, Cah-wia, Yo-kol, Wic-chum-ne and Choi-nuck. Royce records it as: a tract reserved between the Kaweah and Chowchilla rivers. Bancroft counts 4,120 people. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 782 · date, tribes and reserved tract (a tract reserved between the Kaweah and Chowchilla rivers).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n269/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 483 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-05-28",
+   "register_no": null,
+   "name": "Treaty of 28 May 1851",
+   "date": {
+    "iso": "1851-05-28",
+    "display": "28 May 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    37.75,
+    -120.55
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the I-o-no-hum-ne, We-chil-la, Su-ca-ah, Co-to-plan-e-nee, Chap-pah-sim and Sage-wom-nee. Royce records it as: a tract reserved on the Stanislaus river, all other land ceded. Bancroft gives the Stanislaus reserve as 8 miles by 12. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 782 · date, tribes and reserved tract (a tract reserved on the Stanislaus river, all other land ceded).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n269/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 483 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-05-30",
+   "register_no": null,
+   "name": "Treaty of 30 May 1851",
+   "date": {
+    "iso": "1851-05-30",
+    "display": "30 May 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    36.52,
+    -119.25
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with seven peoples, allies of the 13 May signers, among them the Ko-ya-te, Wo-la-si, Wack-sa-che and Pal-wis-ha. Royce records it as: two tracts reserved, one between the Kaweah and Kings rivers and one on the Kings. With this treaty the signers of 29 April, 13 May and 30 May ceded all land outside their reserves. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 782 · date, tribes and reserved tract (two tracts reserved, one between the Kaweah and Kings rivers and one on the Kings).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n269/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 483 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-06-03",
+   "register_no": null,
+   "name": "Treaty of 3 June 1851",
+   "date": {
+    "iso": "1851-06-03",
+    "display": "3 June 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    36.05,
+    -118.95
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the Chu-nute, Wo-wol, Yo-lum-ne and Co-ye-tie. Royce records it as: one tract reserved between Tulare and Buena Vista lakes and one between the Tule River, Paint Creek and the Sierra. Bancroft gives the four peoples as 1,700 strong. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 782 · date, tribes and reserved tract (one tract reserved between Tulare and Buena Vista lakes and one between the Tule River, Paint Creek and the Sierra).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n269/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 483 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-06-10",
+   "register_no": null,
+   "name": "Treaty of 10 June 1851",
+   "date": {
+    "iso": "1851-06-10",
+    "display": "10 June 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    35.08,
+    -118.88
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with eleven peoples of the south end of the valley, among them the Cas-take, Tejon, San Imiri, Uva and Buena Vista. Royce records it as: a tract reserved between Tejon Pass and the Kern River. It was the last of the San Joaquin treaties, all of which after April were made by Barbour alone. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 782 · date, tribes and reserved tract (a tract reserved between Tejon Pass and the Kern River).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n269/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 483 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-07-18",
+   "register_no": null,
+   "name": "Treaty of 18 July 1851",
+   "date": {
+    "iso": "1851-07-18",
+    "display": "18 July 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.12,
+    -121.22
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with ten peoples of the Bear and Yuba rivers, among them the Das-pia, Ya-ma-do, Yol-la-mer and Ya-cum-na. Royce records it as: a tract reserved between the Bear and Yuba rivers. Bancroft gives that reserve as 12 miles square. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 784 · date, tribes and reserved tract (a tract reserved between the Bear and Yuba rivers).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n271/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 483–84 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-08-01",
+   "register_no": null,
+   "name": "Treaty of 1 August 1851",
+   "date": {
+    "iso": "1851-08-01",
+    "display": "1 August 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.78,
+    -121.62
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the Mi-chop-da, Es-ki-un, Ho-lo-lu-pi, To-to, Su-nu, Che-no, Bat-si, Yut-duc and Sim-sa-wa. Royce records it as: a tract reserved on the Feather River. Bancroft's \"Chico treaty\" reserve in the foothills north of the Feather River, 6 miles by 20, appears to be this one. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 784 · date, tribes and reserved tract (a tract reserved on the Feather River).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n271/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 484 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-08-16",
+   "register_no": null,
+   "name": "Treaty of 16 August 1851",
+   "date": {
+    "iso": "1851-08-16",
+    "display": "16 August 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.55,
+    -122.05
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the Noe-ma-noe-ma, Y-lac-ca and Noi-me-noi-me. Royce records it as: a tract reserved on the Sacramento River. The Sacramento valley treaties were Wozencraft's. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 784 · date, tribes and reserved tract (a tract reserved on the Sacramento River).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n271/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 484 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-08-20",
+   "register_no": null,
+   "name": "Treaty of 20 August 1851",
+   "date": {
+    "iso": "1851-08-20",
+    "display": "20 August 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.05,
+    -122.82
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with eight Clear Lake peoples, among them the Ca-la-na-po, Ha-bi-na-po, Da-no-ha-bo and Me-dam-a-rec. Royce records it as: a tract reserved on Clear Lake. McKee made it on his march north; Bancroft counts about 1,000 people and says the lake valley was set aside. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 784 · date, tribes and reserved tract (a tract reserved on Clear Lake).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n271/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 484 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Pomo"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-08-22",
+   "register_no": null,
+   "name": "Treaty of 22 August 1851",
+   "date": {
+    "iso": "1851-08-22",
+    "display": "22 August 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.15,
+    -123.2
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with four Russian River peoples: the Sai-nell, Yu-ki-as, Mas-su-ta-ka-ya and Po-mo. Royce records it as: all land ceded and the signers to move to the Clear Lake reserve. Bancroft counts somewhat over 1,000 people. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 784 · date, tribes and reserved tract (all land ceded and the signers to move to the Clear Lake reserve).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n271/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 484 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Pomo"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-09-09",
+   "register_no": null,
+   "name": "Treaty of 9 September 1851",
+   "date": {
+    "iso": "1851-09-09",
+    "display": "9 September 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.2,
+    -121.98
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the Co-lu, Wil-lay, Co-ha-ma, Tat-nah, Cha, Doc-duc, Cham-et-ko and Toc-de. Royce records it as: a tract reserved on the Sacramento River. Bancroft lists a Colusa reserve 3 miles by 15 on the east bank of the Sacramento; he does not tie it to a date. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 786 · date, tribes and reserved tract (a tract reserved on the Sacramento River).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n273/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 484 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-09-18",
+   "register_no": null,
+   "name": "Treaty of 18 September 1851",
+   "date": {
+    "iso": "1851-09-18",
+    "display": "18 September 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    38.45,
+    -121.08
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the Cu-lee, Yas-see, Loc-lum-ne and Wo-pum-ne. Royce records it as: a tract reserved on the Cosumnes River. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 786 · date, tribes and reserved tract (a tract reserved on the Cosumnes River).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n273/mode/1up"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-10-06",
+   "register_no": null,
+   "name": "Treaty of 6 October 1851",
+   "date": {
+    "iso": "1851-10-06",
+    "display": "6 October 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    41.19,
+    -123.7
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the Poh-lik (Lower Klamath), Peh-tuck (Upper Klamath) and Hoo-pah (Trinity River) peoples. Royce records it as: a tract reserved on the Klamath River. Bancroft dates McKee's Klamath and Trinity treaty to 6 and 12 October, with the reserve proposed near the junction of the two rivers. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 788 · date, tribes and reserved tract (a tract reserved on the Klamath River).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n275/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 484 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Yurok",
+    "Karuk",
+    "Hupa"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1851-11-04",
+   "register_no": null,
+   "name": "Treaty of 4 November 1851",
+   "date": {
+    "iso": "1851-11-04",
+    "display": "4 November 1851",
+    "confidence": "exact"
+   },
+   "coords": [
+    41.6,
+    -122.85
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the upper Klamath, Shasta and Scott Valley peoples: the O-de-i-lah, I-ka-ruck, Ko-se-tah, I-da-kar-i-waka-ha, Wat-sa-he-wa and E-eh. Royce records it as: a tract reserved on the upper Klamath River. Bancroft counts 3,000 people in 50 rancherías, with 1,000 upper Trinity people added, all to be placed in Scott Valley. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 788 · date, tribes and reserved tract (a tract reserved on the upper Klamath River).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n275/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 484 n..",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Shasta",
+    "Karuk"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1852-01-05",
+   "register_no": null,
+   "name": "Treaty of 5 January 1852",
+   "date": {
+    "iso": "1852-01-05",
+    "display": "5 January 1852",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.45,
+    -116.95
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the San Luis Rey, Kah-we-a and Co-com-cah-ra peoples. Royce records it as: a tract reserved in southwestern California, all other land ceded. Bancroft (483 n.) says no treaties were made in the south in 1851 because the peoples there were friendly; this one followed Garra's rising. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 788 · date, tribes and reserved tract (a tract reserved in southwestern California, all other land ceded).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n275/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Luiseño",
+    "Cahuilla",
+    "Serrano"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-treaty-1852-01-07",
+   "register_no": null,
+   "name": "Treaty of 7 January 1852",
+   "date": {
+    "iso": "1852-01-07",
+    "display": "7 January 1852",
+    "confidence": "exact"
+   },
+   "coords": [
+    32.72,
+    -116.55
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Treaty with the Diegueño (Kumeyaay). Royce records it as: a tract reserved on the southern line of California, all other land ceded. None of the eighteen treaties was ratified: Bancroft (vii. 485 n.) says the Senate rejected them, chiefly on the ground that the natives had no right to the soil, and voted $100,000 instead for keeping the peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), schedule of cessions, p. 788 · date, tribes and reserved tract (a tract reserved on the southern line of California, all other land ceded).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n275/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Kumeyaay"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce leaves the place of signing blank for every California treaty; the point is set by hand on the reserved tract he describes, so it is an area, not a site. Tribe names are Royce's spellings from the treaty texts."
+  },
+  {
+   "id": "us-tejon-1853",
+   "register_no": null,
+   "name": "Tejon reserve, 1853–1864",
+   "date": {
+    "iso": "1853-09",
+    "display": "September 1853",
+    "confidence": "month"
+   },
+   "coords": [
+    34.95,
+    -118.86
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Superintendent Beale set up the Tejon Pass reserve in September 1853, the one reservation of his term; Bancroft says he budgeted for 2,500 people and found about 700. It was surveyed at about 75,000 acres; in 1856 the Interior Department ordered it cut to 25,000. Beale and others later took patents under old Mexican grants for most of the land, and the people were moved to the Tule River reserve, the last of them by July 1864.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 788–89 · the September 1853 reserve, the survey, the 1856 reduction, the grant patents and the removal to Tule River.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n275/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 489–90, 493 · Beale's plan, the 2,500 and the 700, and the abandonment of El Tejon.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "scroll",
+   "notes": "Bancroft dates the abandonment to 1863; Royce's last removal is reported 11 July 1864."
+  },
+  {
+   "id": "us-klamath-reserve-1855",
+   "register_no": null,
+   "name": "Klamath River reserve, 1855",
+   "date": {
+    "iso": "1855-11-16",
+    "display": "16 November 1855",
+    "confidence": "exact"
+   },
+   "coords": [
+    41.45,
+    -123.95
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "An executive order of 16 November 1855 set apart a reserve of 25,000 acres on the Klamath River: a strip one mile wide on each side of the river for twenty miles up from the ocean. Bancroft says some 2,000 people were placed there, living by salmon fishing and gathering. The northern superintendent later recommended selling it as worthless.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 814 · the executive order and the bounds of the reserve.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n301/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 490, 492 · the 2,000 people and the later plan to sell the reserve.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Yurok"
+   ],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "scroll",
+   "notes": ""
+  },
+  {
+   "id": "us-mendocino-reserve-1856",
+   "register_no": null,
+   "name": "Mendocino reserve, 1856",
+   "date": {
+    "iso": "1856-05-22",
+    "display": "22 May 1856",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.43,
+    -123.8
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "An executive order of 22 May 1856 set apart the Mendocino reserve on the coast below the cape, on Superintendent Henley's recommendation. Bancroft says about 700 people lived there by fishing and growing potatoes; it too was later put up for sale.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 816 · the executive order of 22 May 1856 and Henley's recommendation of 17 Nov. 1855.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n303/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 490, 492 · the 700 people and the later sale.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce lists the signers' side as \"Camel-el-po-ma et al.\""
+  },
+  {
+   "id": "us-nome-cult-1856",
+   "register_no": null,
+   "name": "Round Valley (Nome Cult), 1856",
+   "date": {
+    "iso": "1856-09-04",
+    "display": "4 September 1856",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.79,
+    -123.24
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "On 4 September 1856 Superintendent Henley reported choosing Round Valley, Nome Cult, on the upper Eel as a temporary reservation, a branch of Nome Lackee. Bancroft says it became the chief reservation in the state, with about 1,000 people who at times raised over 20,000 bushels.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 816 · Henley's report of 4 Sept. 1856 selecting the temporary reservation at Round Valley.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n303/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 491 · Nome Cult as a branch of Nome Lackee, its 1,000 people and its harvests.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Yuki",
+    "Concow Maidu",
+    "Pomo"
+   ],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "scroll",
+   "notes": ""
+  },
+  {
+   "id": "us-kibbe-1858",
+   "register_no": null,
+   "name": "The Kibbe campaign, 1858–59",
+   "date": {
+    "iso": "1858-10",
+    "display": "October 1858 – March 1859",
+    "confidence": "range"
+   },
+   "coords": [
+    40.05,
+    -123.25
+   ],
+   "coord_precision": "conjectural",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "State forces under General Kibbe campaigned on both sides of the Coast Range from October 1858 to March 1859, killing more than a hundred Native people and taking several hundred to the reservations. Settler parties killed more, and on the Mad and Eel rivers Bancroft records massacres of some 200 people of both sexes and all ages, which the county grand jury formally condemned.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 488 n. · Kibbe's campaign, its dead and captives, and the Mad and Eel River massacres.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "flame",
+   "notes": "Bancroft gives no place for Kibbe's campaign beyond \"the north\" and no year for the Mad and Eel River massacres; the point is set in the northern Coast Range by hand."
+  },
+  {
+   "id": "us-hoopa-1864",
+   "register_no": null,
+   "name": "Hoopa Valley treaty, 1864",
+   "date": {
+    "iso": "1864-08-21",
+    "display": "21 August 1864",
+    "confidence": "exact"
+   },
+   "coords": [
+    41.05,
+    -123.67
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "After about five years of fighting, the Hupa held their ground: by an agreement of August 1864 the lower Trinity valley was set apart for them as the Hoopa Valley reservation. Bancroft calls theirs the only effective stand in that quarter.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 488 n., 493 · the Hupa resistance and the 1864 treaty and reservation.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), index, s.v. Hoopa Valley Reservation Indians · dates the agreement 21 August 1864.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Hupa"
+   ],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "scroll",
+   "notes": "Day from Royce's index; Bancroft gives August 1864."
+  },
+  {
+   "id": "us-owens-1865",
+   "register_no": null,
+   "name": "Owens Valley killings, 1865",
+   "date": {
+    "iso": "1865-01",
+    "display": "January – February 1865",
+    "confidence": "range"
+   },
+   "coords": [
+    36.45,
+    -117.95
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Settlers pushing into Owens Valley drove its people from their lands. After a first campaign in 1862, in January 1865 they killed more than forty people at one village, and a month later drove more than a hundred into the alkaline waters of the lake, where they died.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 486 · the 1862 campaign and the two killings of January and February 1865.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Owens Valley Paiute"
+   ],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "flame",
+   "notes": "Bancroft does not name the village. Point on Owens Lake."
+  },
+  {
+   "id": "us-pit-river-1867",
+   "register_no": null,
+   "name": "Pit River campaign, 1867–68",
+   "date": {
+    "iso": "1867",
+    "display": "1867–1868",
+    "confidence": "range"
+   },
+   "coords": [
+    41.0,
+    -121.45
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "The Pit River peoples fought the army's campaign of 1867 under General Crook, who forced a peace the next year.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 488 n.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Achumawi and Atsugewi (Pit River)"
+   ],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "swords",
+   "notes": "Bancroft gives no place within the Pit River country."
+  },
+  {
+   "id": "us-pala-1870",
+   "register_no": null,
+   "name": "Pala and San Pascual reserve, 1870, and its revocation",
+   "date": {
+    "iso": "1870-01-31",
+    "display": "31 January 1870",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.365,
+    -117.075
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "An order of 31 January 1870 set apart the Pala and San Pascual valleys as a reservation for the Mission Indians. Neighboring settlers threatened the people if they accepted it, and appealed to Washington, and the grant was annulled. Land-seekers then began turning Native families out of homes they had held for generations.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 493–94 · the 1870 reserve, the settlers' campaign against it, its annulment, and the evictions that followed.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), index, s.v. Mission Indians · first entry dated 31 January 1870.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Luiseño",
+    "Kumeyaay"
+   ],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "scroll",
+   "notes": ""
+  },
+  {
+   "id": "us-modoc-1873",
+   "register_no": null,
+   "name": "The Modoc War, 1872–73",
+   "date": {
+    "iso": "1873",
+    "display": "1873",
+    "confidence": "year"
+   },
+   "coords": [
+    41.75,
+    -121.5
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "The Modoc resisted removal in the war of 1873, the last major armed resistance in California in Bancroft's account.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 488 n.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    }
+   ],
+   "native_groups": [
+    "Modoc"
+   ],
+   "tags": [
+    "Reservations and removals, 1852–1873"
+   ],
+   "symbol": "swords",
+   "notes": "Bancroft gives only the year 1873; the dates of the war and the Lava Beds point are not from him."
   }
  ],
  "symbol_min_zoom": 5,
@@ -22821,7 +24301,7 @@
   },
   {
    "symbol": "scroll",
-   "label": "Diplomacy, testimony or a recorded claim",
+   "label": "Treaty, law, order, testimony or recorded claim",
    "color": "#7a2e5a"
   },
   {

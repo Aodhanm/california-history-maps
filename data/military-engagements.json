@@ -13,7 +13,7 @@
  ],
  "zoom": 6,
  "cite_key": "military",
- "last_updated": "2026-10-16",
+ "last_updated": "2026-11-30",
  "layers": [
   {
    "id": "phase1",
@@ -4618,12 +4618,12 @@
    "coord_precision": "place",
    "type": "battle",
    "layer": "mexican",
-   "summary": "LARGEST SINGLE-DAY DEATH TOLL IN CALIFORNIA. Capt. SALVADOR VALLEJO: 70 Californians + 200 auxiliary Indians. 12 soldiers + 30 auxiliaries reached island of \"Moth\" by rafts. Night attack 8-11 PM. 170 INDIANS KILLED. Official report placed island \"near Cape Mendocino\"; actually Clear Lake. Bojorges: real objective was slave-raiding (\"to obtain Indian laborers and servants\"). Dr. Sandels: attack was \"in the absence of all the fighting men.\" Negro deserter \"shot in the back.\" Governor ordered investigation; result unknown. Tribes: Mottiyomi, Chiliyomi, Holiyomi, Tuliyomi, Supuyomi, + 4 more.",
+   "summary": "Capt. Salvador Vallejo led 70 Californios and 200 Indian auxiliaries against the peoples of Clear Lake. On the evening of 12 March 1843, 12 soldiers and 30 auxiliaries crossed by raft to the island of \"Moth\" and fought there from 8 to 11 p.m.; 170 Indians were killed. The official report placed the island \"near Cape Mendocino\"; Bancroft identifies Clear Lake. Juan Bojorges said the real aim was to obtain Indian laborers and servants; Dr. Sandels said the attack came \"in the absence of all the fighting men\", and that a Black deserter found on the island was shot in the back. The governor ordered an inquiry; its result is unknown. Tribes named by Vallejo: Mottiyomi, Chiliyomi, Holiyomi, Tuliyomi, Supuyomi and four more.",
    "result": "Massacre; 170 killed; investigation ordered",
    "quote": null,
    "sources": [
     {
-     "citation": "Hubert Howe Bancroft, History of California, vol. IV: 1840-1845 (San Francisco: The History Company, 1886), 162-63.",
+     "citation": "Hubert Howe Bancroft, History of California, vol. IV: 1840-1845 (San Francisco: The History Company, 1886), 362-63.",
      "ca_record": null,
      "ia_leaf_url": null
     },
