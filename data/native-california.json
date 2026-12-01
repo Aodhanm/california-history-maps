@@ -2,7 +2,7 @@
  "id": "native-california",
  "title": "Native California",
  "subtitle": "The Native nations of California across every period: their homelands, the rancherías the colonial archive names, and their resistance, diplomacy and claims to land from 1769 onward. These are living nations.",
- "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to the end of Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The 'Native history under U.S. rule' layer carries the story from the war of 1846 to the Modoc War of 1873: the killings of the Gold Rush, the state's 1850 Indian law and the forced labor it allowed, armed resistance from the Colorado to the Klamath, the eighteen treaties of 1851–52 that the Senate never ratified, and the reservations and removals that followed. Its sources are Bancroft's chapter on Indian affairs (History of California, vii, ch. 18) and the 1899 federal schedule of land cessions by C. C. Royce, each read page by page; Bancroft wrote in the language of his time, and the summaries here say what he records, not how he judged it. The census figures he gives show the scale: about 32,000 Native people counted in 1852, under 18,000 in 1860, and a little over 16,000 in 1880, counts he himself says missed many. Lyon's 1850 report on Clear Lake and the later decades are still to be checked. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
+ "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to the end of Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The 'Native history under U.S. rule' layer carries the story from the war of 1846 to the Modoc War of 1873: the killings of the Gold Rush, the state's 1850 Indian law and the forced labor it allowed, armed resistance from the Colorado to the Klamath, the eighteen treaties of 1851–52 that the Senate never ratified, and the reservations and removals that followed. Its sources are Bancroft's chapter on Indian affairs (History of California, vii, ch. 18) and the 1899 federal schedule of land cessions by C. C. Royce, each read page by page; Bancroft wrote in the language of his time, and the summaries here say what he records, not how he judged it. The census figures he gives show the scale: about 32,000 Native people counted in 1852, under 18,000 in 1860, and a little over 16,000 in 1880, counts he himself says missed many. At Clear Lake and on the Russian River in 1850 the map sets the army's own report beside the Pomo account written down by William Ralganal Benson. The decades after 1873 are still to be built. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
  "date_range": [
   1769,
   1873
@@ -22958,8 +22958,8 @@
    "name": "Stone and Kelsey killed at Clear Lake, 1849",
    "date": {
     "iso": "1849",
-    "display": "1849",
-    "confidence": "year"
+    "display": "fall 1849",
+    "confidence": "circa"
    },
    "coords": [
     39.0,
@@ -22968,12 +22968,24 @@
    "coord_precision": "area",
    "type": "event",
    "layer": "us-period",
-   "summary": "The first settlers at Clear Lake, Stone and Kelsey, were killed by the Indians they held there in 1849. Bancroft says they were killed \"for their cruelty\".",
+   "summary": "Andrew Kelsey and a man named Stone held the Pomo of two villages on Clear Lake as forced labor. William Ralganal Benson, a Pomo chief, wrote down the account of the five men who killed them: the people were starving, kept from hunting and fishing and fed a few cups of boiled wheat a day for herding; about twenty old people died of hunger that winter and four of whippings, and Stone shot a young man who was carrying wheat to his sick mother. Afraid of punishment for a lost horse, the men killed Stone and Kelsey at dawn and the villages took the stored grain and hid. Bancroft, from the settler side, also says they were killed \"for their cruelty\".",
    "result": "",
    "quote": null,
    "sources": [
     {
-     "citation": "Hubert Howe Bancroft, History of California, vol. VI (1848–1859) (San Francisco: History Company, 1888), 609 · Lake County annals: Stone and Kelsey, their killing in 1849, and the expedition of 1850.",
+     "citation": "William Ralganal Benson, \"The Stone and Kelsey 'Massacre' on the Shores of Clear Lake in 1849: The Indian Viewpoint\", introduction by Max Radin, California Historical Society Quarterly 11 (Sept. 1932), 266–73, 268–71 · the narrative: starvation, whippings, the young man shot, the killing.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/california-history_1932-09_11_3_0/page/n75/mode/1up"
+    },
+    {
+     "citation": "William Ralganal Benson, \"The Stone and Kelsey 'Massacre' on the Shores of Clear Lake in 1849: The Indian Viewpoint\", introduction by Max Radin, California Historical Society Quarterly 11 (Sept. 1932), 266–73, 267 · Radin's introduction dates the killing to the fall of 1849.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/california-history_1932-09_11_3_0/page/n74/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VI (1848–1859) (San Francisco: History Company, 1888), 609 · Stone and Kelsey, killed in 1849 \"for their cruelty\".",
      "ca_record": null,
      "ia_leaf_url": null
     }
@@ -22985,28 +22997,45 @@
     "Gold Rush and statehood, 1848–1852"
    ],
    "symbol": "flame",
-   "notes": "Bancroft gives no month and no names of the Pomo people involved; the point is the lake shore, not a site."
+   "notes": "Benson was born about 1862 and was not a witness; Radin, introducing him, says the narrative \"will doubtless be received with a certain amount of caution\" but finds nothing in it \"inherently incredible\". Benson names the villages Qu-Lah-Na-Poh (west) and Xa-Bah-Na-Poh (east). The Sherman memoir in CHSQ 24 (1945), 51, puts the killing in early spring 1850; Bancroft and Radin both say 1849. The point is the lake shore near Kelseyville, not the house site."
   },
   {
    "id": "us-lyon-1850",
    "register_no": null,
-   "name": "The U.S. Army expedition to Clear Lake, 1850 (Bloody Island)",
+   "name": "The U.S. Army attack at Bloody Island, Clear Lake, 15 May 1850",
    "date": {
-    "iso": "1850",
-    "display": "1850",
-    "confidence": "year"
+    "iso": "1850-05-15",
+    "display": "15 May 1850",
+    "confidence": "exact"
    },
    "coords": [
     39.155,
     -122.925
    ],
-   "coord_precision": "conjectural",
+   "coord_precision": "area",
    "type": "event",
    "layer": "us-period",
-   "summary": "In 1850 a U.S. Army force under Lt. Lyon was sent to Clear Lake to avenge Stone and Kelsey. This is the attack on the Pomo remembered as the Bloody Island massacre. Bancroft gives it one line and no figures.",
+   "summary": "Sent to punish the killing of Stone and Kelsey, Brevet Captain Nathaniel Lyon's force of infantry and dragoons, with boats and a mountain howitzer, reached the south end of Clear Lake on 11 May 1850. The Pomo fled to an island at the north end. On 14 May the dragoons killed four people at a ranchería on shore; at dawn on 15 May the troops landed on the island, and when the people fled into the tule they were ordered to \"pursue and destroy as far as possible\". Lyon reported not less than sixty killed and thought it \"a hundred and upwards\", out of about 400, with no losses of his own. In Benson's Pomo account the people came to meet the soldiers in peace and were fired on; many women and children were killed, small children were stabbed and thrown into the water, and it took four or five days to gather and burn the dead.",
    "result": "",
    "quote": null,
    "sources": [
+    {
+     "citation": "N. Lyon to E. R. S. Canby, Headquarters Clear Lake Expedition, Anderson's Rancho, 22 May 1850, printed in \"Sherman Was There: The Recollections of Major Edwin A. Sherman\", California Historical Society Quarterly 24 (1945), 52–54, at 52 · the march, the island, the order to pursue into the tule, and the count.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/californiahistor24cali/page/n73/mode/1up"
+    },
+    {
+     "citation": "Original printing, per the 1945 editor's n. 85: Senate Docs., 31st Cong., 2d sess. (1850–51), I, 81–83. Not seen here.",
+     "ca_record": null,
+     "ia_leaf_url": null
+    },
+    {
+     "citation": "William Ralganal Benson, \"The Stone and Kelsey 'Massacre' on the Shores of Clear Lake in 1849: The Indian Viewpoint\", introduction by Max Radin, California Historical Society Quarterly 11 (Sept. 1932), 266–73, 271–72 · the Pomo account of the attack on the island and the gathering of the dead.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/california-history_1932-09_11_3_0/page/n79/mode/1up"
+    },
     {
      "citation": "Hubert Howe Bancroft, History of California, vol. VI (1848–1859) (San Francisco: History Company, 1888), 609 · \"an avenging military expedition in 1850, under Lt Lyons\".",
      "ca_record": null,
@@ -23020,7 +23049,49 @@
     "Gold Rush and statehood, 1848–1852"
    ],
    "symbol": "flame",
-   "notes": "Not yet checked: Lyon's own report and the casualty figures, which Bancroft does not give. The name Bloody Island and the point at the north end of the lake are this map's identification of the event Bancroft describes, not his words."
+   "notes": "Lyon's figures are his own. The Sherman memoir that prints his report claims about 800 dead, which is unsupported and is not used here. Benson was not a witness: he gives the testimony of survivors. The name Bloody Island and the point at the north end of the lake are this map's, not Lyon's."
+  },
+  {
+   "id": "us-russian-river-1850",
+   "register_no": null,
+   "name": "The U.S. Army attack on the Russian River, 19 May 1850",
+   "date": {
+    "iso": "1850-05-19",
+    "display": "19 May 1850",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.1,
+    -123.18
+   ],
+   "coord_precision": "conjectural",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Four days after the Clear Lake attack, Lyon's troops crossed to the Russian River and surrounded a people he calls the Yohaiyaks on an island formed by a slough of the river. In his words \"the island soon became a perfect slaughter pen\"; he reported not less than seventy-five killed and thought nearly double that. Two soldiers were wounded. Benson's Pomo account says the people wanted to surrender and were not given time, and that the soldiers \"killed mostly woman and children\".",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "N. Lyon to E. R. S. Canby, Headquarters Clear Lake Expedition, Anderson's Rancho, 22 May 1850, printed in \"Sherman Was There: The Recollections of Major Edwin A. Sherman\", California Historical Society Quarterly 24 (1945), 52–54, at 52–53 · the Yohaiyaks, the island in the slough, the count, the two wounded.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/californiahistor24cali/page/n74/mode/1up"
+    },
+    {
+     "citation": "William Ralganal Benson, \"The Stone and Kelsey 'Massacre' on the Shores of Clear Lake in 1849: The Indian Viewpoint\", introduction by Max Radin, California Historical Society Quarterly 11 (Sept. 1932), 266–73, 272 · the Mendocino County camp, the refused surrender, the dead mostly women and children.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/california-history_1932-09_11_3_0/page/n79/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Pomo (Lyon's \"Yohaiyaks\")"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "flame",
+   "notes": "Lyon puts the place about twenty-two miles down the river from its headwaters; Benson puts the camp on what was later the Ed Howell ranch. Neither fixes it on a modern map, so the point in the Ukiah valley is conjectural."
   },
   {
    "id": "us-act-1850",
