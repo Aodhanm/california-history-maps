@@ -2,10 +2,10 @@
  "id": "native-california",
  "title": "Native California",
  "subtitle": "The Native nations of California across every period: their homelands, the rancherías the colonial archive names, and their resistance, diplomacy and claims to land from 1769 onward. These are living nations.",
- "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to the end of Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The 'Native history under U.S. rule' layer carries the story from the war of 1846 to the Modoc War of 1873: the killings of the Gold Rush, the state's 1850 Indian law and the forced labor it allowed, armed resistance from the Colorado to the Klamath, the eighteen treaties of 1851–52 that the Senate never ratified, and the reservations and removals that followed. Its sources are Bancroft's chapter on Indian affairs (History of California, vii, ch. 18) and the 1899 federal schedule of land cessions by C. C. Royce, each read page by page; Bancroft wrote in the language of his time, and the summaries here say what he records, not how he judged it. The census figures he gives show the scale: about 32,000 Native people counted in 1852, under 18,000 in 1860, and a little over 16,000 in 1880, counts he himself says missed many. At Clear Lake and on the Russian River in 1850 the map sets the army's own report beside the Pomo account written down by William Ralganal Benson. The decades after 1873 are still to be built. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
+ "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to the end of Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The 'Native history under U.S. rule' layer carries the story from the war of 1846 to the Modoc War of 1873: the killings of the Gold Rush, the state's 1850 Indian law and the forced labor it allowed, armed resistance from the Colorado to the Klamath, the eighteen treaties of 1851–52 that the Senate never ratified, and the reservations and removals that followed. Its sources are Bancroft's chapter on Indian affairs (History of California, vii, ch. 18) and the 1899 federal schedule of land cessions by C. C. Royce, each read page by page; Bancroft wrote in the language of his time, and the summaries here say what he records, not how he judged it. The census figures he gives show the scale: about 32,000 Native people counted in 1852, under 18,000 in 1860, and a little over 16,000 in 1880, counts he himself says missed many. At Clear Lake and on the Russian River in 1850 the map sets the army's own report beside the Pomo account written down by William Ralganal Benson. A layer after 1873 follows the executive-order reservations to 1892 from Royce's schedule, with Bancroft's account of the Mission Indian evictions; it records the land orders more than the people's own lives, and later decades are not yet built. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
  "date_range": [
   1769,
-  1873
+  1892
  ],
  "center": [
   37.3,
@@ -24,6 +24,11 @@
    "id": "us-period",
    "label": "Native history under U.S. rule, 1846–1873",
    "color": "#3d4f7a"
+  },
+  {
+   "id": "after-1873",
+   "label": "Native history after 1873",
+   "color": "#5a3d7a"
   },
   {
    "id": "penutian",
@@ -24886,7 +24891,8 @@
     {
      "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 493–94 · the 1870 reserve, the settlers' campaign against it, its annulment, and the evictions that followed.",
      "ca_record": null,
-     "ia_leaf_url": null
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/historycaliforn00victgoog/page/n510/mode/1up"
     },
     {
      "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), index, s.v. Mission Indians · first entry dated 31 January 1870.",
@@ -24938,6 +24944,391 @@
    ],
    "symbol": "swords",
    "notes": "Bancroft gives only the year 1873; the dates of the war and the Lava Beds point are not from him."
+  },
+  {
+   "id": "after-round-valley-1873",
+   "register_no": null,
+   "name": "Congress cuts down Round Valley reservation, 1873",
+   "date": {
+    "iso": "1873-03-03",
+    "display": "3 Mar 1873",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.79,
+    -123.24
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "An act of Congress restored part of the Round Valley reservation to the public domain, making the line between townships 22 and 23 north its southern boundary, and withdrew the land north of that line, between the forks of the Eel, from sale and entry. A presidential order of 8 April held lands in the valley back from sale until commissioners reported on the northern line; the boundaries were proclaimed by executive order of 18 May 1875. On 26 July 1876 the abandoned Camp Wright military reserve, one mile square, was added to the reservation.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 862–63 · act of 3 Mar. 1873 (Stat. L. xvii, 633), the order of 8 Apr. 1873, and the remarks on the 1875 proclamation.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n349/mode/1up"
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 886 · executive order of 26 July 1876 adding Camp Wright.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n373/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Round Valley Reservation Indians (Royce's heading)"
+   ],
+   "tags": [
+    "Reservations by executive order, 1873–1892"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce's schedule records the land acts, not the people's own experience of them. Point at the Round Valley agency."
+  },
+  {
+   "id": "after-tule-river-1873",
+   "register_no": null,
+   "name": "Tule River reservation set apart, moved and cut, 1873–1878",
+   "date": {
+    "iso": "1873-01-09",
+    "display": "9 Jan 1873",
+    "confidence": "exact"
+   },
+   "coords": [
+    36.05,
+    -118.8
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "A presidential order of 9 January 1873 set apart a reserve on the South Tule River for the \"Tule river, King's river, Owen's river, et al.\" peoples. On 3 October it was cancelled and another set apart in its place, and on 3 August 1878 part of that was restored to the public domain. Bancroft called the new site \"a sterile expanse of wooded mountain country\" with \"not over 250 arable acres\", on which less than a fourth of the agency population could hold out; the rest had to support themselves as best they could.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 860 · executive order of 9 Jan. 1873.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n347/mode/1up"
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 864 · executive order of 3 Oct. 1873 cancelling it and setting apart another.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n351/mode/1up"
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 892 · executive order of 3 Aug. 1878 restoring part to the public domain.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n379/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 493 · the Tule farm abandoned and the 1873 site.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/historycaliforn00victgoog/page/n510/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Yokuts and neighbouring peoples (Royce: \"Tule river, King's river, Owen's river, et al.\")"
+   ],
+   "tags": [
+    "Reservations by executive order, 1873–1892"
+   ],
+   "symbol": "scroll",
+   "notes": "Point on the South Fork of the Tule, approximately where the orders place the reserve."
+  },
+  {
+   "id": "after-mission-reserves-1875",
+   "register_no": null,
+   "name": "The first Mission Indian reservations in San Diego County, 1875",
+   "date": {
+    "iso": "1875-12-27",
+    "display": "27 Dec 1875",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.11,
+    -116.67
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "After the Pala and San Pascual reserve of 1870 was annulled, a presidential order set apart reservations for the Mission Indians in San Diego County: Portrero (Rincon, Gapich and La Joya), Cahuila, Capitan Grande, Santa Ysabel (Mesa Grande), Pala, Agua Caliente, Sycuan, Inaja and Cosmit. Further tracts to the north, among them a second Agua Caliente, Torros and Cabezons, followed on 15 May 1876 and 29 September 1877. Bancroft called what the government finally set aside \"a portion of the comparatively worthless tracts unoccupied by land-grabbers, chiefly in San Diego\".",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 884 · executive order of 27 Dec. 1875, the reserves listed by name and township.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n371/mode/1up"
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 886 · executive order of 15 May 1876, additional tracts.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n373/mode/1up"
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 892 · executive order of 29 Sept. 1877, further tracts.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n379/mode/1up"
+    },
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 494 · the evictions after 1870 and the tracts later set aside.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/historycaliforn00victgoog/page/n511/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Luiseño, Cupeño, Kumeyaay and Cahuilla (the \"Mission Indians\" of the orders)"
+   ],
+   "tags": [
+    "Reservations by executive order, 1873–1892"
+   ],
+   "symbol": "scroll",
+   "notes": "The orders name places, not peoples; the groups listed are this map's gloss. The point stands for the San Diego County reserves as a group and is placed near Santa Ysabel."
+  },
+  {
+   "id": "after-mission-evictions-1870s",
+   "register_no": null,
+   "name": "Mission Indians driven from their rancherías, 1870s",
+   "date": {
+    "iso": "1871",
+    "display": "1870s",
+    "confidence": "circa"
+   },
+   "coords": [
+    33.3,
+    -117.0
+   ],
+   "coord_precision": "conjectural",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "After the 1870 Pala reserve was annulled, Bancroft wrote, \"land-grabbers began to oust the Indians, even from their homesteads, occupied by them for generations\", because as non-citizens or through ignorance they had not obtained title. Grant-holders also ejected them, \"removing ancient rancherías to quiet titles and sell the land\", and their personal property was sold to pay the costs of the judgments.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 494 · the evictions and the removal of rancherías.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/historycaliforn00victgoog/page/n511/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Luiseño, Cupeño, Kumeyaay and Cahuilla"
+   ],
+   "tags": [
+    "Evictions"
+   ],
+   "symbol": "flame",
+   "notes": "Bancroft gives no names, places or single date; he places it in the decade after 1870. The point is a placeholder in northern San Diego County."
+  },
+  {
+   "id": "after-hoopa-1876",
+   "register_no": null,
+   "name": "Hoopa Valley reservation boundaries proclaimed, 1876",
+   "date": {
+    "iso": "1876-06-23",
+    "display": "23 June 1876",
+    "confidence": "exact"
+   },
+   "coords": [
+    41.05,
+    -123.67
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "The President proclaimed the boundaries of the Hoopa Valley reservation as one of the reserves authorized by the act of 8 April 1864. On 16 October 1891 it was extended to take in a strip one mile wide on each side of the Klamath River from its old limits to the Pacific.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 886 · executive order of 23 June 1876, \"Hupa et al.\".",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n373/mode/1up"
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 942 · executive order of 16 Oct. 1891 extending the reserve down the Klamath.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n429/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Hupa",
+    "Yurok"
+   ],
+   "tags": [
+    "Reservations by executive order, 1873–1892"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce heads the entries \"Hupa et al.\"; Yurok is this map's gloss for the people of the lower Klamath strip."
+  },
+  {
+   "id": "after-agua-caliente-1880",
+   "register_no": null,
+   "name": "Part of the Agua Caliente and Santa Ysabel reserves cancelled, 1880",
+   "date": {
+    "iso": "1880-01-17",
+    "display": "17 Jan 1880",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.28,
+    -116.64
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "A presidential order cancelled the part of the 1875 order that set apart the Agua Caliente reservation, and part of the Santa Ysabel reservation. On 6 May 1889 another order set apart lands in the same district for the Mission Indians, except so much as was covered by the patents issued to J. J. Warner on 16 January 1880 and to Harmon T. Helm on 16 January 1886.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 898 · executive order of 17 Jan. 1880.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n385/mode/1up"
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 934 · executive order of 6 May 1889 and the Warner and Helm patents.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n421/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Cupeño (Agua Caliente)"
+   ],
+   "tags": [
+    "Reservations by executive order, 1873–1892"
+   ],
+   "symbol": "scroll",
+   "notes": "Royce does not say why the 1880 order was made. The patent to Warner is dated the day before; the schedule does not connect the two, and neither does this map. Point near Warner Springs: reading the 1875 Agua Caliente (T. 10 S., R. 3 E.) as Warner's hot springs is this map's identification."
+  },
+  {
+   "id": "after-yuma-1884",
+   "register_no": null,
+   "name": "The Quechan reservation on the California side, 1884",
+   "date": {
+    "iso": "1884-01-09",
+    "display": "9 Jan 1884",
+    "confidence": "exact"
+   },
+   "coords": [
+    32.78,
+    -114.65
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "A presidential order restored to the public domain the Yuma reserve set apart on 6 July 1883 and established a new reserve for the Yumas on the California side of the Colorado River, running from the river to the international boundary.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 912 · executive order of 6 July 1883.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n399/mode/1up"
+    },
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 914 · executive order of 9 Jan. 1884, the new reserve on the California side.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n401/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Quechan (Royce: \"Yuma\")"
+   ],
+   "tags": [
+    "Reservations by executive order, 1873–1892"
+   ],
+   "symbol": "scroll",
+   "notes": "Point on the California bank opposite Yuma."
+  },
+  {
+   "id": "after-mission-relief-1891",
+   "register_no": null,
+   "name": "Act for the relief of the Mission Indians, 1891",
+   "date": {
+    "iso": "1891-01-12",
+    "display": "12 Jan 1891",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.5,
+    -116.9
+   ],
+   "coord_precision": "conjectural",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "Congress authorized the Secretary of the Interior to appoint three commissioners to select a reservation for each band or village of the Mission Indians of California, taking in as far as practicable the lands they then occupied, and authorized allotment in severalty.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 938 · act of 12 Jan. 1891 (Stat. L. xxvi, 712).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n425/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Luiseño, Cupeño, Kumeyaay, Cahuilla and Serrano"
+   ],
+   "tags": [
+    "Reservations by executive order, 1873–1892"
+   ],
+   "symbol": "scroll",
+   "notes": "The act covered all the Mission bands; the point in the hills between Riverside and San Diego counties is symbolic."
+  },
+  {
+   "id": "after-klamath-1892",
+   "register_no": null,
+   "name": "The old Klamath River reservation thrown open, 1892",
+   "date": {
+    "iso": "1892-06-17",
+    "display": "17 June 1892",
+    "confidence": "exact"
+   },
+   "coords": [
+    41.52,
+    -124.0
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "An act of Congress restored the original Klamath River reservation of 1855 to the public domain and provided for allotments to the Indians settled on it.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles C. Royce, Indian Land Cessions in the United States, in Eighteenth Annual Report of the Bureau of American Ethnology, pt. 2 (Washington, 1899), 944 · act of 17 June 1892 (Stat. L. xxvii, 52).",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/annualreportofbu218smit/page/n431/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Yurok"
+   ],
+   "tags": [
+    "Reservations by executive order, 1873–1892"
+   ],
+   "symbol": "scroll",
+   "notes": "Point near the mouth of the Klamath. The Hoopa extension of 1891 covered the same river strip; how the two overlapped is not set out in the schedule."
   }
  ],
  "symbol_min_zoom": 5,
