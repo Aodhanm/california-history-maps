@@ -2,7 +2,7 @@
  "id": "native-california",
  "title": "Native California",
  "subtitle": "The Native nations of California across every period: their homelands, the rancherías the colonial archive names, and their resistance, diplomacy and claims to land from 1769 onward. These are living nations.",
- "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to the end of Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The 'Native history under U.S. rule' layer carries the story from the war of 1846 to the Modoc War of 1873: the killings of the Gold Rush, the state's 1850 Indian law and the forced labor it allowed, armed resistance from the Colorado to the Klamath, the eighteen treaties of 1851–52 that the Senate never ratified, and the reservations and removals that followed. Its sources are Bancroft's chapter on Indian affairs (History of California, vii, ch. 18) and the 1899 federal schedule of land cessions by C. C. Royce, each read page by page; Bancroft wrote in the language of his time, and the summaries here say what he records, not how he judged it. The census figures he gives show the scale: about 32,000 Native people counted in 1852, under 18,000 in 1860, and a little over 16,000 in 1880, counts he himself says missed many. At Clear Lake and on the Russian River in 1850 the map sets the army's own report beside the Pomo account written down by William Ralganal Benson. A layer after 1873 follows the executive-order reservations to 1892 from Royce's schedule, with Bancroft's account of the Mission Indian evictions; it records the land orders more than the people's own lives, and later decades are not yet built. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
+ "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to the end of Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The 'Native history under U.S. rule' layer carries the story from the war of 1846 to the Modoc War of 1873: the killings of the Gold Rush, the state's 1850 Indian law and the forced labor it allowed, armed resistance from the Colorado to the Klamath, the eighteen treaties of 1851–52 that the Senate never ratified, and the reservations and removals that followed. Its sources are Bancroft's chapter on Indian affairs (History of California, vii, ch. 18) and the 1899 federal schedule of land cessions by C. C. Royce, each read page by page; Bancroft wrote in the language of his time, and the summaries here say what he records, not how he judged it. The census figures he gives show the scale: about 32,000 Native people counted in 1852, under 18,000 in 1860, and a little over 16,000 in 1880, counts he himself says missed many. At Clear Lake and on the Russian River in 1850 the map sets the army's own report beside the Pomo account written down by William Ralganal Benson. A layer after 1873 follows the executive-order reservations to 1892 from Royce's schedule, with Bancroft's account of the Mission Indian evictions; Jackson and Kinney's 1883 report adds Native testimony: the Saboba children's letters, the Pala affidavit, and the Temecula and Agua Caliente evictions. Later decades are not yet built. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
  "date_range": [
   1769,
   1892
@@ -25190,7 +25190,7 @@
    "coord_precision": "area",
    "type": "event",
    "layer": "after-1873",
-   "summary": "A presidential order cancelled the part of the 1875 order that set apart the Agua Caliente reservation, and part of the Santa Ysabel reservation. On 6 May 1889 another order set apart lands in the same district for the Mission Indians, except so much as was covered by the patents issued to J. J. Warner on 16 January 1880 and to Harmon T. Helm on 16 January 1886.",
+   "summary": "A presidential order cancelled the part of the 1875 order that set apart the Agua Caliente reservation, and part of the Santa Ysabel reservation. On 6 May 1889 another order set apart lands in the same district for the Mission Indians, except so much as was covered by the patents issued to J. J. Warner on 16 January 1880 and to Harmon T. Helm on 16 January 1886. Jackson and Kinney found the people of Agua Caliente, on Warner's ranch, in \"constant anxiety and terror\" after their village and fields were restored \"to the public domain\" and the ranches patented and sold to Governor Downey. Their aged captain still kept the paper setting off the 1875 reservation of about 1,120 acres, and a memorandum of General Kearny's promise that they should keep their homes \"although the whole State should fill with white men\".",
    "result": "",
    "quote": null,
    "sources": [
@@ -25205,6 +25205,12 @@
      "ca_record": null,
      "ia_leaf_url": null,
      "url": "https://archive.org/details/annualreportofbu218smit/page/n421/mode/1up"
+    },
+    {
+     "citation": "Helen Hunt Jackson and Abbot Kinney, Report on the Condition and Needs of the Mission Indians of California, Made by Special Agents Helen Jackson and Abbot Kinney, to the Commissioner of Indian Affairs (Washington, 1883; dated 13 July 1883), 21 · the Agua Caliente village on Warner's ranch, the captain's papers, the restoration to the public domain.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/reportonconditi00jackgoog/page/n23/mode/1up"
     }
    ],
    "native_groups": [
@@ -25214,7 +25220,7 @@
     "Reservations by executive order, 1873–1892"
    ],
    "symbol": "scroll",
-   "notes": "Royce does not say why the 1880 order was made. The patent to Warner is dated the day before; the schedule does not connect the two, and neither does this map. Point near Warner Springs: reading the 1875 Agua Caliente (T. 10 S., R. 3 E.) as Warner's hot springs is this map's identification."
+   "notes": "Royce does not say why the 1880 order was made. The patent to Warner is dated the day before; neither Royce nor the 1883 report connects the two, and neither does this map. Jackson and Kinney place the Agua Caliente village on Warner's ranch."
   },
   {
    "id": "after-yuma-1884",
@@ -25329,6 +25335,150 @@
    ],
    "symbol": "scroll",
    "notes": "Point near the mouth of the Klamath. The Hoopa extension of 1891 covered the same river strip; how the two overlapped is not set out in the schedule."
+  },
+  {
+   "id": "after-temecula-1875",
+   "register_no": null,
+   "name": "The Temecula people driven from their valley, 1875",
+   "date": {
+    "iso": "1875-09",
+    "display": "Sept 1875",
+    "confidence": "circa"
+   },
+   "coords": [
+    33.49,
+    -117.13
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "The Temecula Indians had lived in the valley \"from time immemorial\", and it lay within the lands of the 1852 treaty. In 1873 a decree of ejectment was obtained against them in the San Francisco courts without their knowledge, and in 1875 the sheriff of San Diego County served it, with orders to take their property to pay the costs of the suit. Part of the people moved three miles to the Pachanga cañon, \"a barren, dry spot\", to stay near the graves of their dead; they sank a well, built new houses and planted. In July 1882 the cañon was set off as a reservation, and by May 1883 the agents found it \"one continuous field of grain\".",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Helen Hunt Jackson and Abbot Kinney, Report on the Condition and Needs of the Mission Indians of California, Made by Special Agents Helen Jackson and Abbot Kinney, to the Commissioner of Indian Affairs (Washington, 1883; dated 13 July 1883), 30–31 · the Pachanga Indians: the 1873 decree, the San Diego Union of 23 Sept. 1875, the move to Pachanga and the 1882 reservation.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/reportonconditi00jackgoog/page/n32/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Luiseño (Temecula; now Pechanga)"
+   ],
+   "tags": [
+    "Evictions"
+   ],
+   "symbol": "flame",
+   "notes": "The report gives the treaty as 3 Jan. 1853; the treaty points on this map date it January 1852. Its account of the eviction rests on the San Diego Union, which it quotes. The point is the Temecula valley."
+  },
+  {
+   "id": "after-pala-affidavit-1882",
+   "register_no": null,
+   "name": "Patricio Soberano and Felipe Joqua swear to their eviction at Pala, 1882",
+   "date": {
+    "iso": "1882-12",
+    "display": "Dec 1882",
+    "confidence": "circa"
+   },
+   "coords": [
+    33.372,
+    -117.082
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "Two Luiseño men of the ranchería of Pala, under the captain José Antonio Sal, swore that they and two others, with their families, twenty-nine people in all, had lived on their land since childhood, with four houses, fenced fields and an irrigation ditch. Arthur Golsh rented part of it from Luis Ardillo, then claimed it all, threatened them, once aimed a pistol at Patricio Soberano, and patented the land while they were living on it. In December 1882 the agent, S. S. Lawson, told them that if they did not leave they would be put off by the sheriff. They asked that the land be returned to them.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Helen Hunt Jackson and Abbot Kinney, Report on the Condition and Needs of the Mission Indians of California, Made by Special Agents Helen Jackson and Abbot Kinney, to the Commissioner of Indian Affairs (Washington, 1883; dated 13 July 1883), 30 · Paper No. 1 appended to Exhibit L: the affidavit, signed before the justice of the peace at Pala.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/reportonconditi00jackgoog/page/n32/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Luiseño (Pala)"
+   ],
+   "tags": [
+    "In their own words"
+   ],
+   "symbol": "scroll",
+   "notes": "Sworn through an interpreter; the words are the affidavit's English. Point at Pala."
+  },
+  {
+   "id": "after-saboba-1883",
+   "register_no": null,
+   "name": "Saboba children write to the President, 1883",
+   "date": {
+    "iso": "1883",
+    "display": "1882–83",
+    "confidence": "circa"
+   },
+   "coords": [
+    33.79,
+    -116.93
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "Saboba, a village of 157 people in the San Jacinto valley, lay inside a Mexican grant whose new owner proposed to eject them unless the government bought his tract. Two schoolchildren under fourteen wrote, without their teacher's help. Ramon Cavavi wrote to the President: \"The white people call San Jacinto rancho their land, and I don't want them to do it. We think it is ours, for God gave it to us first.\" Antonio Leon wrote to Jackson about \"the American people that want to drive us away from our own village of Saboba\". The captain told the agents, \"If the Government says we must go, we must; but we would rather die right here than move.\"",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Helen Hunt Jackson and Abbot Kinney, Report on the Condition and Needs of the Mission Indians of California, Made by Special Agents Helen Jackson and Abbot Kinney, to the Commissioner of Indian Affairs (Washington, 1883; dated 13 July 1883), 17 · Exhibit B, Saboba: the grant, the two letters, and the captain's words.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/reportonconditi00jackgoog/page/n19/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Saboba (the report says Serrano)"
+   ],
+   "tags": [
+    "In their own words"
+   ],
+   "symbol": "scroll",
+   "notes": "The report calls the people Serrano; this map gives the village name and does not settle the identification. Dated by the agents' visits of 1882–83."
+  },
+  {
+   "id": "after-cahuilla-1883",
+   "register_no": null,
+   "name": "The Cahuilla village left outside its own reservation, 1883",
+   "date": {
+    "iso": "1883",
+    "display": "1882–83",
+    "confidence": "circa"
+   },
+   "coords": [
+    33.53,
+    -116.78
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "The agents found the Cahuilla village in the San Jacinto mountains, 150 to 200 people living by stock-raising and sixteen fields, with one plow for the whole village. They had been told the reservation line ran through their hot spring, but at the surveyor-general's office the agents found the spring and the village \"entirely outside the reservation lines\". The people asked only that the government mark their land so they could keep their own stock in and the white men's out, and for tools; the captain would not rest until he saw it written down that ten plows was the least the village needed.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Helen Hunt Jackson and Abbot Kinney, Report on the Condition and Needs of the Mission Indians of California, Made by Special Agents Helen Jackson and Abbot Kinney, to the Commissioner of Indian Affairs (Washington, 1883; dated 13 July 1883), 18 · Exhibit C, the Cahuilla reservation.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/reportonconditi00jackgoog/page/n20/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Cahuilla"
+   ],
+   "tags": [
+    "In their own words"
+   ],
+   "symbol": "scroll",
+   "notes": "Point at the Cahuilla village site in the hills."
   }
  ],
  "symbol_min_zoom": 5,
