@@ -22927,6 +22927,41 @@
    "notes": "Point at San Luis Rey, Hunter's headquarters; the appointments covered the whole territory."
   },
   {
+   "id": "us-cucusuy-1847",
+   "register_no": null,
+   "name": "Cucusuy brings the Yocuya's peace to Vallejo, 1847",
+   "date": {
+    "iso": "1847-05-26",
+    "display": "26 May 1847",
+    "confidence": "exact"
+   },
+   "coords": [
+    38.2933,
+    -122.458
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Vallejo, newly charged with the northern tribes, sent runners telling them the government wished to make peace, hear their complaints and protect them, and offered passports. A few days later Dr. Bale, a rancher of the frontier, brought in a captain named Cucusuy with ten men. On behalf of the chief of the Yocuya he handed over what his people had taken \"in action of war\": a rifle, a musket, a sabre, bullets, saddles and five horses. Vallejo found on inquiry that the Indians had armed to defend their women and children, whom men had tried to take from them by violence. Cucusuy promised to return within a month with the chief of the Calnuy to make peace.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 314–15 · M. G. Vallejo to Gen. S. W. Kearny, Sonoma, 26 May 1847, abstracted in Spanish by the copyist, with the list of articles signed by Vallejo.",
+     "ca_record": "ca63-d443",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n316"
+    }
+   ],
+   "native_groups": [
+    "Yocuya and Calnuy (names as recorded)"
+   ],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "scroll",
+   "notes": "Savage's Spanish abstract: the words are his, and \"tomados en acción de guerra\" is rendered here. The record does not say who tried to take the women and children. Yocuya and Calnuy are given as the record spells them; this map does not identify them with a modern people. Point at Sonoma, where the meeting took place."
+  },
+  {
    "id": "us-armijo-raid-1847",
    "register_no": null,
    "name": "Thirteen killed and thirty-seven taken as slaves north of Sutter's Fort, 1847",
@@ -23005,6 +23040,41 @@
    "notes": "Sutter's report, as abstracted by Savage. \"Plains Miwok\" is this map's label for the Cosumnes people. The village is not located beyond \"20 miles from here\"; the point on the lower Cosumnes is conjectural."
   },
   {
+   "id": "us-brackett-clear-lake-1847",
+   "register_no": null,
+   "name": "The army proposes a pass law for Indians on horseback, 1847",
+   "date": {
+    "iso": "1847-07-16",
+    "display": "16 July 1847",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.0,
+    -122.84
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "At General Vallejo's request Captain Brackett, commanding at Sonoma, reported that Indians near Clear Lake had been killing cattle and horses of Salvador Vallejo, perhaps two or three a week for a year or more: the cattle for food, the horses by wandering tribes \"con motivo de venganza\", for revenge. He proposed that every Indian seen on horseback without a pass from his master be arrested and punished.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 301–2 (stamped 302–3) · J. E. Brackett to Gov. Mason, Sonoma, 16 July 1847; \"Docº en inglés\", abstracted in Spanish by the copyist.",
+     "ca_record": "ca63-d429",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n304"
+    }
+   ],
+   "native_groups": [
+    "Pomo"
+   ],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "scroll",
+   "notes": "Brackett does not say what the revenge was for. Salvador Vallejo led the 1843 Clear Lake attack on this map (time-clear-lake-1843); any link between the two is not in this record. \"Pomo\" is this map's label for the lake people."
+  },
+  {
    "id": "us-armijo-acquitted-1847",
    "register_no": null,
    "name": "The three men acquitted of the 1847 killings",
@@ -23020,10 +23090,20 @@
    "coord_precision": "conjectural",
    "type": "event",
    "layer": "us-period",
-   "summary": "Mason named Vallejo and Sutter, the two sub-agents, as special judges to try Armijo, Smith and Egger. On 25 and 26 October the three were tried separately and acquitted by juries that Boggs and Vallejo called \"intelligent & respectable\". The commander at Sonoma wrote that Sutter had not taken an affidavit against them until that month and that it was \"very singular & imperfect\". Brackett added that the acquitted men wanted the governor's help to get redress for their confinement and lost crops. Costs came to $1,789.50.",
+   "summary": "Mason named Vallejo and Sutter, the two sub-agents, as special judges to try Armijo, Smith and Egger. Vallejo opened the court at Sutter's Fort on 31 August. Armijo was too ill to attend and the accuser did not appear; Samuel Smith, speaking for the people of the upper Sacramento, said Indians had found several unburied bodies they believed were killed by Armijo's party, but he and all the witnesses lived some 200 miles up the river and the witnesses, Indians, were sick with fever. Vallejo put the trial off to 18 October and, finding no impartial jury there, proposed moving it. On 25 and 26 October the three were tried separately and acquitted by juries that Boggs and Vallejo called \"intelligent & respectable\". The commander at Sonoma wrote that Sutter had not taken an affidavit against them until that month and that it was \"very singular & imperfect\"; a month earlier he had called Armijo a man highly esteemed by all. Costs came to $1,789.50.",
    "result": "",
    "quote": null,
    "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 292–93 (stamped 293–94) · M. G. Vallejo to the Governor, Sonoma, 7 Sept. 1847: the court at Sutter's Fort, the absent accuser, the sick witnesses, the adjournment; abstracted in Spanish by the copyist.",
+     "ca_record": "ca63-d421",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n295"
+    },
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 313 · J. E. Brackett to Gov. Mason, Sonoma, 20 Sept. 1847: Armijo returned to jail, \"persona altamente estimada de todos\".",
+     "ca_record": "ca63-d441",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n315"
+    },
     {
      "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 124–25 · L. W. Boggs and M. G. Vallejo to Gov. Mason, Sonoma, 30 Oct. 1847, \"Proceedings in trial of Antº Armijo, Robt. Smith & Jnº W. Eaker, accused of murder of Indians\", with Capt. J. E. Brackett's letter of the 27th and Mason's order.",
      "ca_record": "ca63-d225",
@@ -23076,6 +23156,41 @@
    "notes": "The words are Hartnell's English, copied by Savage, not Vallejo's Spanish. The C-A 63 catalogue folds this letter into its record 189 (4 Aug. 1849); the leaf shows it as a separate document of 1847."
   },
   {
+   "id": "us-hunter-pala-1848",
+   "register_no": null,
+   "name": "Hunter reports wheat sown at Pala, 1848",
+   "date": {
+    "iso": "1848-01-31",
+    "display": "31 Jan 1848",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.3653,
+    -117.0767
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "J. D. Hunter, sub-agent for the southern Indians, reported that he had raised a small crop of wheat on the mission farm at Pala and had induced the Indians to do the same \"on their own hook\".",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 62–63 · J. D. Hunter, Sub-Indn. Agt., Los Angeles, 31 Jan. 1848, \"Efforts for improvg. condn. of the Indians\".",
+     "ca_record": "ca63-d157",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n63"
+    }
+   ],
+   "native_groups": [
+    "Luiseño (Pala)"
+   ],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "scroll",
+   "notes": "Hunter's own report of his work. \"Luiseño\" is this map's label; the record says \"the Indians\". Point at the Pala asistencia."
+  },
+  {
    "id": "us-stevenson-idle-1848",
    "register_no": null,
    "name": "Stevenson orders \"idle Indians\" to find masters or be put to labor, 1848",
@@ -23109,6 +23224,39 @@
    "notes": "The order is Savage's abstract with quoted words. San Antonio and San Rafael are ranchos near Los Angeles; the point is the Los Angeles plaza."
   },
   {
+   "id": "us-juan-jose-1848",
+   "register_no": null,
+   "name": "Juan José asks to be released from a $50 liquor fine, 1848",
+   "date": {
+    "iso": "1848-05-05",
+    "display": "5 May 1848",
+    "confidence": "exact"
+   },
+   "coords": [
+    34.4208,
+    -119.6982
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Juan José, an Indian of Santa Barbara, petitioned the governor to remit a $50 fine a judge had imposed on him for getting drunk, against the ban on selling liquor to Indians. He said a policeman had threatened him with a flogging and he had named the man who sold him the wine to save himself; the judge did not believe him. His master paid the fine, and Juan José was bound to repay it with a year of his own labor.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, stamped pp. 348–49 (ink 362–63) · \"Juan José (indio) al Gobernador\", Santa Barbara, 5 May 1848, abstracted in Spanish by the copyist.",
+     "ca_record": "ca63-d489",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n350"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "One of the few records in this volume in a Native person's own name. The petition is known only from the copyist's Spanish abstract. The C-A 63 catalogue dates it 1846; the leaf reads 1848. The outcome is not recorded. Point at the Santa Barbara pueblo."
+  },
+  {
    "id": "us-jose-de-jesus-1848",
    "register_no": null,
    "name": "José de Jesús makes peace with the alcalde of San José, 1848",
@@ -23124,10 +23272,15 @@
    "coord_precision": "place",
    "type": "event",
    "layer": "us-period",
-   "summary": "The alcalde of San José, Charles White, reported that José de Jesús, chief of a San Joaquin people, had met him twice with four or five other chiefs. He acknowledged that he had been at war with the former government of California and promised to keep the peace and to stop taking horses; he was given presents and passports for his people. The Californios protested that he was an outlaw. White said he had kept his word and helped find other horse thieves, and that he was sending word he would come to town on 13 August with women and children he had lately captured in wars with neighbouring peoples.",
+   "summary": "In April 1848 a chief named José Jesús came to the alcalde of San José, Charles White, with some of his people and said neighbouring peoples were constantly stealing horses, women and children; he wished to make war on them. He was told the government would not sanction war, but that if his villages were attacked he had the right to defend them, and that prisoners must be brought to the alcalde. In July White reported further meetings with José de Jesús, \"chief of a tribe of San Joaquin Indians\", and four or five other chiefs: he acknowledged he had been at war with the former government of California and promised to keep the peace and stop taking horses, and was given presents and passports for his people. The Californios protested that he was an outlaw. White said he had kept his word and helped find other horse thieves, and that he was coming to town on 13 August with women and children he had lately captured in wars with neighbouring peoples.",
    "result": "",
    "quote": null,
    "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 42–43 · Charles White, Alcalde, to Gov. Mason, San José, 29 Apr. 1848: \"José Jesus, Chief of an Indn. tribe\".",
+     "ca_record": "ca63-d115",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n44"
+    },
     {
      "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 74–75 · Alcalde Chas. White to Gov. Mason, San José, 16 July 1848, \"Arrangt. with Indn. Chief – Hostility of Californians in dist. to foreigners – Salvio Pacheco\".",
      "ca_record": "ca63-d171",
@@ -23141,7 +23294,7 @@
     "U.S. conquest, 1846–1848"
    ],
    "symbol": "scroll",
-   "notes": "The alcalde's account. \"Yokuts\" is this map's label; the record says \"a tribe of San Joaquin Indians\". The point is the pueblo of San José, where the meetings were held."
+   "notes": "The alcalde's account. \"Yokuts\" is this map's label; the record says \"a tribe of San Joaquin Indians\". The point is the pueblo of San José, where the meetings were held. The April entry does not name his people; reading him as the same chief rests on White's July report of two earlier meetings. The C-A 63 catalogue (row 115) puts the April passage under Robert Clift at San Diego; on the leaf it is part of White's letter, and Clift's entry follows it."
   },
   {
    "id": "us-kelsey-cattle-1848",
@@ -23274,10 +23427,15 @@
    "coord_precision": "place",
    "type": "event",
    "layer": "us-period",
-   "summary": "Sutter, as sub-agent for the Sacramento district, wrote to General Smith that trouble between whites and Indians was growing more alarming. Bands of whites were forming every day to take and kill every Indian they met, innocent or guilty; Indians living near his property were in terror, and some who had escaped being killed had come to him for protection. The men were mostly newcomers from Oregon, and the cry now was \"Exterminate the Indians, let there be a war of extermination\". He asked for a force to be sent at once to protect the Indians.",
+   "summary": "Sutter, as sub-agent for the Sacramento district, wrote to General Smith that trouble between whites and Indians was growing more alarming. Bands of whites were forming every day to take and kill every Indian they met, innocent or guilty; Indians living near his property were in terror, and some who had escaped being killed had come to him for protection. The men were mostly newcomers from Oregon, and the cry now was \"Exterminate the Indians, let there be a war of extermination\". He asked for a force to be sent at once to protect the Indians. Four days earlier he had written that in most cases the whites began the trouble and were the aggressors, that Indians who committed a cruelty did so for revenge, and that whites working nearby killed and scalped every Indian they found alone.",
    "result": "",
    "quote": null,
    "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 293–94 (stamped 294–95) · Sutter to Gen. P. F. Smith, Sacramento, 20 Apr. 1849, \"Sobre disturbios entre indios y blancos\"; \"Docº en inglés\", abstracted in Spanish by the copyist.",
+     "ca_record": "ca63-d422",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n296"
+    },
     {
      "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 304 (stamped 305) · J. A. Sutter, Sub-Ind. Agt., to Gen. P. F. Smith, Sacramento, 24 Apr. 1849; \"Docº en inglés\", abstracted in Spanish by the copyist, the cry quoted in English with \"(sic)\".",
      "ca_record": "ca63-d432",
@@ -23289,7 +23447,7 @@
     "Gold Rush and statehood, 1848–1852"
    ],
    "symbol": "scroll",
-   "notes": "The copyist summarised Sutter's English letter in Spanish and kept the cry in English; the summary around it is his. The C-A 63 catalogue lists a fuller related letter of 30 Apr. 1849 (row 422), not read here."
+   "notes": "The copyist summarised Sutter's English letter in Spanish and kept the cry in English; the summary around it is his. The C-A 63 catalogue dates the related letter (row 422) 30 Apr.; the leaf reads 20 Apr."
   },
   {
    "id": "us-juan-antonio-1849",
