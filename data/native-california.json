@@ -22927,6 +22927,117 @@
    "notes": "Point at San Luis Rey, Hunter's headquarters; the appointments covered the whole territory."
   },
   {
+   "id": "us-armijo-raid-1847",
+   "register_no": null,
+   "name": "Thirteen killed and thirty-seven taken as slaves north of Sutter's Fort, 1847",
+   "date": {
+    "iso": "1847-06",
+    "display": "late June 1847",
+    "confidence": "circa"
+   },
+   "coords": [
+    39.4,
+    -121.7
+   ],
+   "coord_precision": "conjectural",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Antonio María Armijo, a Californio, with Robert Smith (\"Growling Smith\") and John Egger, both foreigners living in the Sonoma district, came to a ranchería about sixty miles north of Fort Sutter. The people received them kindly and fed them; after half an hour the three attacked them, killed thirteen and carried off thirty-seven prisoners \"as slaves\". Sutter reported it to Governor Mason, who had the three men arrested.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 89 · Sutter to Gov. Mason, New Helvetia, 12 July 1847, \"Indian murders in Sacramto. valley & other outrages by whites\".",
+     "ca_record": "ca63-d185",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n90"
+    },
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 90 · Capt. Folsom to Gov. Mason, San Francisco, 15 Aug. 1847: Armijo, Smith and Egger arrested, \"one at Sutter's, one at Sonoma, & the other here\".",
+     "ca_record": "ca63-d186",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n91"
+    },
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 125 · Mason's order quoted in the trial record: the three charged \"with the murder as well as the capturing & carrying off into slavery of several peaceable Indians some time abt. the latter part of June or early in July 1847\".",
+     "ca_record": "ca63-d225",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n126"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "flame",
+   "notes": "Sutter wrote on 12 July that it happened two weeks before; the charge says late June or early July. The record does not name the people or the ranchería. Sixty miles north of the fort is the only location given, so the point is conjectural. The C-A 63 catalogue calls this \"the Cosumnes raid\"; the leaf puts it sixty miles north, and the Cosumnes complaint in the same letter is a separate case."
+  },
+  {
+   "id": "us-cosumnes-chief-1847",
+   "register_no": null,
+   "name": "A Cosumnes chief whipped and his house cut up, 1847",
+   "date": {
+    "iso": "1847-07-10",
+    "display": "10 July 1847",
+    "confidence": "exact"
+   },
+   "coords": [
+    38.4,
+    -121.3
+   ],
+   "coord_precision": "conjectural",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "A chief of the people Sutter calls the \"Yusumney\", living on the Cosumnes River about twenty miles from the fort, came to complain that two Californios, Rafael Altamirano and Higuera, had come to his village on the 10th and taken horses that Lieutenant Revere of the U.S. Navy had left with them, with vouchers. They \"whipped the chief severely, cut up his hut, & otherwise abused them\". Orders were issued for their arrest, but they escaped.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 89 · Sutter to Gov. Mason, New Helvetia, 12 July 1847, \"Indian murders in Sacramto. valley & other outrages by whites\".",
+     "ca_record": "ca63-d185",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n90"
+    }
+   ],
+   "native_groups": [
+    "Plains Miwok (Sutter's \"Yusumney\")"
+   ],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "flame",
+   "notes": "Sutter's report, as abstracted by Savage. \"Plains Miwok\" is this map's label for the Cosumnes people. The village is not located beyond \"20 miles from here\"; the point on the lower Cosumnes is conjectural."
+  },
+  {
+   "id": "us-armijo-acquitted-1847",
+   "register_no": null,
+   "name": "The three men acquitted of the 1847 killings",
+   "date": {
+    "iso": "1847-10-25",
+    "display": "25–26 Oct 1847",
+    "confidence": "exact"
+   },
+   "coords": [
+    38.2933,
+    -122.458
+   ],
+   "coord_precision": "conjectural",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Mason named Vallejo and Sutter, the two sub-agents, as special judges to try Armijo, Smith and Egger. On 25 and 26 October the three were tried separately and acquitted by juries that Boggs and Vallejo called \"intelligent & respectable\". The commander at Sonoma wrote that Sutter had not taken an affidavit against them until that month and that it was \"very singular & imperfect\". Brackett added that the acquitted men wanted the governor's help to get redress for their confinement and lost crops. Costs came to $1,789.50.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 124–25 · L. W. Boggs and M. G. Vallejo to Gov. Mason, Sonoma, 30 Oct. 1847, \"Proceedings in trial of Antº Armijo, Robt. Smith & Jnº W. Eaker, accused of murder of Indians\", with Capt. J. E. Brackett's letter of the 27th and Mason's order.",
+     "ca_record": "ca63-d225",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n125"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "scroll",
+   "notes": "Mason's order was for a court \"at or near Sutter's Fort\"; the leaves read do not say where it finally sat, and the report and Brackett's letter both came from Sonoma, so the point is conjectural. Savage's heading spells the third man \"Eaker\"; the order and Folsom say Egger."
+  },
+  {
    "id": "us-vallejo-iron-hand-1847",
    "register_no": null,
    "name": "Vallejo, as sub-agent, asks for \"an iron hand\", 1847",
@@ -22963,6 +23074,74 @@
    ],
    "symbol": "scroll",
    "notes": "The words are Hartnell's English, copied by Savage, not Vallejo's Spanish. The C-A 63 catalogue folds this letter into its record 189 (4 Aug. 1849); the leaf shows it as a separate document of 1847."
+  },
+  {
+   "id": "us-stevenson-idle-1848",
+   "register_no": null,
+   "name": "Stevenson orders \"idle Indians\" to find masters or be put to labor, 1848",
+   "date": {
+    "iso": "1848-02-04",
+    "display": "4 Feb 1848",
+    "confidence": "exact"
+   },
+   "coords": [
+    34.0576,
+    -118.2377
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Colonel Stevenson, commanding the southern district, instructed the auxiliary alcalde Hilario Morillo, for San Antonio, San Rafael and the nearby ranchos, to require \"all idle Inds. or other persons who have no masters or employers\" to find a home or work, or be arrested and set to labor for the public or for anyone who would employ them for their food and clothing.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 85–86 · Col. Stevenson, Los Angeles, 4 Feb. 1848, instructions to Auxiliary Alcalde Hilario Morillo.",
+     "ca_record": "ca63-d182",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n86"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "scroll",
+   "notes": "The order is Savage's abstract with quoted words. San Antonio and San Rafael are ranchos near Los Angeles; the point is the Los Angeles plaza."
+  },
+  {
+   "id": "us-jose-de-jesus-1848",
+   "register_no": null,
+   "name": "José de Jesús makes peace with the alcalde of San José, 1848",
+   "date": {
+    "iso": "1848-07-16",
+    "display": "16 July 1848",
+    "confidence": "exact"
+   },
+   "coords": [
+    37.3369,
+    -121.8939
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "The alcalde of San José, Charles White, reported that José de Jesús, chief of a San Joaquin people, had met him twice with four or five other chiefs. He acknowledged that he had been at war with the former government of California and promised to keep the peace and to stop taking horses; he was given presents and passports for his people. The Californios protested that he was an outlaw. White said he had kept his word and helped find other horse thieves, and that he was sending word he would come to town on 13 August with women and children he had lately captured in wars with neighbouring peoples.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 74–75 · Alcalde Chas. White to Gov. Mason, San José, 16 July 1848, \"Arrangt. with Indn. Chief – Hostility of Californians in dist. to foreigners – Salvio Pacheco\".",
+     "ca_record": "ca63-d171",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n75"
+    }
+   ],
+   "native_groups": [
+    "Yokuts (San Joaquin)"
+   ],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "scroll",
+   "notes": "The alcalde's account. \"Yokuts\" is this map's label; the record says \"a tribe of San Joaquin Indians\". The point is the pueblo of San José, where the meetings were held."
   },
   {
    "id": "us-kelsey-cattle-1848",
@@ -23080,6 +23259,39 @@
    "notes": "Benson was born about 1862 and was not a witness; Radin, introducing him, says the narrative \"will doubtless be received with a certain amount of caution\" but finds nothing in it \"inherently incredible\". Benson names the villages Qu-Lah-Na-Poh (west) and Xa-Bah-Na-Poh (east). The Sherman memoir in CHSQ 24 (1945), 51, puts the killing in early spring 1850; Bancroft and Radin both say 1849. The point is the lake shore near Kelseyville, not the house site."
   },
   {
+   "id": "us-sutter-extermination-1849",
+   "register_no": null,
+   "name": "Sutter reports the cry \"Exterminate the Indians\", 1849",
+   "date": {
+    "iso": "1849-04-24",
+    "display": "24 Apr 1849",
+    "confidence": "exact"
+   },
+   "coords": [
+    38.5725,
+    -121.4711
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Sutter, as sub-agent for the Sacramento district, wrote to General Smith that trouble between whites and Indians was growing more alarming. Bands of whites were forming every day to take and kill every Indian they met, innocent or guilty; Indians living near his property were in terror, and some who had escaped being killed had come to him for protection. The men were mostly newcomers from Oregon, and the cry now was \"Exterminate the Indians, let there be a war of extermination\". He asked for a force to be sent at once to protect the Indians.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 304 (stamped 305) · J. A. Sutter, Sub-Ind. Agt., to Gen. P. F. Smith, Sacramento, 24 Apr. 1849; \"Docº en inglés\", abstracted in Spanish by the copyist, the cry quoted in English with \"(sic)\".",
+     "ca_record": "ca63-d432",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n307"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "The copyist summarised Sutter's English letter in Spanish and kept the cry in English; the summary around it is his. The C-A 63 catalogue lists a fuller related letter of 30 Apr. 1849 (row 422), not read here."
+  },
+  {
    "id": "us-juan-antonio-1849",
    "register_no": null,
    "name": "Juan Antonio of San Gabriel hanged at Los Angeles, 1849",
@@ -23148,6 +23360,41 @@
    ],
    "symbol": "scroll",
    "notes": "The complaint reaches us only through the alcalde. \"Ohlone\" is this map's label; the record says \"Indians\" and \"natives of the place\". Point at the mission site."
+  },
+  {
+   "id": "us-santa-clara-protest-1849",
+   "register_no": null,
+   "name": "Santa Clara mission Indians protest the sale of mission property, 1849",
+   "date": {
+    "iso": "1849-07-20",
+    "display": "20 July 1849",
+    "confidence": "exact"
+   },
+   "coords": [
+    37.349,
+    -121.941
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Several Indians of Santa Clara mission protested to the alcalde of San José, Antonio María Pico, against the sale of mission property planned by the priest, Father Real. Pico sent the protest on to the governor himself.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 261 (stamped 262) · \"Protesta de varios indígenas de la Misión\" to Alcalde Antº Mª Pico, Santa Clara, 20 July 1849.",
+     "ca_record": "ca63-d390",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n264"
+    }
+   ],
+   "native_groups": [
+    "Ohlone (Santa Clara)"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Savage copied only a one-line register entry; the protest itself is not in the copy. \"Ohlone\" is this map's label. Point at the mission site."
   },
   {
    "id": "us-sonoma-killing-1849",
