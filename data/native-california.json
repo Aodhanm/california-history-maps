@@ -22902,7 +22902,7 @@
    "coord_precision": "place",
    "type": "event",
    "layer": "us-period",
-   "summary": "The U.S. military government began naming Indian agents in 1847: M. G. Vallejo as sub-agent for the Sonoma region to Clear Lake, Sutter for the Sacramento and San Joaquin, and J. D. Hunter for the south with headquarters at San Luis Rey. Bancroft says they had power only to admonish and watch over the people in their charge.",
+   "summary": "The U.S. military government began naming Indian agents in 1847: M. G. Vallejo as sub-agent for the Sonoma region to Clear Lake, Sutter for the Sacramento and San Joaquin, and J. D. Hunter for the south with headquarters at San Luis Rey. Bancroft says they had power only to admonish and watch over the people in their charge. At San Luis Rey on 25 August 1847 Colonel Stevenson told about 150 Indian men and women, through a chief who spoke Spanish, that an agent was being appointed among them, and promised them protection \"if well behaved\" and punishment if not.",
    "result": "",
    "quote": null,
    "sources": [
@@ -22910,6 +22910,51 @@
      "citation": "Hubert Howe Bancroft, History of California, vol. VII (1860–1890) (San Francisco: History Company, 1890), ch. 18, 477 and n. · the 1847 appointments, the salaries, and the limits of the agents' power.",
      "ca_record": null,
      "ia_leaf_url": null
+    },
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 92–93 · Col. Stevenson to Gov. Mason, Los Angeles, 1 Sept. 1847, \"abt. San Luis Rey Inds. & property of the mission\".",
+     "ca_record": null,
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n93"
+    }
+   ],
+   "native_groups": [
+    "Luiseño (San Luis Rey)"
+   ],
+   "tags": [
+    "U.S. conquest, 1846–1848"
+   ],
+   "symbol": "scroll",
+   "notes": "Point at San Luis Rey, Hunter's headquarters; the appointments covered the whole territory."
+  },
+  {
+   "id": "us-vallejo-iron-hand-1847",
+   "register_no": null,
+   "name": "Vallejo, as sub-agent, asks for \"an iron hand\", 1847",
+   "date": {
+    "iso": "1847-10-30",
+    "display": "30 Oct 1847",
+    "confidence": "exact"
+   },
+   "coords": [
+    38.2933,
+    -122.458
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Writing to Governor Mason as the new sub-agent for the Sonoma district, M. G. Vallejo said he had sought \"the means of regulating the management\" of Indians but had \"found no other but rigor\". He called them a \"singular, unhappy, and degraded race\" that needed the government's protection and at the same time \"should feel the weight of an iron hand\".",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 94–95 · Vallejo to Mason, Sonoma, 30 Oct. 1847, \"On Inds. & their Character. Futile efforts to civilize them\"; original in Spanish, translated in the margin by W. E. P. Hartnell, Government interpreter.",
+     "ca_record": null,
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n95"
+    },
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 16 · office note: \"Mariano G. Vallejo, Sub-Indn. Agent\", Sonoma, 30 Oct. 1847.",
+     "ca_record": null,
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n16"
     }
    ],
    "native_groups": [],
@@ -22917,7 +22962,42 @@
     "U.S. conquest, 1846–1848"
    ],
    "symbol": "scroll",
-   "notes": "Point at San Luis Rey, Hunter's headquarters; the appointments covered the whole territory."
+   "notes": "The words are Hartnell's English, copied by Savage, not Vallejo's Spanish. The C-A 63 catalogue folds this letter into its record 189 (4 Aug. 1849); the leaf shows it as a separate document of 1847."
+  },
+  {
+   "id": "us-kelsey-cattle-1848",
+   "register_no": null,
+   "name": "Andrew Kelsey reports cattle killed at Clear Lake, 1848",
+   "date": {
+    "iso": "1848-11-27",
+    "display": "27 Nov 1848",
+    "confidence": "exact"
+   },
+   "coords": [
+    39.0,
+    -122.84
+   ],
+   "coord_precision": "area",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "A year before he was killed, Andrew Kelsey wrote from Clear Lake to his brother Benjamin that he could find only 100 head of cattle and 23 oxen, that several had arrow wounds, and that an Indian told him the Indians were killing the cattle. He asked his brother to see the Indian agent about it. Benson's Pomo account of 1932 gives the other side: hunger in the two villages Kelsey and Stone held.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 308 · Andrés Kelsey to Benjamín Kelsey, Clear Lake, 27 Nov. 1848; \"Docº en inglés\", abstracted in Spanish by the copyist: \"varias reses con flechazos… los indios están matando el ganado… vea al agente de indios\".",
+     "ca_record": "ca63-d435",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n310"
+    }
+   ],
+   "native_groups": [
+    "Pomo"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "Savage abstracted the English letter in Spanish, so the wording is his. The point is the same lake-shore point as the 1849 killing."
   },
   {
    "id": "us-coloma-killings",
@@ -22998,6 +23078,109 @@
    ],
    "symbol": "flame",
    "notes": "Benson was born about 1862 and was not a witness; Radin, introducing him, says the narrative \"will doubtless be received with a certain amount of caution\" but finds nothing in it \"inherently incredible\". Benson names the villages Qu-Lah-Na-Poh (west) and Xa-Bah-Na-Poh (east). The Sherman memoir in CHSQ 24 (1945), 51, puts the killing in early spring 1850; Bancroft and Radin both say 1849. The point is the lake shore near Kelseyville, not the house site."
+  },
+  {
+   "id": "us-juan-antonio-1849",
+   "register_no": null,
+   "name": "Juan Antonio of San Gabriel hanged at Los Angeles, 1849",
+   "date": {
+    "iso": "1849-05-10",
+    "display": "10 May 1849",
+    "confidence": "exact"
+   },
+   "coords": [
+    34.0576,
+    -118.2377
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "Juan Antonio, a neophyte of San Gabriel mission, was charged with many murders, burglary, theft, and aiding the horse thieves of the Tulares. The alcalde, Foster, tried him with a jury of six; he was convicted and hanged on 10 May at half past five in the afternoon, with the curate beside him on the scaffold. Foster called him \"a terror to the community\" for fifteen years.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, p. 52 · Alcalde Foster to the Governor, Los Angeles, 13 May 1849, \"Execution of an Indn. criminal\".",
+     "ca_record": "ca63-d133",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n53"
+    }
+   ],
+   "native_groups": [
+    "Tongva (San Gabriel)"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "The charges are the alcalde's; no defence or other account is in the record. \"Tongva\" for a San Gabriel neophyte is this map's label; the record says only \"neophyte of San Gabriel\". The point is the Los Angeles plaza."
+  },
+  {
+   "id": "us-santa-cruz-1849",
+   "register_no": null,
+   "name": "Santa Cruz Indians claim the mission horses, 1849",
+   "date": {
+    "iso": "1849-06-15",
+    "display": "15 June 1849",
+    "confidence": "exact"
+   },
+   "coords": [
+    36.9775,
+    -122.029
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "The Indians of Santa Cruz complained to the alcalde, J. L. Majors, that the priest was trying to sell horses at the mission that were theirs to use, and local people told him the Indians were held to be the lawful owners. Majors asked the governor whether the priest could sell. W. E. P. Hartnell answered privately the next day that the priest had \"no right at all to sell any real estate\" of the mission, \"whether belonging to the mission, to Govt or to the Indians\", and that such sales should be stopped.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 51–52 · J. L. Majors, alcalde, to the Governor, Santa Cruz, 15 June 1849, \"sale of property by priest\", with Hartnell's reply of the 16th.",
+     "ca_record": "ca63-d131",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n52"
+    }
+   ],
+   "native_groups": [
+    "Ohlone (Santa Cruz)"
+   ],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "scroll",
+   "notes": "The complaint reaches us only through the alcalde. \"Ohlone\" is this map's label; the record says \"Indians\" and \"natives of the place\". Point at the mission site."
+  },
+  {
+   "id": "us-sonoma-killing-1849",
+   "register_no": null,
+   "name": "An Indian man shot at Sonoma after a flogging, 1849",
+   "date": {
+    "iso": "1849-08-03",
+    "display": "3 Aug 1849",
+    "confidence": "exact"
+   },
+   "coords": [
+    38.2933,
+    -122.458
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "us-period",
+   "summary": "An Indian man accused of insulting Benjamin Kelly's wife was tried before the magistrate at Sonoma and given 100 lashes. After he was released, Kelly and several others went after him, and Kelly \"deliberately drew a pistol and shot him thro' the head\". The sub-agent Vallejo, who found him dying, reported that murders and outrages against Indians were \"frequent & committed with impunity\".",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "St. Pap., Unbound Documents (BANC MSS C-A 63), Savage copy, pp. 93–94 · Sub-Indian Agent Vallejo to the Governor, Sonoma, 4 Aug. 1849, \"Murder of an Indn. – outrages upon Indians frequent & unpunished – stringt. measures needed\".",
+     "ca_record": "ca63-d189",
+     "ia_leaf_url": "https://archive.org/details/bancarchca_82_05/page/n94"
+    }
+   ],
+   "native_groups": [],
+   "tags": [
+    "Gold Rush and statehood, 1848–1852"
+   ],
+   "symbol": "flame",
+   "notes": "Savage's abstract with quoted passages. \"On 3d inst.\" in a letter of 4 Aug. gives 3 Aug. for the shooting; the C-A 63 catalogue reads \"3rd Sept[?]\". The record does not name the man or his people. No trial of Kelly is recorded here."
   },
   {
    "id": "us-lyon-1850",
