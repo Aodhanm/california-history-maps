@@ -2,10 +2,10 @@
  "id": "native-california",
  "title": "Native California",
  "subtitle": "The Native nations of California across every period: their homelands, the rancherías the colonial archive names, and their resistance, diplomacy and claims to land from 1769 onward. These are living nations.",
- "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to the end of Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The 'Native history under U.S. rule' layer carries the story from the war of 1846 to the Modoc War of 1873: the killings of the Gold Rush, the state's 1850 Indian law and the forced labor it allowed, armed resistance from the Colorado to the Klamath, the eighteen treaties of 1851–52 that the Senate never ratified, and the reservations and removals that followed. Its sources are Bancroft's chapter on Indian affairs (History of California, vii, ch. 18) and the 1899 federal schedule of land cessions by C. C. Royce, each read page by page; Bancroft wrote in the language of his time, and the summaries here say what he records, not how he judged it. The census figures he gives show the scale: about 32,000 Native people counted in 1852, under 18,000 in 1860, and a little over 16,000 in 1880, counts he himself says missed many. At Clear Lake and on the Russian River in 1850 the map sets the army's own report beside the Pomo account written down by William Ralganal Benson. A layer after 1873 follows the executive-order reservations to 1892 from Royce's schedule, with Bancroft's account of the Mission Indian evictions; Jackson and Kinney's 1883 report adds Native testimony: the Saboba children's letters, the Pala affidavit, and the Temecula and Agua Caliente evictions. Later decades are not yet built. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
+ "abstract": "Native California did not end at contact, and it did not end in 1848. This map keeps the nations at its center across every period the site covers. The territory layer shows the homelands as the Handbook of North American Indians reconstructs them for the eve of contact (vol. 8, California, 1978; vol. 10, Southwest, 1983, and vol. 11, Great Basin, 1986, for the Colorado River, desert and Great Basin peoples, as each polygon's citation records): a baseline, not a date at which Native history stopped. The lines are the best available reconstruction, not exact borders; territories interlocked and shifted, and nations draw them differently. Language-family colors follow the Handbook; the larger groupings (Hokan, Penutian) are conventional and unproven. Over that baseline, the 'Native history through time' layer follows Native actors from the first Kumeyaay resistance in 1769 through the Spanish missions and presidios to the end of Mexican California: risings, diplomacy, intelligence, and the claims to land made under Mexican law. Every one of those points is an event already checked against its source on another map of this site, and carries that source. The archive-ranchería layer names communities as the colonial record wrote them. The 'Native history under U.S. rule' layer carries the story from the war of 1846 to the Modoc War of 1873: the killings of the Gold Rush, the state's 1850 Indian law and the forced labor it allowed, armed resistance from the Colorado to the Klamath, the eighteen treaties of 1851–52 that the Senate never ratified, and the reservations and removals that followed. Its sources are Bancroft's chapter on Indian affairs (History of California, vii, ch. 18) and the 1899 federal schedule of land cessions by C. C. Royce, each read page by page; Bancroft wrote in the language of his time, and the summaries here say what he records, not how he judged it. The census figures he gives show the scale: about 32,000 Native people counted in 1852, under 18,000 in 1860, and a little over 16,000 in 1880, counts he himself says missed many. At Clear Lake and on the Russian River in 1850 the map sets the army's own report beside the Pomo account written down by William Ralganal Benson. A layer after 1873 follows the executive-order reservations to 1892 from Royce's schedule, with Bancroft's account of the Mission Indian evictions; Jackson and Kinney's 1883 report adds Native testimony: the Saboba children's letters, the Pala affidavit, and the Temecula and Agua Caliente evictions; the layer ends with the Cupeño answer of 1902 and their removal to Pala in 1903. Later decades are not yet built. These are living nations; names use current preferred forms where they differ from the Handbook's. See also the Native Peoples Index. One editorial deviation from the Handbook plate is drawn and flagged: the Karkin (Ohlone) are shown holding a coastal strip on both shores of Carquinez Strait.",
  "date_range": [
   1769,
-  1892
+  1903
  ],
  "center": [
   37.3,
@@ -25479,6 +25479,90 @@
    ],
    "symbol": "scroll",
    "notes": "Point at the Cahuilla village site in the hills."
+  },
+  {
+   "id": "after-cupa-1902",
+   "register_no": null,
+   "name": "\"We would rather die here\": the Cupeño answer, 1902",
+   "date": {
+    "iso": "1902",
+    "display": "early 1902",
+    "confidence": "circa"
+   },
+   "coords": [
+    33.27,
+    -116.64
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "The courts had ruled that the people of Cupa, the hot springs on Warner's ranch, could be evicted. When Charles Lummis came to ask what place they would like next best, Celsa Apapas gave the answers of the captain, Cecilio Blacktooth, in English: \"You see that graveyard out there? There are our fathers and our grandfathers. ... We have always lived here. We would rather die here. ... If you give us the best place in the world, it is not so good for us as this.\" Asked again, she said: \"If you will not buy this place we will go into the mountains like quail, and die there, the old people and the women and the children. Let the government be glad and proud. It can kill us. We do not fight. We do what it says.\"",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Charles F. Lummis, \"The Exiles of Cupa\", Out West 16, no. 5 (May 1902), 473 · Cecilio Blacktooth, captain; Celsa Apapas as spokeswoman.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/sim_out-west-magazine_1902-05_16_5/page/n12/mode/1up"
+    },
+    {
+     "citation": "Charles F. Lummis, \"The Exiles of Cupa\", Out West 16, no. 5 (May 1902), 475 · the answers, as Lummis printed them.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/sim_out-west-magazine_1902-05_16_5/page/n14/mode/1up"
+    },
+    {
+     "citation": "Grant Wallace, \"The Exiles of Cupa\", with the editor's headnote, Out West 19, no. 1 (July 1903), 25 · the court rulings against the Indians.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/sim_out-west-magazine_1903-07_19_1/page/n26/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Cupeño"
+   ],
+   "tags": [
+    "In their own words"
+   ],
+   "symbol": "scroll",
+   "notes": "Lummis says he gives the words \"literally\" as Celsa Apapas spoke them, translating the captain; he was campaigning for the Cupeño and printed them in his own magazine. The article does not date the meeting; it appeared in May 1902."
+  },
+  {
+   "id": "after-cupa-removal-1903",
+   "register_no": null,
+   "name": "The Cupeño removed from Warner's Hot Springs to Pala, 1903",
+   "date": {
+    "iso": "1903-05-12",
+    "display": "12–14 May 1903",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.362,
+    -117.07
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "After the courts, and finally the Supreme Court, decided against the Indians under the Mexican grant, Congress appropriated $100,000 to buy them a new home. A commission chose the Pala valley, 3,438 acres with water for irrigation, for $46,300. On 12, 13 and 14 May 1903 Inspector James E. Jenkins removed 98 people from the Warner's Ranch hot springs to Pala; about two dozen more followed, of some 300 under sentence of eviction.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Grant Wallace, \"The Exiles of Cupa\", with the editor's headnote, Out West 19, no. 1 (July 1903), 25 · the dates, the numbers, the court decisions, the appropriation and the Pala purchase.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/sim_out-west-magazine_1903-07_19_1/page/n26/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Cupeño"
+   ],
+   "tags": [
+    "Evictions"
+   ],
+   "symbol": "flame",
+   "notes": "The headnote is the magazine's (Lummis edited it and led the Sequoya League, which pressed for the Pala choice); it calls the people's resistance the work of \"foolish and malicious advisers\". The court case is not named there. Point at Pala, the destination."
   }
  ],
  "symbol_min_zoom": 5,
