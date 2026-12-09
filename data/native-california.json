@@ -25487,6 +25487,90 @@
    "notes": "Point at the Cahuilla village site in the hills."
   },
   {
+   "id": "after-cupa-testimony-1896",
+   "register_no": null,
+   "name": "The Agua Caliente elders testify for their land, 1896",
+   "date": {
+    "iso": "1896-11-14",
+    "display": "Nov 1896",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.268,
+    -116.637
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "When the Downey estate sued in the San Diego County superior court to quiet its title to Warner's ranch, five old people of the Agua Caliente village, Leonardo Aulingawish, Cecilio Chiporosa, Salvador Changalagash, Marcelina Sivimoat and Anastacia Nawilot, testified through an interpreter that they were born there and had lived there all their lives; that they were nearly grown when Warner came; that they had always used the hot springs and the same fields; and that the Agua Caliente people had driven Warner off the ranch when he claimed the hot springs and the orchard. Marcelina Sivimoat remembered the San Luis Rey padres. Alejandro Barker said the rancho men had lately been impounding Indian stock and charging a dollar a head. The court sustained the objections to all of this testimony.",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Transcript of Record, Allejandro Barker et al. vs. J. Downey Harvey, Administrator, Supreme Court of the United States, Oct. Term 1900, No. 209, 48–49 · the elders' testimony, Barker's, and the ruling on the objections; trial opened 14 Nov. 1896.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/details/micro_IA40386018_0691/page/n51/mode/1up"
+    }
+   ],
+   "native_groups": [
+    "Cupeño"
+   ],
+   "tags": [
+    "In their own words"
+   ],
+   "symbol": "scroll",
+   "notes": "The record summarises the testimony as given through the interpreter, not word for word. Eight more elders, José Blacktooth among them, were stipulated to have testified to the same effect. The trial date is from the same transcript."
+  },
+  {
+   "id": "after-barker-harvey-1901",
+   "register_no": null,
+   "name": "Barker v. Harvey: the Supreme Court rules against the Cupeño, 1901",
+   "date": {
+    "iso": "1901-05-13",
+    "display": "13 May 1901",
+    "confidence": "exact"
+   },
+   "coords": [
+    33.266,
+    -116.634
+   ],
+   "coord_precision": "place",
+   "type": "event",
+   "layer": "after-1873",
+   "summary": "The Supreme Court affirmed the California decision for the owners of Warner's ranch. The Indians claimed only a right of permanent occupancy, as Mission Indians in possession long before the Mexican grants. Justice Brewer held that if they had any claim from the Mexican government, \"they abandoned them by not presenting them to the commission\" set up under the act of 1851, and that the Mexican authorities, before the cession, had \"found that the Indians had abandoned the land\". The judgments were \"Affirmed.\"",
+   "result": "",
+   "quote": null,
+   "sources": [
+    {
+     "citation": "Barker v. Harvey, 181 U.S. 481 (1901), opinion of Mr. Justice Brewer, 13 May 1901, slip opinion, 1 · the parties, the date, the claim of permanent occupancy.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/download/micro_IA40386018_0691/micro_IA40386018_0691%208.%20Opinion.pdf"
+    },
+    {
+     "citation": "Barker v. Harvey, 181 U.S. 481 (1901), opinion of Mr. Justice Brewer, 13 May 1901, slip opinion, 8 · the claims \"abandoned\" by not presenting them to the land commission.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/download/micro_IA40386018_0691/micro_IA40386018_0691%208.%20Opinion.pdf"
+    },
+    {
+     "citation": "Barker v. Harvey, 181 U.S. 481 (1901), opinion of Mr. Justice Brewer, 13 May 1901, slip opinion, 13 · the Mexican finding of abandonment and the judgment.",
+     "ca_record": null,
+     "ia_leaf_url": null,
+     "url": "https://archive.org/download/micro_IA40386018_0691/micro_IA40386018_0691%208.%20Opinion.pdf"
+    }
+   ],
+   "native_groups": [
+    "Cupeño"
+   ],
+   "tags": [
+    "Evictions"
+   ],
+   "symbol": "scroll",
+   "notes": "The opinion treats the Indians' not presenting a claim to the 1851 land commission as abandonment of it. Justice White took no part. The case is cited in the slip-opinion pagination of the printed record, not the U.S. Reports pages."
+  },
+  {
    "id": "after-cupa-1902",
    "register_no": null,
    "name": "\"We would rather die here\": the Cupeño answer, 1902",
