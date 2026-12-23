@@ -215,7 +215,10 @@
     var pl = PRECISION_LABEL[f.coord_precision || 'place'];
     if (f.coord_precision && f.coord_precision !== 'exact')
       h += '<p class="precision">📍 ' + esc(pl) + '</p>';
-    if (f.notes) h += '<p class="notes">' + esc(f.notes) + '</p>';
+    // Verification detail sits in a fold-out, closed by default, so the popup reads as a map
+    // entry and the apparatus is one click away (Aodhan, 2026-12-22, option B).
+    if (f.notes) h += '<details class="series-box notes-box"><summary>Source notes</summary>' +
+                      '<p class="notes">' + esc(f.notes) + '</p></details>';
     h += '<p class="permalink"><a href="#' + encodeURIComponent(f.id) + '" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href.split(\'#\')[0]+\'#' + esc(f.id) + '\');return false;" title="Copy permalink">🔗 permalink</a></p>';
     return h + '</div>';
   }
