@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build data/lumber-ports.json from the vetted research JSONs in this directory.
 
-Inputs (all produced + gate-validated 2026-09-13, see vault
-`06 Main Notes/Research Projects/lumber-ports/coordinates-register.md`):
+Inputs (all produced + gate-validated 2026-09-13; the coordinates register is kept
+with the project's research notes, outside this repository):
   agent-sonoma-mendocino-ports.json   gazetteer content (46 ports, sourced)
   agent-north-central-ports.json      gazetteer content (29 features, sourced)
   p3-coords-sonoma-mendocino.json     coordinates w/ provenance (57 canon features)
@@ -10,7 +10,7 @@ Inputs (all produced + gate-validated 2026-09-13, see vault
   p3-railroads-routes.json            15 rail routes w/ sourced waypoints
 
 Authority for the canonical 57 (names, aliases, circa dates) = the NRHP doghole
-MPDF draft 2021 via the vault alias-concordance. Join tables below are EXPLICIT:
+MPDF draft 2021 via the project's alias concordance. Join tables below are EXPLICIT:
 every port names its gazetteer key and its coords key, so a wrong join is
 visible in this file, not hidden in fuzzy matching. The script re-runs the
 north->south monotonic gate on its own output and refuses to write on failure.
@@ -176,7 +176,7 @@ CANON = [
 ]
 
 # inline summaries for the 14 MPDF-addendum ports (sourced to the MPDF; the
-# vault gazetteer addendum holds the fuller entries)
+# project's gazetteer addendum holds the fuller entries)
 ADDENDUM = {
  3:("Robert Anderson built a wire chute here in 1872, on Mistake Point where Little Jackass Creek reaches the shore — a very early example of the type; abandoned 1883. Most business was tanbark, loaded by a cage lowered from the cliff landing stage.","Davidson 1889:289; California State Parks 2019, via the MPDF"),
  4:("Location unknown — south of Usal, possibly within Sinkyone Wilderness SP. the Ukiah Republican Press reported the Monroe Lumber Co. putting up a new pier at the Devilbliss Ranch in 1904; newspaper cargoes of shingles, lumber, and laths 1905-1911. The alias 'Usal Landing' does NOT mean Usal wharf proper.","Jackson 1977; Carpenter & Millberry 1914:548-549; Ukiah Republican Press July 29, 1904, via the MPDF"),

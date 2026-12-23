@@ -2,8 +2,8 @@
 
 Applied by build_lumber_ports.py AFTER feature/route assembly, BEFORE output.
 Every text op is STRICT: if the find-string is absent, the build fails — a fix
-that silently misses is worse than no fix. Vault record: the audit ledger in
-`Research Projects/lumber-ports/`; raw verdicts in data-src rigor/audit JSONs.
+that silently misses is worse than no fix. The audit ledger is kept
+with the project's research notes; raw verdicts in data-src rigor/audit JSONs.
 """
 
 # (feature_id, field, find, replace)   field: summary | notes | date_display

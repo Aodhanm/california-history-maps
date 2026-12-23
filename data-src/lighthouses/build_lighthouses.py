@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build data/lighthouses.json from the vetted research in this directory.
 
-Inputs (2026-09-13/14 research workflows; full dossiers in vault
-`06 Main Notes/Research Projects/lighthouses/`):
+Inputs (2026-09-13/14 research; the full dossiers are kept with the project's
+research notes, outside this repository):
   lh-coast.json    32 open-coast/offshore stations incl. 2 lightship stations
   lh-bay.json      17 SF Bay / estuary / delta stations
   lhb-merged.json  173 verbatim Light-House Board annual-report passages, by station
@@ -202,7 +202,7 @@ BOARD_MAP = {
 }
 # Board entries deliberately NOT attached to a station (context, proposals that
 # were never built, or aids distinct from the mapped stations). They stay in the
-# vault dossier only.
+# research dossier only.
 BOARD_UNATTACHED = {
  "Alcatraz Island — TEST OF THE 'FIRST ON THE PACIFIC COAST' CLAIM",
  "Bodega Head (proposed, never built)", "Point Buchon (proposed, never built)",

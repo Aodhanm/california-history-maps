@@ -113,7 +113,7 @@ TEXT_FIXES = [
   "Light-Vessel No. 83 took station off Blunts Reef on 28 June 1905, per the Twelfth District report "
   "for that fiscal year"),
  ("yerba-buena-island-light-and-12th-district-lighthouse-depot", "facts:NRHP",
-  "No individual listing verified this session.",
+  "No individual listing verified.",
   "Listed 3 September 1991, reference 91001096, under the Light Stations of California multiple-property "
   "submission (as Yerba Buena Island Lighthouse; also Goat Island Lighthouse)."),
  # superlatives: attribute or soften
