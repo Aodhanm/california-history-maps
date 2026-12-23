@@ -327,6 +327,42 @@
       '<path d="M8.6 14.6h6.8v2.4H8.6z"/>' +
       '<path d="M12 17.4c-1.6 1.8-1.6 3.2 0 4.6 1.6-1.4 1.6-2.8 0-4.6z"/>',
 
+    /* ---------------- fortification types (california-fortifications map, 2026-12-21) ---------------- */
+
+    // wooden palisade or stockade: a run of pointed pales
+    stockade:
+      '<path d="M1.6 21V8.2l1.7-3.6L5 8.2V21z"/>' +
+      '<path d="M6 21V8.2l1.7-3.6 1.7 3.6V21z"/>' +
+      '<path d="M10.3 21V8.2L12 4.6l1.7 3.6V21z"/>' +
+      '<path d="M14.6 21V8.2l1.7-3.6L18 8.2V21z"/>' +
+      '<path d="M19 21V8.2l1.7-3.6 1.7 3.6V21z"/>',
+
+    // blockhouse or log fort: overhanging upper storey under a low roof
+    blockhouse:
+      '<path d="M2.6 7.6 12 2.2l9.4 5.4z"/>' +
+      '<path d="M4 7.6h16v5.6H4z"/>' +
+      '<path d="M7 13.2h10V21H7z"/>' +
+      '<rect fill="#fff" x="6.6" y="9.6" width="2.4" height="1.3"/>' +
+      '<rect fill="#fff" x="15" y="9.6" width="2.4" height="1.3"/>',
+
+    // adobe-walled fort in plan: a walled square with bastions at two opposite corners
+    walledfort:
+      '<path d="M5 5h14v14H5zm3.2 3.2v7.6h7.6V8.2z" fill-rule="evenodd"/>' +
+      '<path d="M1.4 1.4h6.2v6.2H1.4z"/>' +
+      '<path d="M16.4 16.4h6.2v6.2h-6.2z"/>',
+
+    // stone or adobe redoubt: a low crenellated wall
+    redoubt:
+      '<path d="M3 21V8.5h4v3.2h3V8.5h4v3.2h3V8.5h4V21z"/>',
+
+    // breastwork of piled stone or timber
+    breastwork:
+      '<circle cx="4.6" cy="17.6" r="3.5"/>' +
+      '<circle cx="12" cy="17.6" r="3.5"/>' +
+      '<circle cx="19.4" cy="17.6" r="3.5"/>' +
+      '<circle cx="8.3" cy="11.4" r="3.3"/>' +
+      '<circle cx="15.7" cy="11.4" r="3.3"/>',
+
     unbuilt:
       '<path d="M19.9 4.1 16.2 12l3.7 7.9L12 16.2l-7.9 3.7L7.8 12 4.1 4.1 12 7.8z"/>'
   };

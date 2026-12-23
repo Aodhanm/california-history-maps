@@ -58,7 +58,8 @@
   function symbolIconFor(f, color) {
     var count = f.symbol_count || 1, size = f.symbol_size || 24;
     var o = { size: count > 1 ? Math.round(size * 0.8) : size,
-              hollow: (f.coord_precision === 'conjectural' || f.unbuilt === true) };
+              hollow: (f.coord_precision === 'conjectural' || f.unbuilt === true ||
+                       f.verification === 'unverified') };   // data-gated: only maps that carry `verification`
     var html = count > 1 ? G().row(f.symbol, color, count, o) : G().svg(f.symbol, color, o);
     if (!html) return null;
     var w = count > 1 ? o.size * Math.min(count, 4) : o.size;
@@ -98,7 +99,7 @@
         dashArray: approxPoly ? '5 5' : null,
         fillColor: color, fillOpacity: approxPoly ? 0.07 : 0.16
       });
-      poly.bindPopup(popupHtml(f), { maxWidth: 380 });
+      poly.bindPopup(popupHtml(f), popupOpts());
       poly.bindTooltip(f.name.split(' (')[0], {
         permanent: perm, direction: 'center', className: 'homeland-label'
       });
@@ -107,7 +108,7 @@
     if (f.label_only) {
       var anchor = L.circleMarker(f.coords, { radius: 3, weight: 1, color: color,
         fillColor: color, fillOpacity: 0.5, opacity: 0.6 });
-      anchor.bindPopup(popupHtml(f), { maxWidth: 380 });
+      anchor.bindPopup(popupHtml(f), popupOpts());
       anchor.bindTooltip(f.name.split(' (')[0], {
         permanent: perm, direction: 'top', offset: [0, -2], className: 'homeland-label sub'
       });
@@ -119,7 +120,7 @@
         radius: f.area_radius_km * 1000, color: color, weight: 1.5,
         dashArray: '6 5', fillColor: color, fillOpacity: 0.13
       });
-      circ.bindPopup(popupHtml(f), { maxWidth: 380 });
+      circ.bindPopup(popupHtml(f), popupOpts());
       circ.bindTooltip(f.name.split(' (')[0], {
         permanent: perm, direction: 'center', className: 'homeland-label'
       });
@@ -136,10 +137,15 @@
     var m = null;
     if (f.symbol && hasGlyph(f.symbol)) m = symbolMarker(f, color);
     if (!m) m = L.circleMarker(f.coords, opts);
-    m.bindPopup(popupHtml(f), { maxWidth: 380 });
+    m.bindPopup(popupHtml(f), popupOpts());
     if (state.data && state.data.hover_labels)
       m.bindTooltip(f.name.split(' (')[0], { direction: 'top', offset: [0, -12], className: 'sym-label' });
     return m;
+  }
+
+  // popups fit narrow screens: never wider than the viewport minus a margin, and kept clear of the zoom buttons
+  function popupOpts() {
+    return { maxWidth: Math.min(380, window.innerWidth - 100), autoPanPaddingTopLeft: L.point(56, 60), autoPanPaddingBottomRight: L.point(24, 12) };
   }
 
   function popupHtml(f) {
@@ -217,8 +223,17 @@
       h += '<p class="precision">📍 ' + esc(pl) + '</p>';
     // Verification detail sits in a fold-out, closed by default, so the popup reads as a map
     // entry and the apparatus is one click away (Aodhan, 2026-12-22, option B).
-    if (f.notes) h += '<details class="series-box notes-box"><summary>Source notes</summary>' +
-                      '<p class="notes">' + esc(f.notes) + '</p></details>';
+    // Data-gated additions (fortifications map, 2026-12-23): where a feature names its location source or
+    // carries a verification status, they join the notes inside the same fold-out.
+    var sn = '';
+    if (f.coord_source) sn += '<p class="precision">Location source: ' + esc(f.coord_source) + '</p>';
+    if (f.verification) {
+      var vlab = { leaf: '\u2713', print: '', unverified: 'Unverified.' }[f.verification] || '';
+      sn += '<p class="notes verification ' + esc(f.verification) + '">' + esc(vlab) +
+            (f.verification_note ? (vlab ? ' ' : '') + esc(f.verification_note) : '') + '</p>';
+    }
+    if (f.notes) sn += '<p class="notes">' + esc(f.notes) + '</p>';
+    if (sn) h += '<details class="series-box notes-box"><summary>Source notes</summary>' + sn + '</details>';
     h += '<p class="permalink"><a href="#' + encodeURIComponent(f.id) + '" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href.split(\'#\')[0]+\'#' + esc(f.id) + '\');return false;" title="Copy permalink">🔗 permalink</a></p>';
     return h + '</div>';
   }
@@ -417,6 +432,24 @@
     if (sub) sub.textContent = data.subtitle || '';
     var ab = document.getElementById('map-abstract');
     if (ab && data.abstract) ab.textContent = data.abstract;
+    // data-gated: a map carrying about_block gets its abstract and its `unlocated` list
+    // (documented places deliberately not pinned) printed below the map.
+    if (data.about_block) {
+      var mapEl = document.getElementById('map');
+      var sec = document.createElement('section'); sec.className = 'map-about';
+      var hh = '<h2>About this map</h2>';
+      if (data.abstract) hh += '<p>' + esc(data.abstract) + '</p>';
+      if (data.unlocated && data.unlocated.length) {
+        hh += '<h3>Documented but not placed on the map (' + data.unlocated.length + ')</h3><ul>';
+        data.unlocated.forEach(function (u) {
+          hh += '<li><strong>' + esc(u.name) + '.</strong> ' + esc(u.note || '') + '</li>';
+        });
+        hh += '</ul>';
+      }
+      sec.innerHTML = hh;
+      if (mapEl && mapEl.parentNode) mapEl.parentNode.insertBefore(sec, mapEl.nextSibling);
+      document.body.classList.add('has-about');
+    }
 
     var map = L.map('map', { center: data.center || [36.5, -120.5], zoom: data.zoom || 6 });
     state.map = map;
@@ -542,7 +575,7 @@
         var box = el('div', 'legend-key');
         var h = '<h4 class="ktoggle"><span class="karr">\u25be</span> ' + esc(data.symbol_key_title || 'Symbols') + '</h4><div class="krows">';
         data.symbol_key.forEach(function (k) {
-          var g = G().svg(k.symbol, k.color || '#6b6257', { size: 22 });
+          var g = G().svg(k.symbol, k.color || '#6b6257', { size: 22, hollow: !!k.hollow });
           if (g) h += '<div class="krow">' + g + '<span>' + esc(k.label) + '</span></div>';
         });
         box.innerHTML = h + '</div>';

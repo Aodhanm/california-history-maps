@@ -45,6 +45,7 @@ MAP_PAGE = {
     "ranchos": "ranchos.html",
     "secularization-missions": "secularization-missions.html",
     "zalvidea-moraga-1806": "zalvidea-moraga-1806.html",
+    "california-fortifications": "california-fortifications.html",
     "ranchos-experimental": "ranchos-experimental.html",
     "ranchos-experimental-nahc": "ranchos-experimental-nahc.html",
 }
@@ -169,7 +170,7 @@ W = [
  dict(key="wagner", cat="printed", pat=[r"wagner 19", r"\bwagner\b"],
       title="Wagner, Henry R. &#8212; the 1931 edition of the Spanish northwest-coast voyage "
             "accounts, cited in the data as &#8220;Wagner 1931&#8221; with page numbers."),
- dict(key="hittell", cat="printed", pat=[r"hittell"], pages=["lumber-ports"],
+ dict(key="hittell", cat="printed", pat=[r"hittell(?!, history of california)"], pages=["lumber-ports"],
       title="Hittell, John S. <em>The Commerce and Industries of the Pacific Coast</em>. "
             "San Francisco: A. L. Bancroft, 1882."),
  dict(key="jepson", cat="printed", pat=[r"jepson"],
@@ -243,6 +244,22 @@ W = [
       title="The Golden Gate fortification literature &#8212; Martini, <em>Fortress Alcatraz</em> "
             "(1991) and <em>Fort Point</em> (2016); Chin, <em>Artillery at the Golden Gate</em> "
             "(1994); Haller and Martini, <em>The Last Missile Site</em> (2010)."),
+ dict(key="thittell", cat="secondary", pat=[r"hittell, history of california"],
+      title="Hittell, Theodore H. <em>History of California</em>. 4 vols. San Francisco, 1885&#8211;97."),
+ dict(key="countyhist", cat="secondary", pat=[r"storke", r"angel, history of san luis", r"smythe", r"vandor",
+        r"fairfield", r"menefee", r"morgan, history of kern", r"chalfant", r"wells, history of siskiyou",
+        r"palmer, history of napa", r"bledsoe, indian wars"],
+      title="County and regional histories, 1881&#8211;1922: Angel, <em>History of San Luis Obispo County</em> "
+            "(1883); Bledsoe, <em>Indian Wars of the Northwest</em> (1885); Chalfant, <em>The Story of Inyo</em> "
+            "(1922); Fairfield, <em>Pioneer History of Lassen County</em> (1916); Menefee and Dodge, "
+            "<em>History of Tulare and Kings Counties</em> (1913); Morgan, <em>History of Kern County</em> (1914); "
+            "Palmer, <em>History of Napa and Lake Counties</em> (1881); Smythe, <em>History of San Diego</em> (1908); "
+            "Storke, <em>A Memorial and Biographical History of the Counties of Santa Barbara, San Luis Obispo and "
+            "Ventura</em> (1891); Vandor, <em>History of Fresno County</em> (1919); Wells, <em>History of Siskiyou "
+            "County</em> (1881).",
+      note="Settler memory, mostly written decades after the events."),
+ dict(key="hutton", cat="archival", pat=[r"hutton"],
+      title="William Rich Hutton, drawings of California, 1847&#8211;52, The Huntington Library."),
  dict(key="mofras", cat="printed", pat=[r"duflot", r"mofras"],
       title="Duflot de Mofras, Eug&#232;ne. The 1844 account of the Pacific coast, cited in the "
             "data by year for the post-sale condition of the Russian establishments."),
@@ -351,7 +368,7 @@ W = [
             "that carried a fact has since been taken down. Cited with its capture date."),
 
  # ---- tertiary web ----
- dict(key="fortwiki", cat="tertiary", pat=[r"fortwiki", r"northamericanforts"],
+ dict(key="fortwiki", cat="tertiary", pat=[r"fortwiki", r"northamericanforts", r"north american forts"],
       hosts=["fortwiki.com", "northamericanforts.com"],
       title="FortWiki and NorthAmericanForts.com &#8212; fortification compendia."),
  dict(key="milmuseum", cat="tertiary", pat=[r"military museum", r"militarymuseum", r"state military"],
@@ -393,6 +410,9 @@ SHORT = {
  "oac": "Online Archive of California and Calisphere",
  "vaultreg": "Presidio garrison and artillery register (unpublished)",
  "bancroft": "Bancroft, <em>History of California</em>, 7 vols. (1884&#8211;90)",
+ "thittell": "Hittell, <em>History of California</em> (1885&#8211;97)",
+ "countyhist": "County and regional histories, 1881&#8211;1922",
+ "hutton": "William Rich Hutton's drawings, 1847&#8211;52 (Huntington Library)",
  "davidson": "Davidson, <em>Coast Pilot</em> (1869; 4th ed. 1889)",
  "lhboard": "<em>Annual Report of the Light-House Board</em> and the <em>Light List</em>",
  "usace": "Army Corps, <em>Annual Report of the Chief of Engineers</em>",

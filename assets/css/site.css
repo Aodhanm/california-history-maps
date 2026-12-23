@@ -240,3 +240,14 @@ body {
 .legend-key .karr { display: inline-block; width: 0.9em; color: #8a7f72; }
 .legend-key.closed .krows { display: none; }
 .legend-key .krows { max-height: 46vh; overflow-y: auto; }
+
+/* about block below the map (data.about_block; fortifications map, 2026-12-23) */
+.map-about { max-width: 60rem; margin: 1rem auto 2rem; padding: 0 1rem; font-size: 0.92rem; line-height: 1.5; }
+.map-about h2 { font-size: 1.15rem; margin: 0.5rem 0; }
+.map-about h3 { font-size: 1rem; margin: 1rem 0 0.4rem; }
+.map-about ul { padding-left: 1.2rem; }
+.map-about li { margin-bottom: 0.35rem; }
+.popup .verification.unverified { color: #8a5a00; }
+/* a map page with an about block scrolls: the map keeps most of the viewport */
+.map-page.has-about { height: auto; min-height: 100vh; }
+.map-page.has-about #map { flex: none; height: 78vh; }

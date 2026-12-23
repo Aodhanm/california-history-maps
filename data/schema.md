@@ -85,11 +85,26 @@ Routes draw a polyline through their stops' coords, in order. `path_confidence` 
 - `map.attribute_filters` — `[{key, label, values?, value_labels?}]` dropdown filters over feature
   fields (string or array valued, e.g. `port_class`, `cargo`, `company`); values derived from the
   data when omitted.
-- `map.unlocated` — features documented but deliberately NOT pinned (no coords); listed in the
-  About panel. The engine ignores this key; check_counts does not require coords for it.
+- `map.unlocated` — features documented but deliberately NOT pinned (no coords); each entry needs
+  `name` and may carry any other feature field (lumber-ports' entries are full feature objects).
+  check_counts does not require coords for it. The engine ignores this key unless the map also
+  sets `about_block` (below), when each entry's `name` and `note` are printed under the map.
 - `route.path` — optional dense `[[lat,lon], …]` polyline following the real corridor; when
   present it replaces the stop-to-stop line (stops keep their markers). Added for lumber-ports
   railroads 2026-09-13.
 - `feature.quotes` — `[{text, cite}]` verbatim source passages rendered as attributed
   blockquotes in the popup. Added for the lighthouses map 2026-09-14 (the Light-House
   Board's annual reports). Quoted material must always carry its `cite`.
+
+Added for the fortifications map, 2026-12-23. Every key is optional and inert when absent, so
+maps without them render exactly as before:
+- `feature.type: "fortification"` — a place with a defensive work (badge text in the popup).
+- `feature.verification` — `leaf` (read at the manuscript leaf, shown with ✓) | `print` (checked on a
+  page image of the printed source, a period drawing or a plaque photograph) | `unverified`
+  (styled hollow, like `coord_precision: conjectural`).
+- `feature.verification_note` — one line saying what was checked; shown with the status.
+- `feature.coord_source` — where the coordinates come from; shown as "Location source: …".
+  `verification`, `verification_note` and `coord_source` sit inside the popup's "Source notes" fold-out.
+- `map.about_block: true` — print the abstract and the `unlocated` list in a section below the map
+  (the page then scrolls, the map keeping 78vh).
+- `map.symbol_key[].hollow: true` — draw that legend glyph hollow (to explain the hollow style).
