@@ -119,7 +119,7 @@ for name, coords, parent, blurb in OUTSTATIONS:
         "result": "", "quote": None,
         "sources": [{"citation": "Mission-estate outstations per the standard accounts (Engelhardt; county histories); locations approximate. Selected, not exhaustive: the missions ran many more ranchos.", "ca_record": None, "ia_leaf_url": None}],
         "native_groups": [], "tags": [],
-        "notes": "Verify against the 1834-36 secularization inventories (C-A 50-53) for the documented estate lists."})
+        "notes": "Not yet checked against the estate lists in the 1834-36 secularization inventories (C-A 50-53)."})
 
 features.append({
     "id": "s-sutters-fort-new-helvetia", "register_no": None, "name": "Sutter's Fort (New Helvetia)",

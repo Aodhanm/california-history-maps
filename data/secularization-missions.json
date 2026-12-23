@@ -2,7 +2,7 @@
  "id": "secularization-missions",
  "title": "The Secularization of the Missions",
  "subtitle": "1826–1846",
- "abstract": "How the mission system was dismantled: the legal arc from Echeandía's 1826 emancipations through the Mexican law of 1833, Figueroa's 1834 reglamento, Hartnell's visitas, Micheltorena's 1843 reversal, and Pico's 1845–46 sales and leases; with all 21 missions' documented handovers, inventories, and dispositions, the Híjar-Padrés colony crisis, and a layer of Indian responses in their own recorded words. Mission pin dates follow the vault-verified comisionado handovers and inventories in the Savage transcripts (C-A 28, 33, 36, 42–43, 45, 47, 49–51, 53, 57, 59–60, 63) wherever they exist; where only a conventional year survives, the pin says so and carries year-grain confidence. Per-mission secularization years otherwise follow the standard accounts (Krell-derived), a tertiary source used at year grain only. This map argues nothing the documents do not: the estates were declared the Indians' property in 1834 and were gone by 1846; the record of who took them, and of what the Indians said, is what is plotted here.",
+ "abstract": "How the mission system was dismantled: the legal arc from Echeandía's 1826 emancipations through the Mexican law of 1833, Figueroa's 1834 reglamento, Hartnell's visitas, Micheltorena's 1843 reversal, and Pico's 1845–46 sales and leases; with all 21 missions' documented handovers, inventories, and dispositions, the Híjar-Padrés colony crisis, and a layer of Indian responses in their own recorded words. Mission pin dates follow the comisionado handovers and inventories verified in the Savage transcripts (C-A 28, 33, 36, 42–43, 45, 47, 49–51, 53, 57, 59–60, 63) wherever they exist; where only a conventional year survives, the pin says so and carries year-grain confidence. Per-mission secularization years otherwise follow the standard accounts (Krell-derived), a tertiary source used at year grain only. This map argues nothing the documents do not: the estates were declared the Indians' property in 1834 and were gone by 1846; the record of who took them, and of what the Indians said, is what is plotted here.",
  "date_range": [
   1826,
   1847
@@ -79,7 +79,7 @@
     "secularization",
     "decree"
    ],
-   "notes": "The proclamation's own text is not in the vault surveys; its execution is. Standard accounts date the proclamation July 1826.",
+   "notes": "The proclamation's own text is not in the Archives of California volumes surveyed; its execution is. Standard accounts date the proclamation July 1826.",
    "symbol": "scroll"
   },
   {
@@ -323,7 +323,7 @@
     "secularization",
     "decree"
    ],
-   "notes": "The standard accounts' 'Jan 17, 1839 regulation' matches neither vault instrument exactly; both are shown.",
+   "notes": "The standard accounts' 'Jan 17, 1839 regulation' matches neither of the two Archives of California instruments exactly; both are shown.",
    "symbol": "scroll"
   },
   {
@@ -620,7 +620,7 @@
     [
      "1835 Apr",
      "José Joaquín Ortega administrator ($50/month)",
-     "C-A 51 (vault survey)"
+     "C-A 51 (project survey of the volume)"
     ],
     [
      "1839",
@@ -640,7 +640,7 @@
     [
      "1848 Aug",
      "Down to 186 head of stock",
-     "C-A 63 (vault survey)"
+     "C-A 63 (project survey of the volume)"
     ]
    ],
    "series_label": "Secularization record",
@@ -686,7 +686,7 @@
    "tags": [
     "secularization"
    ],
-   "notes": "The Cot & Pico sale of 1846 is not in the vault surveys; the July 1846 Marrón handover is.",
+   "notes": "The Cot & Pico sale of 1846 is not in the Archives of California volumes surveyed; the July 1846 Marrón handover is.",
    "series": [
     [
      "1834–35",
@@ -711,7 +711,7 @@
     [
      "1846 Jul",
      "Handed to Juan M. Marrón on Pico's order",
-     "C-A 51 (vault survey)"
+     "C-A 51 (project survey of the volume)"
     ]
    ],
    "series_label": "Secularization record",
@@ -752,7 +752,7 @@
    "tags": [
     "secularization"
    ],
-   "notes": "The two vault sale records disagree on the second buyer; 'James McKinley' (C-A 51 Doc 161) vs 'Santiago Machado' (the título, C-A 63 Doc 508c). Both shown; unresolved.",
+   "notes": "The two Archives of California sale records disagree on the second buyer; 'James McKinley' (C-A 51 Doc 161) vs 'Santiago Machado' (the título, C-A 63 Doc 508c). Both shown; unresolved.",
    "series": [
     [
      "1838–39",
@@ -767,7 +767,7 @@
     [
      "1843 May",
      "Returned to Fr. Estenaga",
-     "C-A 49 (vault survey)"
+     "C-A 49 (project survey of the volume)"
     ],
     [
      "1845 Dec",
@@ -795,7 +795,7 @@
    "coord_precision": "exact",
    "type": "mission",
    "layer": "missions",
-   "summary": "Handed from Fr. Estenaga to comisionado Nicolás Gutiérrez in November 1834 with 12,980 cattle on its books; by the 1840 inventory the herd had collapsed to 72. Leased under Pico's program; the lease drive began here; and in the vault record assigned to Henry Dalton in February 1846.",
+   "summary": "Handed from Fr. Estenaga to comisionado Nicolás Gutiérrez in November 1834 with 12,980 cattle on its books; by the 1840 inventory the herd had collapsed to 72. Leased under Pico's program; the lease drive began here. The Archives of California record has it assigned to Henry Dalton in February 1846.",
    "result": "",
    "quote": null,
    "sources": [
@@ -819,7 +819,7 @@
    "tags": [
     "secularization"
    ],
-   "notes": "The Reid & Workman sale of June 1846 is not in the vault surveys as read; the U.S. Supreme Court later voided the San Gabriel sale (standard account).",
+   "notes": "The Reid & Workman sale of June 1846 is not in the Archives of California volumes surveyed, as far as they were read; the U.S. Supreme Court later voided the San Gabriel sale (standard account).",
    "series": [
     [
      "1834 Nov 24",
@@ -890,7 +890,7 @@
    "tags": [
     "secularization"
    ],
-   "notes": "Lease figures differ between the two vault records ($1,120 vs $1,125); both shown.",
+   "notes": "Lease figures differ between the two Archives of California records ($1,120 vs $1,125); both shown.",
    "series": [
     [
      "1834 Dec 18",
@@ -1050,7 +1050,7 @@
     [
      "1835",
      "Goods distributed to the Indians: $2,484.37½",
-     "C-A 50 (vault survey)"
+     "C-A 50 (project survey of the volume)"
     ],
     [
      "1845 Dec 5",
@@ -1112,7 +1112,7 @@
     [
      "1837 Feb",
      "Net down to $39,284 (admin Francisco Cota)",
-     "C-A 51 (vault survey)"
+     "C-A 51 (project survey of the volume)"
     ],
     [
      "1845 Dec 5",
@@ -1221,17 +1221,17 @@
    "tags": [
     "secularization"
    ],
-   "notes": "The $510 price is the standard account; the vault record gives the buyers, not the price.",
+   "notes": "The $510 price is the standard account; the Archives of California record gives the buyers, not the price.",
    "series": [
     [
      "1834",
      "253 souls",
-     "C-A 51 (vault survey)"
+     "C-A 51 (project survey of the volume)"
     ],
     [
      "1842 Sep",
      "Land reparto to the Indians ordered",
-     "C-A 49 (vault survey)"
+     "C-A 49 (project survey of the volume)"
     ],
     [
      "1844 Jul 16",
@@ -1264,7 +1264,7 @@
    "coord_precision": "exact",
    "type": "mission",
    "layer": "missions",
-   "summary": "In January 1831 its neophytes refused Echeandía's secularization outright; 'quieren seguir bajo el actual sistema'; and in 1831 asked to remain 'en estado de Comunidad.' Listed for outright sale in Pico's reglamento; the vault holds no sale record.",
+   "summary": "In January 1831 its neophytes refused Echeandía's secularization outright; 'quieren seguir bajo el actual sistema'; and in 1831 asked to remain 'en estado de Comunidad.' Listed for outright sale in Pico's reglamento; no sale record appears in the Archives of California volumes surveyed.",
    "result": "",
    "quote": null,
    "sources": [
@@ -1283,7 +1283,7 @@
    "tags": [
     "secularization"
    ],
-   "notes": "The 1846 Ríos & Reed purchase is the standard account; not found in the vault surveys.",
+   "notes": "The 1846 Ríos & Reed purchase is the standard account; not found in the Archives of California volumes surveyed.",
    "series": [
     [
      "1831 Jan",
@@ -1354,12 +1354,12 @@
     [
      "1836 Apr 27",
      "Inventory + avalúo: $93,122.31; 11 ranchos",
-     "C-A 50 (vault survey)"
+     "C-A 50 (project survey of the volume)"
     ],
     [
      "1836",
      "$13,602.37 distributed to the Indians; 'Pueblo de San Antonio — 557 souls'",
-     "C-A 50 (vault survey)"
+     "C-A 50 (project survey of the volume)"
     ],
     [
      "1845",
@@ -1438,7 +1438,7 @@
    "coord_precision": "exact",
    "type": "mission",
    "layer": "missions",
-   "summary": "One of the two missions Echeandía's 1831 decree named to go first. By 1839 juez interino Marcelino Escobar held the buildings under a room-by-room inventory, with solares assigned; two to the neófitos Josecillo and Antonio. Its surplus buildings were saleable under the 1845 reglamento; no sale appears in the vault.",
+   "summary": "One of the two missions Echeandía's 1831 decree named to go first. By 1839 juez interino Marcelino Escobar held the buildings under a room-by-room inventory, with solares assigned; two to the neófitos Josecillo and Antonio. Its surplus buildings were saleable under the 1845 reglamento; no sale appears in the Archives of California volumes surveyed.",
    "result": "",
    "quote": null,
    "sources": [
@@ -1523,7 +1523,7 @@
     [
      "c. 1836",
      "Emancipated-Indian padrón: 63 individuals, land value $5,120",
-     "C-A 51 (vault survey)"
+     "C-A 51 (project survey of the volume)"
     ],
     [
      "1849",
@@ -1550,7 +1550,7 @@
    "coord_precision": "exact",
    "type": "mission",
    "layer": "missions",
-   "summary": "Comisionado Ignacio del Valle inventoried the mission at $84,334.62 on 1 December 1835 (debts $4,979, net $79,355.62), with Fr. Antonio Suárez del Real and the mayordomo Juan González. Listed for outright sale in Pico's reglamento; no sale appears in the vault; and in 1849 Hartnell judged that the priest 'has no right at all to sell any real estate or the mission Sta Cruz.'",
+   "summary": "Comisionado Ignacio del Valle inventoried the mission at $84,334.62 on 1 December 1835 (debts $4,979, net $79,355.62), with Fr. Antonio Suárez del Real and the mayordomo Juan González. Listed for outright sale in Pico's reglamento; no sale appears in the Archives of California volumes surveyed; and in 1849 Hartnell judged that the priest 'has no right at all to sell any real estate or the mission Sta Cruz.'",
    "result": "",
    "quote": null,
    "sources": [
@@ -1584,7 +1584,7 @@
     [
      "1839 Jan",
      "Francisco Soto named administrator",
-     "C-A 49 (vault survey)"
+     "C-A 49 (project survey of the volume)"
     ],
     [
      "1845 Oct",
@@ -1686,12 +1686,12 @@
    "tags": [
     "secularization"
    ],
-   "notes": "The reported 1845/46 sale is disputed between the standard accounts and not in the vault; left open.",
+   "notes": "The reported 1845/46 sale is disputed between the standard accounts and not in the Archives of California volumes surveyed; left open.",
    "series": [
     [
      "1837 Jan",
      "Ex-admin J. J. Vallejo → José Mª de Jesús González",
-     "C-A 51 (vault survey)"
+     "C-A 51 (project survey of the volume)"
     ],
     [
      "1840",
@@ -1728,7 +1728,7 @@
    "coord_precision": "exact",
    "type": "mission",
    "layer": "missions",
-   "summary": "Inventoried at $67,227 in July 1835 under comisionados Ignacio del Valle and José Joaquín Estudillo; by the 1841 padrón, 78 souls remained. One of the five listed for outright sale in 1845; no sale record survives in the vault.",
+   "summary": "Inventoried at $67,227 in July 1835 under comisionados Ignacio del Valle and José Joaquín Estudillo; by the 1841 padrón, 78 souls remained. One of the five listed for outright sale in 1845; no sale record was found in the Archives of California volumes surveyed.",
    "result": "",
    "quote": null,
    "sources": [
@@ -1757,12 +1757,12 @@
     [
      "1840",
      "Ex-admin José de la Cruz Sánchez → mayordomo Tiburcio Vásquez, via Hartnell",
-     "C-A 51 (vault survey)"
+     "C-A 51 (project survey of the volume)"
     ],
     [
      "1841",
      "Padrón: 78 souls, 1,514 head",
-     "C-A 51 (vault survey)"
+     "C-A 51 (project survey of the volume)"
     ],
     [
      "1845 Oct",
@@ -1813,7 +1813,7 @@
    "tags": [
     "secularization"
    ],
-   "notes": "The reported $8,000 sale of 1846 is the standard account; no vault record. Read at the leaf 2026-11-26 (C-A 50, Savage p. 421, scan n420): Ignacio Martínez's estado of 31 Dec 1834. The inventory that follows is headed '1834 Set. 31' (sic), by Fr. José Lorenzo Quijas and comisionados Martínez and Rafael García; its $18,474 total is on the next leaf, not re-read.",
+   "notes": "The reported $8,000 sale of 1846 is the standard account; no record of it was found in the Archives of California volumes surveyed. Read at the leaf 2026-11-26 (C-A 50, Savage p. 421, scan n420): Ignacio Martínez's estado of 31 Dec 1834. The inventory that follows is headed '1834 Set. 31' (sic), by Fr. José Lorenzo Quijas and comisionados Martínez and Rafael García; its $18,474 total is on the next leaf, not re-read.",
    "series": [
     [
      "1834 Dec 31",
@@ -1828,7 +1828,7 @@
     [
      "1836 Nov",
      "Comisionado Ignacio Martínez → John (Juan) Reed",
-     "C-A 51 (vault survey)"
+     "C-A 51 (project survey of the volume)"
     ],
     [
      "1840 May",
@@ -1855,7 +1855,7 @@
    "coord_precision": "exact",
    "type": "mission",
    "layer": "missions",
-   "summary": "Secularized under M. G. Vallejo as comisionado (standard account); the vault's mission-property record names Vallejo, Salvador Vallejo, and mayordomo Antonio Ortega, and shows the mission's stock drawn down for the frontier colony and recruitment in 1835. Its final disposition does not appear in the vault surveys.",
+   "summary": "Secularized under M. G. Vallejo as comisionado (standard account); the Archives of California mission-property record names Vallejo, Salvador Vallejo, and mayordomo Antonio Ortega, and shows the mission's stock drawn down for the frontier colony and recruitment in 1835. Its final disposition does not appear in the Archives of California volumes surveyed.",
    "result": "",
    "quote": null,
    "sources": [
@@ -2086,7 +2086,7 @@
     [
      "1839 Mar 30",
      "Takes the oath; departs on the southern circuit in April",
-     "C-A 49 (vault survey)"
+     "C-A 49 (project survey of the volume)"
     ],
     [
      "1839 Aug 28",

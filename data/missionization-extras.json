@@ -52,7 +52,7 @@
    "summary": "The province's first civil settlement, planted by Lt. José Joaquín Moraga with fourteen families from the San Francisco and Monterey companies. Its early governance runs straight through C-A 2: the first alcalde election (Ygnacio Archuleta), the distribution of solares and suertes, and the boundary fight with Mission Santa Clara.",
    "sources": [
     {
-     "citation": "Founding: Bancroft, History of California I (vault full text)."
+     "citation": "Founding: Bancroft, History of California I."
     },
     {
      "citation": "First alcalde election: C-A 2 Doc 195",
@@ -82,7 +82,7 @@
    "summary": "The third and last Spanish civil settlement, laid out across the San Lorenzo from Mission Santa Cruz for invalid-soldier colonists; under-funded from birth and a permanent irritant to the mission. Within weeks of their arrival the Santa Cruz escort corporal, Pedro Peralta, reported (9 May 1797) that he had asked the missionaries what ration they could supply the families of pobladores, and they answered that they could not give maize, having no more than the escort's own ration.",
    "sources": [
     {
-     "citation": "Founding: Bancroft, History of California I (vault full text)."
+     "citation": "Founding: Bancroft, History of California I."
     },
     {
      "citation": "Branciforte pobladores' ration, May 1797: C-A 8 Doc 374",
@@ -109,7 +109,7 @@
    "summary": "The battery at the Golden Gate narrows, blessed December 1794. Built for 6,491 pesos, partly with mission mule labor. The register's headline series: the fort's serviceable guns never exceeded a handful, and a single Russian outpost at Ross reported more mounted cannon than the whole San Francisco defense.",
    "sources": [
     {
-     "citation": "Presidio garrison & artillery register (vault); build cost C-A 24 Doc 70 (Borica, 20 Jan 1795: the castillo cost $6,491 4r 7g, excluding the mule freight owed Missions San Francisco and Santa Clara)",
+     "citation": "Presidio garrison & artillery register (project compilation, unpublished); build cost C-A 24 Doc 70 (Borica, 20 Jan 1795: the castillo cost $6,491 4r 7g, excluding the mule freight owed Missions San Francisco and Santa Clara)",
      "ca_record": "ca24-d70"
     },
     {
@@ -136,7 +136,7 @@
    "summary": "The cove battery east of the presidio, garrisoned in the 1790s by a Catalan Volunteers detail relieved every 8 days. Ordered recomposed with adobe, earth, and fascine in 1799; abandoned by 1800 per the intelligence layer of the borderlands map.",
    "sources": [
     {
-     "citation": "Presidio garrison & artillery register (vault)"
+     "citation": "Presidio garrison & artillery register (project compilation, unpublished)"
     }
    ]
   },
@@ -181,7 +181,7 @@
    "summary": "The harbor battery on Ballast Point, formally the Castillo de San Joaquín de Punta de Guijarros. The province had two forts of that name; this is the San Diego one. In 1798 it mounted 7 six-pounders of which 2 were serviceable; the 1820 census found the bronze guns vent-worn and the carriages rotted.",
    "sources": [
     {
-     "citation": "Presidio garrison & artillery register (vault)"
+     "citation": "Presidio garrison & artillery register (project compilation, unpublished)"
     }
    ]
   },
@@ -287,7 +287,7 @@
    "summary": "The northernmost presidio, founded 1776, responsible for the whole contested frontier facing Bodega and Ross. Its company ran from 26 soldiers in 1784 to a peak of 73 in 1808, and it did not grow to meet the Russian arrival of 1812: 57 soldiers and 4 artillerymen in 1815, 54 in 1818.",
    "sources": [
     {
-     "citation": "Presidio garrison & artillery register (vault), compiled from C-A 10, 16, 21, 54",
+     "citation": "Presidio garrison & artillery register (project compilation, unpublished), compiled from C-A 10, 16, 21, 54",
      "ca_record": null,
      "ia_leaf_url": null
     },
@@ -316,7 +316,7 @@
      "ia_leaf_url": null
     }
    ],
-   "notes": "Rows cited 'presidio register' rest on the vault's register compilation; their catalog doc numbers are still being resolved and they carry no link by design."
+   "notes": "Rows cited 'presidio register' rest on the project's unpublished register compilation; their catalog doc numbers are still being resolved and they carry no link by design."
   },
   {
    "id": "presidio-monterey",
@@ -336,7 +336,7 @@
    "summary": "The capital's presidio and the largest company in the province, with the Real Cuerpo de Artillería headquartered here. Even so, in November 1809 its 89 men (73 soldiers, 5 of them artillerymen) were dispersed as mission escorts and herd guards, with a corporal and four men guarding the battery.",
    "sources": [
     {
-     "citation": "Presidio garrison & artillery register (vault)",
+     "citation": "Presidio garrison & artillery register (project compilation, unpublished)",
      "ca_record": null,
      "ia_leaf_url": null
     },
@@ -355,7 +355,7 @@
      "ia_leaf_url": null
     }
    ],
-   "notes": "Rows cited 'presidio register' rest on the vault's register compilation; their catalog doc numbers are still being resolved and they carry no link by design."
+   "notes": "Rows cited 'presidio register' rest on the project's unpublished register compilation; their catalog doc numbers are still being resolved and they carry no link by design."
   },
   {
    "id": "presidio-santa-barbara",
@@ -375,7 +375,7 @@
    "summary": "Founded 1782 with about 58 men and holding near that strength for decades. In 1797 its commander reported 118 cartridges for his single six-pounder, with no artilleryman to serve it.",
    "sources": [
     {
-     "citation": "Presidio garrison & artillery register (vault)",
+     "citation": "Presidio garrison & artillery register (project compilation, unpublished)",
      "ca_record": null,
      "ia_leaf_url": null
     },
@@ -415,7 +415,7 @@
    "summary": "The first presidio, founded 1769. In September 1783 the whole company held 72 cartridges. Its guns were dismounted in 1793 with nobody able to operate them.",
    "sources": [
     {
-     "citation": "Presidio garrison & artillery register (vault)",
+     "citation": "Presidio garrison & artillery register (project compilation, unpublished)",
      "ca_record": null,
      "ia_leaf_url": null
     },
@@ -430,7 +430,7 @@
      "ia_leaf_url": null
     }
    ],
-   "notes": "Rows cited 'presidio register' rest on the vault's register compilation; their catalog doc numbers are still being resolved and they carry no link by design."
+   "notes": "Rows cited 'presidio register' rest on the project's unpublished register compilation; their catalog doc numbers are still being resolved and they carry no link by design."
   },
   {
    "id": "presidio-loreto",
@@ -450,7 +450,7 @@
    "summary": "The old Baja capital, included for context: its company ran from 47 officers and men in 1783 to 85 in 1805, with a marine department attached — six rated men in 1783, and thirty of maestranza y marinería alongside 68 plazas in Borica's Estado of 1799. It was comparable to any Alta California presidio.",
    "sources": [
     {
-     "citation": "Presidio garrison & artillery register (vault)",
+     "citation": "Presidio garrison & artillery register (project compilation, unpublished)",
      "ca_record": null,
      "ia_leaf_url": null
     },
@@ -470,7 +470,7 @@
      "ia_leaf_url": null
     }
    ],
-   "notes": "Rows cited 'presidio register' rest on the vault's register compilation; their catalog doc numbers are still being resolved and they carry no link by design."
+   "notes": "Rows cited 'presidio register' rest on the project's unpublished register compilation; their catalog doc numbers are still being resolved and they carry no link by design."
   },
   {
    "id": "presidio-sonoma",

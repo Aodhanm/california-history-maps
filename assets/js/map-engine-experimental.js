@@ -122,7 +122,7 @@
       });
       // Keyed on land case since 2026-11-17: an image is attached only when the Bancroft catalogue
       // record files it in this feature's land case (MARC 710 / 500 note); a record filed in several
-      // cases must also name the rancho in its title. See vault maps-verification-2026-11/apply_diseno_cases.py.
+      // cases must also name the rancho in its title. The case-matching rule was applied by the 2026-11 verification pass.
       h += '</div><span class="diseno-cap">' + f.disenos.length + ' map' + (f.disenos.length > 1 ? 's' : '')
          + ' filed in U.S. land case ' + esc(f.land_case || '') + ', per the Bancroft Library catalogue (click to enlarge)</span>';
     }

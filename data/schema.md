@@ -68,7 +68,7 @@ Every map = one JSON file in `data/`, rendered by `assets/js/map-engine.js`. Add
 Routes draw a polyline through their stops' coords, in order. `path_confidence` ≠ "documented" renders dashed and says so in the legend — a reconstructed line means "he passed roughly this way," never a surveyed track.
 
 ## Rules
-1. Every feature traces to the military register row or a vault source file. No inference-as-fact; vague sourcing → `coord_precision: "conjectural"` + a note.
+1. Every feature traces to the military register row or a source note in the project's research record. No inference-as-fact; vague sourcing → `coord_precision: "conjectural"` + a note.
 2. Citations use the field-standard form (series, tomo, ORIGINAL page) and record the Savage/scan page too.
 3. Spanish quotes verbatim as Savage wrote them; concerns go in `notes`, never silent fixes.
 4. Counts on the landing page are computed from these files, never hand-typed.

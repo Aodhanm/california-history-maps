@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# ARCHIVAL/one-time or session-built script, kept for provenance and reproducibility.
-# Paths referencing the original session scratchpad will need adjusting to rerun.
+# ARCHIVAL: a one-time build script, kept for provenance and reproducibility.
+# Its input paths may need adjusting to rerun.
 """Phase 0 extractor: pull feature data out of the four legacy map HTML files.
 
 Outputs draft JSONs (one per map) + a count report. Draft schema is loose at

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-# ARCHIVAL/one-time or session-built script, kept for provenance and reproducibility.
-# Paths referencing the original session scratchpad will need adjusting to rerun.
-"""Build gallery/gallery-data.json from the vault catalog (historical-map-collection.md).
+# ARCHIVAL: a one-time build script, kept for provenance and reproducibility.
+# Its input paths may need adjusting to rerun.
+"""Build gallery/gallery-data.json from the project's catalogue of the map collection.
 
 Captions: Aodhan's placeholder voice (plain sentences, no dashes, brief analysis).
 Facts only from the catalog's verified rows or the holding library's record;

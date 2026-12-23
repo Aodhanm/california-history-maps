@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# ARCHIVAL/one-time or session-built script, kept for provenance and reproducibility.
-# Paths referencing the original session scratchpad will need adjusting to rerun.
+# ARCHIVAL: a one-time build script, kept for provenance and reproducibility.
+# Its input paths may need adjusting to rerun.
 """Build data/bodega-ross-corridor.json — the Open Door article's companion map.
 
 Strategy: reuse verified features from the live datasets (borderlands, moraga,

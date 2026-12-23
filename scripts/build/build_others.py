@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# ARCHIVAL/one-time or session-built script, kept for provenance and reproducibility.
-# Paths referencing the original session scratchpad will need adjusting to rerun.
+# ARCHIVAL: a one-time build script, kept for provenance and reproducibility.
+# Its input paths may need adjusting to rerun.
 """Build borderlands-frontier, moraga-expeditions, zalvidea-moraga-1806 JSONs from drafts."""
 import json, re, os, unicodedata
 

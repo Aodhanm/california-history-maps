@@ -13,5 +13,5 @@ Cold-start instructions; no tooling beyond Python 3 needed.
 4. **Add a landing card** in `index.html` (`.card-grid`) and append the map id to the
    `maps` array in the stats script at the bottom of `index.html`.
 5. **Commit** data + shell + card together; push to `main` (Pages redeploys automatically).
-6. **Vault:** add/update the map's landing note in `~/vault/maps/`, cross-link, and note
-   the addition in the progress/registry files.
+6. **Project record:** add or update the map's research record (kept outside this repository),
+   cross-link it, and note the addition in the progress and registry files.

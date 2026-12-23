@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Build data/lumber-ports.json from the vetted research JSONs in this directory.
 
+ARCHIVAL (noted 2026-12-21): data/lumber-ports.json has been edited since this
+script last built it, so rerunning it would undo those edits. Edit
+data/lumber-ports.json directly; do not rerun this script.
+
 Inputs (all produced + gate-validated 2026-09-13; the coordinates register is kept
 with the project's research notes, outside this repository):
   agent-sonoma-mendocino-ports.json   gazetteer content (46 ports, sourced)
