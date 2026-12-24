@@ -64,6 +64,14 @@ body {
   padding: 0.28rem 0.7rem; border-radius: 4px; cursor: pointer; font-size: 0.84rem;
 }
 #controls .cite-btn:hover { border-color: var(--accent); color: var(--accent); }
+/* the exhibit maps have no control bar: their cite button sits in the title block */
+.map-head { position: relative; }
+.map-head .cite-btn {
+  position: absolute; right: 1.2rem; top: 0.6rem; border: 1px solid var(--rule); background: #fff; color: var(--ink);
+  padding: 0.28rem 0.7rem; border-radius: 4px; cursor: pointer; font-size: 0.84rem;
+}
+.map-head .cite-btn:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 640px) { .map-head .cite-btn { position: static; margin-top: 0.35rem; } }
 #map { flex: 1; min-height: 320px; }
 .load-error { padding: 2rem; color: var(--accent); }
 

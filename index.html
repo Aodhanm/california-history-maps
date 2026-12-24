@@ -1,8 +1,9 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* old links: About & Method and Data & Reuse now have their own pages */ (function(h){ if (h === "#about") location.replace("project.html"); else if (h === "#data") location.replace("data.html"); })(location.hash);</script>
 <title>California History Maps · Interactive Cartography of Spanish and Mexican California</title>
 <meta name="description" content="Interactive, source-cited maps of Spanish and Mexican California (1769–1848): military engagements, expeditions, and the imperial frontier, keyed to the manuscript record.">
 <meta property="og:title" content="California History Maps">
@@ -13,331 +14,162 @@
 <meta name="author" content="Aodhan Coyne">
 <link rel="me" href="https://aodhancoyne.com/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://maps.archivesofcalifornia.com/","name":"California History Maps","description":"Interactive, source-cited maps of Spanish and Mexican California (1769–1848), keyed to the manuscript record.","creator":{"@type":"Person","@id":"https://aodhancoyne.com/#person","name":"Aodhan Coyne","url":"https://aodhancoyne.com/","sameAs":"https://orcid.org/0009-0002-8630-3768"},"isPartOf":{"@type":"WebSite","url":"https://archivesofcalifornia.com/","name":"Archives of California"}}</script>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="img/ac-seal.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..600&amp;display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="assets/css/chrome.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
-<header class="site-header">
-  <a class="brand" href="index.html">California History Maps</a>
-  <nav aria-label="Site">
-    <a href="index.html" aria-current="page">Maps</a>
-    <a href="gallery/index.html">Gallery</a>
-    <a href="gallery/disenos.html">Diseños</a>
-    <a href="https://ranchos.archivesofcalifornia.com/">Ranchos</a>
-    <a href="peoples.html">Peoples</a>
-    <a href="errata.html">Errata</a>
-    <a href="#about">About</a>
-    <a href="maps/sources.html">Sources</a>
-    <a href="#data">Data</a>
-  </nav>
+<body class="home">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top on-dark" id="site-top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html" aria-label="California History Maps, home"><img class="brand-mark" src="img/ac-mark-gold.svg" alt="" width="40" height="40"><span class="brand-rule" aria-hidden="true"></span><span class="brand-name">California History Maps</span></a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav"><span class="mb-i" aria-hidden="true"><i></i><i></i></span><span>Menu</span></button>
+    <nav class="nav" id="nav" aria-label="Site"><a href="#maps">Maps</a><a href="project.html">The project</a><a href="sources.html">Sources</a><a href="data.html">Data</a><a href="collections.html">Collections</a><a class="nav-map" href="#map" data-show-map="all" aria-haspopup="dialog"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 4.6 6.6 3l4.8 1.8 4.1-1.6v10.2l-4.1 1.6-4.8-1.8-4.1 1.6z M6.6 3v10.2 M11.4 4.8V15" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Map</span></a></nav>
+  </div>
 </header>
-
-<main class="landing">
-  <section class="hero">
-    <h1>Interactive Cartography of Spanish and Mexican California</h1>
-    <p class="lede">Maps of the expeditions, engagements, and imperial contests of California,
-    from the first claiming ceremonies to the American conquest, reconstructed point-by-point from the archival record; above all the
-    <em>Archives of California</em> (BANC MSS C–A), the Savage transcript copies that are the principal
-    surviving record of the province's government archive after 1906. Every pin carries its source, and
-    some locations are approximate; the map styling marks which ones.</p>
-    <div class="stats" id="stats" aria-label="Collection statistics">
-      <div class="stat"><b id="stat-maps">–</b><span>interactive maps</span></div>
-      <div class="stat"><b id="stat-features">–</b><span>plotted &amp; cited features</span></div>
-      <div class="stat"><b id="stat-engagements">–</b><span>military engagements</span></div>
-      <div class="stat"><b>1513–1848</b><span>coverage</span></div>
-    </div>
-  </section>
-
-  <div class="card-grid" id="map-cards">
-    <a class="card" href="maps/borderlands-frontier.html">
-      <div class="thumb" style="background-image:url(assets/previews/borderlands-frontier.jpg)"></div>
-      <div class="body">
-        <h3>The Bay Area Imperial Frontier, 1775–1841</h3>
-        <p class="meta" data-count="borderlands-frontier">Spain, Russia, Britain and the United States · Fort Ross · the Native nations</p>
-        <p>San Francisco Bay as a contested borderland: Spanish defense and decay, Russian hunting
-        and settlement, British and American probing; and the Native peoples who navigated all of them.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/possession-acts.html">
-      <div class="thumb" style="background-image:url(assets/previews/possession-acts.jpg)"></div>
-      <div class="body">
-        <h3>Acts of Possession on the Pacific Coast, 1513&#8211;1846</h3>
-        <p class="meta" data-count="possession-acts">How empires claimed the coast, from Balboa to Sloat</p>
-        <p>Every documented claiming ceremony from Panama to Alaska: crosses planted under the
-        Spanish viceregal formulario, Russian eagles and buried plates, British and American
-        flags, a French purchase at Lituya Bay. Every act is tied to its archive signature,
-        its published text, and what was actually done on the beach.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/military-engagements.html">
-      <div class="thumb" style="background-image:url(assets/previews/military-engagements.jpg)"></div>
-      <div class="body">
-        <h3>Military Engagements, 1769–1848</h3>
-        <p class="meta" data-count="military-engagements">Battles · raids · revolts · standoffs</p>
-        <p>Every documented engagement from the project's military register; treating Indigenous
-        combatants as military actors, with campaign layers, a timeline, and register-keyed citations.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/bodega-ross-corridor.html">
-      <div class="thumb" style="background-image:url(assets/previews/bodega-ross-corridor.jpg)"></div>
-      <div class="body">
-        <h3>The Bodega–Ross Corridor, 1775–1841</h3>
-        <p class="meta" data-count="bodega-ross-corridor">The port Spain discovered and never held</p>
-        <p>Sixty-six years on one stretch of coast: the 1775 survey, the failed 1793 occupation,
-        the Russians at Ross, the Spanish probes that watched them, and the Coast Miwok who dealt
-        with everyone. Companion to a research article in progress.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/missionization.html">
-      <div class="thumb" style="background-image:url(assets/previews/missionization.jpg)"></div>
-      <div class="body">
-        <h3>Missionization &#8212; the Establishment System</h3>
-        <p class="meta">21 missions · parish chapels · pueblos · presidios · batteries · Ross · Sutter</p>
-        <p>Every fixed establishment of colonial California in pictorial symbols: the mission chain
-        and its sub-stations, the parish chapels, pueblos, presidios and batteries, the Russian
-        fort, port, and farms, and New Helvetia &#8212; founding orders from the archive on the popups.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/population-californias.html">
-      <div class="thumb" style="background-image:url(assets/previews/population-californias.jpg)"></div>
-      <div class="body">
-        <h3>Population of the Californias, 1777–1847</h3>
-        <p class="meta" data-count="population-californias">Padrones · censos · mission registros</p>
-        <p>Every count in the archive, settlement by settlement, in the documents' own categories.
-        The headline: in 1790 the entire Spanish population of Alta California was 970 people.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/native-california.html">
-      <div class="thumb" style="background-image:url(assets/previews/native-california.jpg)"></div>
-      <div class="body">
-        <h3>Native California</h3>
-        <p class="meta" data-count="native-california">Homelands, subgroups and the rancherías the archive names</p>
-        <p>The Native nations at the center of every period: their homelands, the rancherías the
-        archive names, and their resistance, diplomacy and claims to land from 1769 on, each
-        event checked against its source. These are living nations.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/presidial-system.html">
-      <div class="thumb" style="background-image:url(assets/previews/presidial-system.jpg)"></div>
-      <div class="body">
-        <h3>The Presidial System, 1769–1846</h3>
-        <p class="meta" data-count="presidial-system">Every documented count of men and cannon</p>
-        <p>The garrisons and artillery of the four presidios from the muster rolls and ordnance
-        inventories, fort by fort and year by year, with Fort Ross as the benchmark one Russian
-        outpost set for the whole coast.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/secularization-missions.html">
-      <div class="thumb" style="background-image:url(assets/previews/secularization-missions.jpg)"></div>
-      <div class="body">
-        <h3>The Secularization of the Missions, 1826–1846</h3>
-        <p class="meta" data-count="secularization-missions">The legal arc · 21 missions · Hartnell's visitas · Indian voices</p>
-        <p>How the mission system was dismantled: the decrees and reglamentos, every mission's
-        documented handover, inventory, and 1845–46 disposition, the Híjar-Padrés colony crisis,
-        and what the Indians said, in the record's own words; keyed to the Savage transcripts
-        throughout.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/lighthouses.html">
-      <div class="thumb" style="background-image:url(assets/previews/lighthouses.jpg)"></div>
-      <div class="body">
-        <h3>Lighthouses of California, 1854–1939</h3>
-        <p class="meta" data-count="lighthouses">48 stations · lightships · the Light-House Board quoted</p>
-        <p>Every light station, fog-signal station, and lightship station on the coast and
-        inside San Francisco Bay, from the first federal cohort of 1854 to the last towers
-        built before the war. The primary layer is the Light-House Board itself: 163 passages
-        quoted from its annual reports, cited to report year and page.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/lumber-ports.html">
-      <div class="thumb" style="background-image:url(assets/previews/lumber-ports.jpg)"></div>
-      <div class="body">
-        <h3>Lumber Ports of the California Coast, c.1850–1940</h3>
-        <p class="meta" data-count="lumber-ports">78 ports &amp; landings · 15 railroads · 7 mills &amp; shipyards · 5 lighthouses</p>
-        <p>Every documented lumber shipping point from chute-only dogholes to the deepwater
-        mills of Humboldt Bay; the NRHP doghole-port inventory mapped with tonnage classes,
-        loading technology, companies, cargo streams, the logging railroads that reached
-        tidewater, and the lighthouses this deadly trade built. The last survivor of the
-        sailing fleet, the schooner C.A. Thayer, threads through it.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/california-fortifications.html">
-      <div class="thumb" style="background-image:url(assets/previews/california-fortifications.jpg)"></div>
-      <div class="body">
-        <h3>Fortified Places of California, 1769–1900</h3>
-        <p class="meta" data-count="california-fortifications">Palisades · walls · blockhouses · redoubts · batteries</p>
-        <p>Places with a documented defensive work, from Spanish presidio palisades and castillos to
-        settler stockades, Army redoubts on the Mojave Road and Native-built fortifications; one symbol
-        per kind of work, each pin with its location source.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/bay-coastal-defense.html">
-      <div class="thumb" style="background-image:url(assets/previews/bay-coastal-defense.jpg)"></div>
-      <div class="body">
-        <h3>Coastal Defense of San Francisco Bay, 1776–1974</h3>
-        <p class="meta" data-count="bay-coastal-defense">Castillo · Third System · Endicott guns · 16-inch · Nike</p>
-        <p>Every coastal-defense battery of the bay across six eras; from the Spanish Castillo de San
-        Joaquín to the Cold War Nike missiles; one toggleable layer per period, each pin sourced to
-        Bancroft and the NPS historic record.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/ranchos.html">
-      <div class="thumb" style="background-image:url(assets/previews/ranchos.jpg)"></div>
-      <div class="body">
-        <h3>Ranchos of Mexican California, 1784–1846</h3>
-        <p class="meta" data-count="ranchos">Land grants with surveyed boundaries, colored by governor</p>
-        <p>The private land grants shown as territories, colored by the governor who made each one,
-        from Borica to Pío Pico. About 400 ranchos carry their surveyed boundary; each links, where
-        matched, to its hand-drawn diseño and archival record. The boundary companion to the Diseños gallery.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/moraga-expeditions.html">
-      <div class="thumb" style="background-image:url(assets/previews/moraga-expeditions.jpg)"></div>
-      <div class="body">
-        <h3>Gabriel Moraga's Expeditions, 1806–1817</h3>
-        <p class="meta" data-count="moraga-expeditions">8 routes · reconstructed from the diaries</p>
-        <p>A decade of interior and northern reconnaissance on one map; the 1806–07 valley probes,
-        the 1810 Suisun and Bodega operations, and the Ross missions of 1812–13.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/zalvidea-moraga-1806.html">
-      <div class="thumb" style="background-image:url(assets/previews/zalvidea-moraga-1806.jpg)"></div>
-      <div class="body">
-        <h3>The 1806 Interior Expeditions</h3>
-        <p class="meta" data-count="zalvidea-moraga-1806">2 expeditions · 57 stops · 26 villages</p>
-        <p>Zalvidea and Moraga's 1806 probes into the Central Valley, camp by camp from the Muñoz
-        and Zalvidea diaries, with the Native villages they passed through as Cook identified them.</p>
-      </div>
-    </a>
-
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+  <div class="frame" role="group" aria-roledescription="slideshow" aria-label="Period maps"><figure class="work kb-a is-on is-moving" data-cap="José María Narváez, Carta esférica de los territorios de la Alta y Baja Californias y Estado de Sonora, 1823. Library of Congress, Geography and Map Division. Public domain." style="--fx:22%;--fy:50%"><div class="kb"><img src="img/hero-narvaez-1823.jpg" alt="José María Narváez, Carta esférica de los territorios de la Alta y Baja Californias y Estado de Sonora, 1823. Library of Congress, Geography and Map Division. Public domain." style="object-position:22% 50%" fetchpriority="high" decoding="async"></div></figure><figure class="work kb-b" data-cap="Plano del Puerto del Capitan Bodega. Bodega y Quadra and Francisco Mourelle, 1775. Library of Congress, Geography and Map Division. Public domain." aria-hidden="true" style="--fx:75%;--fy:45%"><div class="kb"><img data-src="img/hero-bodega-1775.jpg" alt="Plano del Puerto del Capitan Bodega. Bodega y Quadra and Francisco Mourelle, 1775. Library of Congress, Geography and Map Division. Public domain." style="object-position:75% 45%" decoding="async"></div></figure><figure class="work kb-a" data-cap="The Presidio and Pueblo of Monterey. William Smyth, 1826–27." aria-hidden="true" style="--fx:60%;--fy:62%"><div class="kb"><img data-src="img/hero-smyth-monterey.jpg" alt="The Presidio and Pueblo of Monterey. William Smyth, 1826–27." style="object-position:60% 62%" decoding="async"></div></figure><figure class="work kb-b" data-cap="Cartas esfericas, sheet 7: Puerto de San Francisco. Camacho, 1779; 1799 (compilation). Library of Congress, Geography and Map Division. Public domain." aria-hidden="true" style="--fx:60%;--fy:45%"><div class="kb"><img data-src="img/hero-cartas-1799-sf.jpg" alt="Cartas esfericas, sheet 7: Puerto de San Francisco. Camacho, 1779; 1799 (compilation). Library of Congress, Geography and Map Division. Public domain." style="object-position:60% 45%" decoding="async"></div></figure><figure class="work kb-a" data-cap="Carte de la Californie. Robert de Vaugondy, 1772. David Rumsey Historical Map Collection, www.davidrumsey.com. Public domain." aria-hidden="true" style="--fx:45%;--fy:50%"><div class="kb"><img data-src="img/hero-vaugondy-1772.jpg" alt="Carte de la Californie. Robert de Vaugondy, 1772. David Rumsey Historical Map Collection, www.davidrumsey.com. Public domain." style="object-position:45% 50%" decoding="async"></div></figure><figure class="work kb-b" data-cap="Parage de la Laguna de Temecula. The Bancroft Library, University of California, Berkeley (Land Case Maps). Public domain." aria-hidden="true" style="--fx:58%;--fy:44%"><div class="kb"><img data-src="img/hero-diseno-temecula.jpg" alt="Parage de la Laguna de Temecula. The Bancroft Library, University of California, Berkeley (Land Case Maps). Public domain." style="object-position:58% 44%" decoding="async"></div></figure><figure class="work kb-a" data-cap="Carta reducida del Oceano Asiatico o Mar del Sur. Miguel Costanso, 1770. John Carter Brown Library, Brown University. Open access." aria-hidden="true" style="--fx:55%;--fy:50%"><div class="kb"><img data-src="img/hero-costanso-1770.jpg" alt="Carta reducida del Oceano Asiatico o Mar del Sur. Miguel Costanso, 1770. John Carter Brown Library, Brown University. Open access." style="object-position:55% 50%" decoding="async"></div></figure></div>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <h1 id="h1">Interactive Cartography of Spanish and Mexican California</h1>
+    <p class="hero-lede">Maps built from the Archives of California, the land-case files, the expedition diaries and the published record.</p>
+    <p class="hero-go"><a class="btn btn-light" href="#maps">Explore the maps <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v10M4 8.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="hero-more" href="project.html">About the project <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    <p class="stats"><span><b>19</b> maps</span><span><b>1,460</b> cited evidence pins</span><span><b>157</b> military engagements</span></p>
   </div>
-
-  <h2 style="padding:0 1rem">The Exhibit Series</h2>
-  <p style="padding:0 1rem;max-width:60rem">Four maps after the exhibit panels at Mission San Francisco de Asís: one shared canvas, the pre-1850 shoreline underneath, pictorial symbols, and the archive's anchors on every popup.</p>
-  <div class="grid">
-    <a class="card" href="maps/sf-bay-expeditions.html">
-      <div class="thumb" style="background-image:url(assets/previews/sf-bay-expeditions.jpg)"></div>
-      <div class="body">
-        <h3>San Francisco Bay Expeditions</h3>
-        <p class="meta" data-count="sf-bay-expeditions">Sea &amp; land, 1542–1776 · plus Moraga 1806</p>
-        <p>Five sea approaches as coastal ribbons, Ayala's longboat surveys, and the six land
-        expeditions of 1769–1776, each stop carrying the diary's account of the day.</p>
-      </div>
-    </a>
-        <a class="card" href="maps/ranchos-by-era.html">
-      <div class="thumb" style="background-image:url(assets/previews/ranchos-by-era.jpg)"></div>
-      <div class="body">
-        <h3>Ranchos by Era</h3>
-        <p class="meta" data-count="ranchos-by-era">The portal's boundaries · Spanish vs Mexican, or by governor</p>
-        <p>The rancho portal's own boundaries overlaid by era or by granting governor; every
-        parcel keeps its portal record, land case, and diseño links.</p>
-      </div>
-    </a>
-    <a class="card" href="maps/languages.html">
-      <div class="thumb" style="background-image:url(assets/previews/languages.jpg)"></div>
-      <div class="body">
-        <h3>Languages &amp; Native California</h3>
-        <p class="meta">Language families · archive-named rancherías</p>
-        <p>The Native California layers over the pre-1850 shoreline.</p>
-      </div>
-    </a>
+  <div class="wrap dock"><div class="capbar" role="group" aria-label="Period maps"><div class="ctrl"><button type="button" class="ib prev" aria-label="Previous view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ib play" aria-label="Pause the slideshow" aria-pressed="false"><span class="i-pause"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.5v9M10.8 3.5v9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span><span class="i-play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.4v9.2L12.6 8z" fill="currentColor"/></svg></span></button><button type="button" class="ib next" aria-label="Next view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p class="cap" aria-live="off">José María Narváez, Carta esférica de los territorios de la Alta y Baja Californias y Estado de Sonora, 1823. Library of Congress, Geography and Map Division. Public domain.</p></div></div>
+</section>
+<div class="maps" id="maps">
+<nav class="tabbar" id="tabbar" aria-label="Subjects"><div class="wrap tabbar-in"><h2 class="tb-h">The maps</h2><div class="tabs"><a class="tab" href="#garrisons" data-sub="garrisons"><span class="tg" data-glyph="fort" aria-hidden="true"></span><span class="tl">Garrisons</span><span class="tn">6<span class="sr"> maps</span></span></a><a class="tab" href="#conflict" data-sub="conflict"><span class="tg" data-glyph="swords" aria-hidden="true"></span><span class="tl">Conflict</span><span class="tn">4<span class="sr"> maps</span></span></a><a class="tab" href="#land" data-sub="land"><span class="tg" data-glyph="longhorn" aria-hidden="true"></span><span class="tl">Land</span><span class="tn">2<span class="sr"> maps</span></span></a><a class="tab" href="#routes" data-sub="routes"><span class="tg" data-glyph="ship" aria-hidden="true"></span><span class="tl">Routes</span><span class="tn">3<span class="sr"> maps</span></span></a><a class="tab" href="#peoples" data-sub="peoples"><span class="tg" data-glyph="rancheria" aria-hidden="true"></span><span class="tl">Peoples</span><span class="tn">2<span class="sr"> maps</span></span></a><a class="tab tab-after" href="#after-1848" data-sub="after-1848"><span class="tg" data-glyph="lighthouse" aria-hidden="true"></span><span class="tl">After 1848</span><span class="tn">2<span class="sr"> maps</span></span></a><span class="tab-ind" aria-hidden="true"></span></div><a class="tb-map" href="#map" data-show-map="all" aria-haspopup="dialog"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 4.6 6.6 3l4.8 1.8 4.1-1.6v10.2l-4.1 1.6-4.8-1.8-4.1 1.6z M6.6 3v10.2 M11.4 4.8V15" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Map</span></a></div></nav>
+<section class="subject" id="garrisons" aria-labelledby="h-garrisons">
+  <div class="opener">
+    <div class="op-art"><div class="frame"><figure class="work kb-a is-on is-moving" data-cap="The presidio of Monterey, 1792. John Sykes, Vancouver expedition (published 1798). Courtesy David Rumsey Map Collection." style="--fx:52%;--fy:70%"><div class="kb"><img src="img/band-sykes-presidio.jpg" alt="The presidio of Monterey, 1792. John Sykes, Vancouver expedition (published 1798). Courtesy David Rumsey Map Collection." style="object-position:52% 70%" loading="lazy" decoding="async"></div></figure><figure class="work kb-b" data-cap="Vue du Présidio San Francisco. Louis Choris, 1816 (lithograph 1822)." aria-hidden="true" style="--fx:52%;--fy:62%"><div class="kb"><img data-src="img/band-choris-presidio.jpg" alt="Vue du Présidio San Francisco. Louis Choris, 1816 (lithograph 1822)." style="object-position:52% 62%" decoding="async"></div></figure></div></div>
+    <div class="op-scrim" aria-hidden="true"></div>
+    <div class="wrap op-in"><div class="op-row"><span class="op-g" data-glyph="fort" data-glyph-light aria-hidden="true"></span><div class="op-t"><h2 id="h-garrisons">Garrisons, censuses and missions</h2><p class="op-d">The presidios and missions, and the people the province counted.</p></div></div></div>
+    <div class="wrap dock"><div class="capbar" role="group" aria-label="Pictures for Garrisons, censuses and missions"><div class="ctrl"><button type="button" class="ib prev" aria-label="Previous view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ib play" aria-label="Pause the slideshow" aria-pressed="false"><span class="i-pause"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.5v9M10.8 3.5v9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span><span class="i-play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.4v9.2L12.6 8z" fill="currentColor"/></svg></span></button><button type="button" class="ib next" aria-label="Next view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><span class="dots" aria-hidden="true"><i class="on"></i><i></i></span><p class="cap" aria-live="off">The presidio of Monterey, 1792. John Sykes, Vancouver expedition (published 1798). Courtesy David Rumsey Map Collection.</p></div></div>
   </div>
-
-  <section id="about">
-    <h2>About &amp; Method</h2>
-    <div class="prose">
-      <p>These maps accompany a research project on Spanish- and Mexican-era California. They exist
-      to make the geography of the archival record legible: where expeditions actually went, which
-      Indigenous communities they passed through, and how competing empires pressed on the province.</p>
-      <p><strong>Method.</strong> Routes are reconstructed stop-by-stop from expedition diaries and
-      S.&nbsp;F. Cook's route studies; engagements are plotted from a maintained register compiled out
-      of the C–A transcripts, Bancroft, and printed primary collections, and each map pin is verified
-      against that register before plotting. Coordinates are best-available reconstructions, not
-      surveyed points: solid markers sit at known places, translucent dashed markers are approximate
-      within their district, and hollow markers are conjectural. Dashed route lines mean the party
-      passed <em>roughly</em> this way. A small number of register entries (documents without a
-      plottable location) appear only in the register, not on the map.</p>
-      <p><strong>Native California.</strong> Most of the violence documented here was carried out
-      against, and often alongside, Native Californians; as combatants, auxiliaries, intelligence
-      sources, and polities defending territory. The maps use the sources' own terms inside quotation
-      marks and name Native nations, villages, and leaders wherever the documents allow. "Punitive
-      expedition" and similar phrases are the sources' framing, not an endorsement.</p>
-      <p><strong>AI assistance.</strong> This site is built and maintained with substantial AI
-      assistance (Anthropic's Claude), under the author's direction: the register compilation,
-      verification passes, data files, and site code are AI-drafted and human-reviewed. Errors are
-      mine; corrections are welcome and logged.</p>
-      <p><strong>Companion project.</strong> The same research maintains
-      <a href="https://archivesofcalifornia.com/"><em>Archives of California: A
-      Documentary Calendar of the Savage Transcripts</em></a> (DOI
-      <a href="https://doi.org/10.5281/zenodo.21327098">10.5281/zenodo.21327098</a>); map pins with a
-      catalog record deep-link straight to it, and from there to the manuscript leaf.</p>
-    </div>
-
-    <h2>Sources</h2>
-    <div class="prose">
-      <!-- SOURCES-SUMMARY:BEGIN generated by data-src/sources/build_sources.py -->
-      <p>The maps draw on roughly sixty distinct bodies of source material. What follows is the short form; the <a href="maps/sources.html"><strong>full source apparatus</strong></a> lists every one of them and says which map uses which, and each pin carries its own citation.</p>
-      <p><strong>Archival &amp; manuscript sources.</strong> Archives of California (BANC MSS C&#8211;A), Bancroft Library &#183; U.S. District Court land case files, Bancroft Library &#183; Online Archive of California and Calisphere &#183; Vallejo, <em>Documentos para la Historia de California</em> (C&#8211;B) &#183; Land Case Maps (<em>dise&#241;os</em>), Bancroft Library &#183; Local historical societies and house museums &#183; Presidio garrison and artillery register (unpublished) &#183; and 2 more.</p>
-      <p><strong>Printed primary sources.</strong> Bancroft, <em>History of California</em>, 7 vols. (1884&#8211;90) &#183; Gibson &amp; Istomin, <em>Russian California, 1806&#8211;1860</em> &#183; Russian-American Company material (AVPRI, Golovnin, Khlebnikov) &#183; Period newspapers (<em>Alta California</em>, <em>Mendocino Beacon</em>, and others) &#183; Davidson, <em>Coast Pilot</em> (1869; 4th ed. 1889) &#183; USC&amp;GS T-sheets and harbour charts &#183; The Mu&#241;oz and Zalvidea diaries (1806) &#183; and 11 more.</p>
-      <p><strong>Datasets, boundaries &amp; geographic data.</strong> NAHC / CNRA California Land Grants (PLSS) &#183; ECAI / UCSD Spanish &amp; Mexican Land Grants &#183; USGS GNIS &#183; USGS National Hydrography Dataset &#183; <em>Handbook of North American Indians</em>, vol. 8 (1978) &#183; OpenStreetMap &#183; David Rumsey Map Collection.</p>
-      <p><strong>Secondary scholarship &amp; reference works.</strong> Cook, <em>Colonial Expeditions</em> (1960) &#183; The redwood-coast literature (McNairn, Jackson, Carranco and others) &#183; Thompson, NPS historic resource studies on the Golden Gate forts &#183; Langelier &amp; Rosen, <em>El Presidio de San Francisco</em> (1992) &#183; Kroeber, <em>Handbook of the Indians of California</em> (1925) &#183; Gifford &amp; Schenck, <em>Southern San Joaquin Valley</em> (1926) &#183; Milliken (2009) &#183; and 6 more.</p>
-      <p><strong>Government agencies, registers &amp; digital repositories.</strong> Internet Archive and HathiTrust &#183; California State Parks and the Office of Historic Preservation &#183; National Park Service &#183; Library of Congress &#183; National Register nominations (NPGallery) &#183; U.S. Coast Guard Historian's Office &#183; Internet Archive Wayback Machine &#183; and 1 more.</p>
-      <p><strong>Tertiary web sources.</strong> Wikipedia and general-interest local-history pages &#183; LighthouseFriends.com &#183; FortWiki and NorthAmericanForts.com &#183; California State Military Museum &#183; Ed Thelen's Nike missile site database &#183; Railroad-history sites.</p>
-      <p class="small"><a href="maps/sources.html">Sources &amp; Method &#8594;</a> &#183; per-map apparatus for <a href="maps/lumber-ports-sources.html">Lumber Ports</a> and <a href="maps/lighthouses-sources.html">Lighthouses</a>.</p>
-    <!-- SOURCES-SUMMARY:END -->
-    </div>
-  </section>
-
-  <section id="data">
-    <h2>Data &amp; Reuse</h2>
-    <div class="prose">
-      <p>Each map is driven by an open JSON dataset in
-      <a href="https://github.com/Aodhanm/california-history-maps/tree/main/data">the repository's
-      <code>data/</code> directory</a> (schema documented there). Content is licensed
-      <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>, code MIT. To cite a
-      specific feature, use its permalink (the 🔗 link in any popup); to cite a map, use the
-      "Cite this map" button on the map page. No build step, no tracking.</p>
-    </div>
-  </section>
+  <div class="wrap s-in"><ul class="grid"><li class="card s2"><a class="card-hit" href="maps/presidial-system.html" data-id="presidial-system" data-title="The Presidial System, 1769–1846" data-name="The Presidial System" data-years="1769–1846" data-short="Presidial System" data-meta="Every documented count of men and cannon" data-basis="Muster rolls and ordnance inventories in the C-A" data-lead="The garrisons and artillery of the four presidios from the muster rolls and ordnance inventories, fort by fort and year by year, with Fort Ross as the benchmark one Russian outpost set for the whole coast." data-thumb="img/map-presidial-system.jpg" data-extent="23.810,-123.244,38.572,-110.060" data-group="garrisons" data-glabel="Garrisons, censuses and missions" data-gglyph="fort" data-pair="img/pair-presidial-system.jpg" data-paircap="The presidio of Monterey, 1792. John Sykes, Vancouver expedition (published 1798). Courtesy David Rumsey Map Collection." data-ca="24" data-cited="24" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-presidial-system.jpg" alt="Map preview: The Presidial System, 1769–1846" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">The Presidial System</span><span class="ct-y">1769–1846</span></span><span class="sr"> · Every documented count of men and cannon</span></a></li><li class="card s2"><a class="card-hit" href="maps/bay-coastal-defense.html" data-id="bay-coastal-defense" data-title="Coastal Defense of San Francisco Bay, 1776–1974" data-name="Coastal Defense of San Francisco Bay" data-years="1776–1974" data-short="Coastal Defense of San Francisco Bay" data-meta="Castillo · Third System · Endicott guns · 16-inch · Nike" data-basis="Bancroft and the NPS historic record" data-lead="Every coastal-defense battery of the bay across six eras; from the Spanish Castillo de San Joaquín to the Cold War Nike missiles; one toggleable layer per period, each pin sourced to Bancroft and the NPS historic record." data-thumb="img/map-bay-coastal-defense.jpg" data-extent="37.559,-122.544,38.317,-121.857" data-group="garrisons" data-glabel="Garrisons, censuses and missions" data-gglyph="fort" data-pair="img/pair-bay-coastal-defense.jpg" data-paircap="Plano del Puerto de San Francisco. Mexico, 1825. Stanford Libraries, Barry Lawrence Ruderman Map Collection." data-ca="1" data-cited="103" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-bay-coastal-defense.jpg" alt="Map preview: Coastal Defense of San Francisco Bay, 1776–1974" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Coastal Defense of San Francisco Bay</span><span class="ct-y">1776–1974</span></span><span class="sr"> · Castillo · Third System · Endicott guns · 16-inch · Nike</span></a></li><li class="card s2"><a class="card-hit" href="maps/california-fortifications.html" data-id="california-fortifications" data-title="Fortified Places of California, 1769–1900" data-name="Fortified Places of California" data-years="1769–1900" data-short="Fortified Places of California" data-meta="Palisades · walls · blockhouses · redoubts · batteries" data-basis="California Military Museum post histories, Bancroft and county histories" data-lead="Places with a documented defensive work, from Spanish presidio palisades and castillos to settler stockades, Army redoubts on the Mojave Road and Native-built fortifications; one symbol per kind of work, each pin with its location source." data-thumb="img/map-california-fortifications.jpg" data-extent="32.609,-123.865,41.822,-114.985" data-group="garrisons" data-glabel="Garrisons, censuses and missions" data-gglyph="fort" data-pair="img/pair-california-fortifications.jpg" data-paircap="Sutter&#x27;s Fort in April 1849. William Rich Hutton, 9 April 1849. Huntington Library, public domain." data-ca="3" data-cited="54" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-california-fortifications.jpg" alt="Map preview: Fortified Places of California, 1769–1900" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Fortified Places of California</span><span class="ct-y">1769–1900</span></span><span class="sr"> · Palisades · walls · blockhouses · redoubts · batteries</span></a></li><li class="card s2"><a class="card-hit" href="maps/population-californias.html" data-id="population-californias" data-title="Population of the Californias, 1777–1847" data-name="Population of the Californias" data-years="1777–1847" data-short="Population" data-meta="Padrones · censos · mission registros" data-basis="Padrones, censos and mission registros" data-lead="Every count so far transcribed from the Archives of California, settlement by settlement, in the documents&#x27; own categories. The headline: in 1790 the entire Spanish population of Alta California was 970 people." data-thumb="img/map-population-californias.jpg" data-extent="23.690,-122.531,38.572,-110.080" data-group="garrisons" data-glabel="Garrisons, censuses and missions" data-gglyph="fort" data-pair="img/pair-population-californias.jpg" data-paircap="Plano of the Pueblo San Jose suertes. Jose Moraga; Savage transcript copy, 1782 (copy ca. 1870s). The Bancroft Library, University of California, Berkeley, via Internet Archive. BANC MSS C-A 52." data-ca="41" data-cited="41" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-population-californias.jpg" alt="Map preview: Population of the Californias, 1777–1847" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Population of the Californias</span><span class="ct-y">1777–1847</span></span><span class="sr"> · Padrones · censos · mission registros</span></a></li><li class="card s2"><a class="card-hit" href="maps/secularization-missions.html" data-id="secularization-missions" data-title="The Secularization of the Missions, 1826–1846" data-name="The Secularization of the Missions" data-years="1826–1846" data-short="Secularization" data-meta="The legal arc · 21 missions · Hartnell&#x27;s visitas · Indian voices" data-basis="Decrees, reglamentos and mission inventories" data-lead="How the mission system was dismantled: the decrees and reglamentos, every mission&#x27;s documented handover, inventory, and 1845–46 disposition, the Híjar-Padrés colony crisis, and what the Indians said, in the record&#x27;s own words; keyed to the Savage transcripts throughout." data-thumb="img/map-secularization-missions.jpg" data-extent="32.666,-122.531,38.294,-117.071" data-group="garrisons" data-glabel="Garrisons, censuses and missions" data-gglyph="fort" data-pair="img/pair-secularization-missions.jpg" data-paircap="Vue de la mission de San Luis Rey. Auguste Duhaut-Cilly, 1827–28 (published 1834–35)." data-ca="48" data-cited="52" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-secularization-missions.jpg" alt="Map preview: The Secularization of the Missions, 1826–1846" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">The Secularization of the Missions</span><span class="ct-y">1826–1846</span></span><span class="sr"> · The legal arc · 21 missions · Hartnell&#x27;s visitas · Indian voices</span></a></li><li class="card s2"><a class="card-hit" href="maps/missionization.html" data-id="missionization" data-title="Missionization · the Establishment System" data-name="Missionization · the Establishment System" data-years="" data-short="Missionization" data-meta="21 missions · parish chapels · pueblos · presidios · batteries · Ross · Sutter" data-basis="Bancroft and the C-A" data-lead="Every fixed establishment of colonial California in pictorial symbols: the mission chain and its sub-stations, the parish chapels, pueblos, presidios and batteries, the Russian fort, port, and farms, and New Helvetia — founding orders from the archive on the popups." data-thumb="img/map-missionization.jpg" data-extent="23.810,-123.244,38.572,-110.060" data-group="garrisons" data-glabel="Garrisons, censuses and missions" data-gglyph="fort" data-pair="img/pair-missionization.jpg" data-paircap="Mission San Carlos, 1792. John Sykes, Vancouver expedition (published 1798). Courtesy David Rumsey Map Collection." data-ca="28" data-cited="62" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-missionization.jpg" alt="Map preview: Missionization · the Establishment System" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Missionization · the Establishment System</span></span><span class="sr"> · 21 missions · parish chapels · pueblos · presidios · batteries · Ross · Sutter</span></a></li></ul></div>
+</section>
+<section class="subject" id="conflict" aria-labelledby="h-conflict">
+  <div class="opener">
+    <div class="op-art"><div class="frame"><figure class="work kb-a is-on is-moving" data-cap="Battle of San Pasqual, December 6, 1846. Meyers, c. 1846–47." style="--fx:45%;--fy:62%"><div class="kb"><img src="img/band-meyers-san-pasqual.jpg" alt="Battle of San Pasqual, December 6, 1846. Meyers, c. 1846–47." style="object-position:45% 62%" loading="lazy" decoding="async"></div></figure><figure class="work kb-b" data-cap="Settlement Ross, 1841. Attributed to I. G. Voznesensky." aria-hidden="true" style="--fx:50%;--fy:88%"><div class="kb"><img data-src="img/band-ross-1841.jpg" alt="Settlement Ross, 1841. Attributed to I. G. Voznesensky." style="object-position:50% 88%" decoding="async"></div></figure></div></div>
+    <div class="op-scrim" aria-hidden="true"></div>
+    <div class="wrap op-in"><div class="op-row"><span class="op-g" data-glyph="swords" data-glyph-light aria-hidden="true"></span><div class="op-t"><h2 id="h-conflict">Conflict and empire</h2><p class="op-d">Armed conflict, rival empires and the claiming of the coast.</p></div></div></div>
+    <div class="wrap dock"><div class="capbar" role="group" aria-label="Pictures for Conflict and empire"><div class="ctrl"><button type="button" class="ib prev" aria-label="Previous view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ib play" aria-label="Pause the slideshow" aria-pressed="false"><span class="i-pause"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.5v9M10.8 3.5v9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span><span class="i-play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.4v9.2L12.6 8z" fill="currentColor"/></svg></span></button><button type="button" class="ib next" aria-label="Next view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><span class="dots" aria-hidden="true"><i class="on"></i><i></i></span><p class="cap" aria-live="off">Battle of San Pasqual, December 6, 1846. Meyers, c. 1846–47.</p></div></div>
+  </div>
+  <div class="wrap s-in"><ul class="grid"><li class="card s3"><a class="card-hit" href="maps/military-engagements.html" data-id="military-engagements" data-title="Military Engagements, 1769–1848" data-name="Military Engagements" data-years="1769–1848" data-short="Military Engagements" data-meta="Battles · raids · revolts · standoffs" data-basis="The C-A, with Bancroft and Vallejo" data-lead="Every documented engagement from the project&#x27;s military register; treating Indigenous combatants as military actors, with campaign layers, a timeline, and register-keyed citations." data-thumb="img/map-military-engagements.jpg" data-extent="22.881,-123.244,39.000,-109.870" data-group="conflict" data-glabel="Conflict and empire" data-gglyph="swords" data-pair="img/pair-military-engagements.jpg" data-paircap="Battle of San Pasqual, December 6, 1846. Meyers, c. 1846–47." data-ca="131" data-cited="157" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-military-engagements.jpg" alt="Map preview: Military Engagements, 1769–1848" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Military Engagements</span><span class="ct-y">1769–1848</span></span><span class="sr"> · Battles · raids · revolts · standoffs</span></a></li><li class="card s3"><a class="card-hit" href="maps/borderlands-frontier.html" data-id="borderlands-frontier" data-title="The Bay Area Imperial Frontier, 1775–1841" data-name="The Bay Area Imperial Frontier" data-years="1775–1841" data-short="Bay Area Imperial Frontier" data-meta="Spain, Russia, Britain and the United States · Fort Ross · the Native nations" data-basis="The C-A, with Bancroft and the diaries" data-lead="San Francisco Bay as a contested borderland: Spanish defense and decay, Russian hunting and settlement, British and American probing; and the Native peoples who navigated all of them." data-thumb="img/map-borderlands-frontier.jpg" data-extent="27.890,-123.248,38.700,-110.880" data-group="conflict" data-glabel="Conflict and empire" data-gglyph="swords" data-pair="img/pair-borderlands-frontier.jpg" data-paircap="Vue du Présidio San Francisco. Louis Choris, 1816 (lithograph 1822)." data-ca="50" data-cited="82" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-borderlands-frontier.jpg" alt="Map preview: The Bay Area Imperial Frontier, 1775–1841" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">The Bay Area Imperial Frontier</span><span class="ct-y">1775–1841</span></span><span class="sr"> · Spain, Russia, Britain and the United States · Fort Ross · the Native nations</span></a></li><li class="card s3"><a class="card-hit" href="maps/bodega-ross-corridor.html" data-id="bodega-ross-corridor" data-title="The Bodega–Ross Corridor, 1775–1841" data-name="The Bodega–Ross Corridor" data-years="1775–1841" data-short="Bodega–Ross Corridor" data-meta="The port Spain discovered and never held" data-basis="The C-A, the diaries and Russian sources" data-lead="Sixty-six years on one stretch of coast: the 1775 survey, the failed 1793 occupation, the Russians at Ross, the Spanish probes that watched them, and the Coast Miwok who dealt with everyone. Companion to a research article in progress." data-thumb="img/map-bodega-ross-corridor.jpg" data-extent="32.720,-123.248,38.520,-117.170" data-group="conflict" data-glabel="Conflict and empire" data-gglyph="swords" data-pair="img/pair-bodega-ross-corridor.jpg" data-paircap="View of Fort Ross, 1828. Auguste Duhaut-Cilly (published 1834–35)." data-ca="20" data-cited="41" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-bodega-ross-corridor.jpg" alt="Map preview: The Bodega–Ross Corridor, 1775–1841" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">The Bodega–Ross Corridor</span><span class="ct-y">1775–1841</span></span><span class="sr"> · The port Spain discovered and never held</span></a></li><li class="card s3"><a class="card-hit" href="maps/possession-acts.html" data-id="possession-acts" data-title="Acts of Possession on the Pacific Coast, 1513–1846" data-name="Acts of Possession on the Pacific Coast" data-years="1513–1846" data-short="Acts of Possession" data-meta="How empires claimed the coast, from Balboa to Sloat" data-basis="AGI documents and published texts" data-lead="Every documented claiming ceremony from Panama to Alaska: crosses planted under the Spanish viceregal formulario, Russian eagles and buried plates, British and American flags, a French purchase at Lituya Bay. Every act is tied to its archive signature, its published text, and what was actually done on the beach." data-thumb="img/map-possession-acts.jpg" data-extent="8.270,-166.540,61.040,-78.400" data-group="conflict" data-glabel="Conflict and empire" data-gglyph="swords" data-pair="img/pair-possession-acts.jpg" data-paircap="Audience de Guadalajara, Nouveau Mexique, Californie. Nicolas Sanson, 1657 (catalog date). Courtesy David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries. CC BY-NC-SA." data-ca="1" data-cited="68" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-possession-acts.jpg" alt="Map preview: Acts of Possession on the Pacific Coast, 1513–1846" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Acts of Possession on the Pacific Coast</span><span class="ct-y">1513–1846</span></span><span class="sr"> · How empires claimed the coast, from Balboa to Sloat</span></a></li></ul></div>
+</section>
+<section class="subject" id="land" aria-labelledby="h-land">
+  <div class="opener">
+    <div class="op-art"><div class="frame"><figure class="work kb-a is-on is-moving" data-cap="Bay of Monterey. William Smyth, 1826–27." style="--fx:50%;--fy:64%"><div class="kb"><img src="img/band-smyth-bay.jpg" alt="Bay of Monterey. William Smyth, 1826–27." style="object-position:50% 64%" loading="lazy" decoding="async"></div></figure><figure class="work kb-b" data-cap="Diseño del Rancho Santa Ana y Quien Sabe. The Bancroft Library, University of California, Berkeley (Land Case Maps). Public domain." aria-hidden="true" style="--fx:50%;--fy:30%"><div class="kb"><img data-src="img/band-diseno-santa-ana.jpg" alt="Diseño del Rancho Santa Ana y Quien Sabe. The Bancroft Library, University of California, Berkeley (Land Case Maps). Public domain." style="object-position:50% 30%" decoding="async"></div></figure></div></div>
+    <div class="op-scrim" aria-hidden="true"></div>
+    <div class="wrap op-in"><div class="op-row"><span class="op-g" data-glyph="longhorn" data-glyph-light aria-hidden="true"></span><div class="op-t"><h2 id="h-land">Land</h2><p class="op-d">The ranchos, from grant to land case.</p></div></div></div>
+    <div class="wrap dock"><div class="capbar" role="group" aria-label="Pictures for Land"><div class="ctrl"><button type="button" class="ib prev" aria-label="Previous view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ib play" aria-label="Pause the slideshow" aria-pressed="false"><span class="i-pause"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.5v9M10.8 3.5v9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span><span class="i-play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.4v9.2L12.6 8z" fill="currentColor"/></svg></span></button><button type="button" class="ib next" aria-label="Next view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><span class="dots" aria-hidden="true"><i class="on"></i><i></i></span><p class="cap" aria-live="off">Bay of Monterey. William Smyth, 1826–27.</p></div></div>
+  </div>
+  <div class="wrap s-in"><ul class="grid"><li class="card s3"><a class="card-hit" href="maps/ranchos.html" data-id="ranchos" data-title="Ranchos of Mexican California, 1784–1846" data-name="Ranchos of Mexican California" data-years="1784–1846" data-short="Ranchos (NAHC layer)" data-meta="Land grants with surveyed boundaries, colored by governor" data-basis="NAHC boundaries, Hoffman 1862, land-case files" data-lead="The private land grants shown as territories, colored by the governor who made each one, from Borica to Pío Pico. About 400 ranchos carry their surveyed boundary; each links, where matched, to its hand-drawn diseño and archival record. The boundary companion to the Diseños gallery." data-thumb="img/map-ranchos.jpg" data-extent="32.602,-123.411,40.503,-116.579" data-group="land" data-glabel="Land" data-gglyph="longhorn" data-pair="img/pair-ranchos.jpg" data-paircap="Diseño del Rancho Cabeza de Santa Rosa. The Bancroft Library, University of California, Berkeley (Land Case Maps). Public domain." data-ca="0" data-cited="401" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-ranchos.jpg" alt="Map preview: Ranchos of Mexican California, 1784–1846" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Ranchos of Mexican California</span><span class="ct-y">1784–1846</span></span><span class="sr"> · Land grants with surveyed boundaries, colored by governor</span></a></li><li class="card s3"><a class="card-hit" href="maps/ranchos-by-era.html" data-id="ranchos-by-era" data-title="Ranchos by Era" data-name="Ranchos by Era" data-years="" data-short="Ranchos by Era" data-meta="The portal&#x27;s boundaries · Spanish vs Mexican, or by governor" data-basis="Land-case files, via the ranchos portal" data-lead="The rancho portal&#x27;s own boundaries overlaid by era or by granting governor; every parcel keeps its portal record, land case, and diseño links." data-thumb="img/map-ranchos-by-era.jpg" data-extent="32.613,-123.416,40.507,-116.526" data-group="land" data-glabel="Land" data-gglyph="longhorn" data-pair="img/pair-ranchos-by-era.jpg" data-paircap="Diseño del Caymus Rancho y Rio de Napa. The Bancroft Library, University of California, Berkeley (Land Case Maps). Public domain." data-ca="0" data-cited="535" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-ranchos-by-era.jpg" alt="Map preview: Ranchos by Era" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Ranchos by Era</span></span><span class="sr"> · The portal&#x27;s boundaries · Spanish vs Mexican, or by governor</span></a></li></ul></div>
+</section>
+<section class="subject" id="routes" aria-labelledby="h-routes">
+  <div class="opener">
+    <div class="op-art"><div class="frame"><figure class="work kb-a is-on is-moving" data-cap="The corvettes Descubierta and Atrevida. Malaspina expedition, 1791–92." style="--fx:62%;--fy:80%"><div class="kb"><img src="img/band-corvettes.jpg" alt="The corvettes Descubierta and Atrevida. Malaspina expedition, 1791–92." style="object-position:62% 80%" loading="lazy" decoding="async"></div></figure><figure class="work kb-b" data-cap="Mission San Carlos, 1792. John Sykes, Vancouver expedition (published 1798). Courtesy David Rumsey Map Collection." aria-hidden="true" style="--fx:50%;--fy:68%"><div class="kb"><img data-src="img/band-sykes-mission.jpg" alt="Mission San Carlos, 1792. John Sykes, Vancouver expedition (published 1798). Courtesy David Rumsey Map Collection." style="object-position:50% 68%" decoding="async"></div></figure></div></div>
+    <div class="op-scrim" aria-hidden="true"></div>
+    <div class="wrap op-in"><div class="op-row"><span class="op-g" data-glyph="ship" data-glyph-light aria-hidden="true"></span><div class="op-t"><h2 id="h-routes">Routes</h2><p class="op-d">Expeditions reconstructed from their diaries.</p></div></div></div>
+    <div class="wrap dock"><div class="capbar" role="group" aria-label="Pictures for Routes"><div class="ctrl"><button type="button" class="ib prev" aria-label="Previous view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ib play" aria-label="Pause the slideshow" aria-pressed="false"><span class="i-pause"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.5v9M10.8 3.5v9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span><span class="i-play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.4v9.2L12.6 8z" fill="currentColor"/></svg></span></button><button type="button" class="ib next" aria-label="Next view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><span class="dots" aria-hidden="true"><i class="on"></i><i></i></span><p class="cap" aria-live="off">The corvettes Descubierta and Atrevida. Malaspina expedition, 1791–92.</p></div></div>
+  </div>
+  <div class="wrap s-in"><ul class="grid"><li class="card s2"><a class="card-hit" href="maps/moraga-expeditions.html" data-id="moraga-expeditions" data-title="Gabriel Moraga&#x27;s Expeditions, 1807–1817" data-name="Gabriel Moraga&#x27;s Expeditions" data-years="1807–1817" data-short="Moraga&#x27;s Expeditions" data-meta="8 routes · reconstructed from the diaries" data-basis="The diaries and Cook" data-lead="A decade of interior and northern reconnaissance on one map; the 1806–07 valley probes, the 1810 Suisun and Bodega operations, and the Ross missions of 1812–13." data-thumb="img/map-moraga-expeditions.jpg" data-extent="34.052,-123.244,38.513,-118.150" data-group="routes" data-glabel="Routes" data-gglyph="ship" data-pair="img/pair-moraga-expeditions.jpg" data-paircap="José María Narváez, Carta esférica de los territorios de la Alta y Baja Californias y Estado de Sonora, 1823. Library of Congress, Geography and Map Division. Public domain." data-ca="6" data-cited="8" data-unit="routes" aria-haspopup="dialog"><span class="card-img"><img src="img/map-moraga-expeditions.jpg" alt="Map preview: Gabriel Moraga&#x27;s Expeditions, 1807–1817" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Gabriel Moraga&#x27;s Expeditions</span><span class="ct-y">1807–1817</span></span><span class="sr"> · 8 routes · reconstructed from the diaries</span></a></li><li class="card s2"><a class="card-hit" href="maps/zalvidea-moraga-1806.html" data-id="zalvidea-moraga-1806" data-title="The 1806 Interior Expeditions" data-name="The 1806 Interior Expeditions" data-years="" data-short="1806 Interior Expeditions" data-meta="2 expeditions · 57 stops · 26 villages" data-basis="Muñoz and Zalvidea diaries, Cook, Kroeber" data-lead="Zalvidea and Moraga&#x27;s 1806 probes into the Central Valley, camp by camp from the Muñoz and Zalvidea diaries, with the Native villages they passed through as Cook identified them." data-thumb="img/map-zalvidea-moraga-1806.jpg" data-extent="34.052,-122.031,38.250,-117.290" data-group="routes" data-glabel="Routes" data-gglyph="ship" data-pair="img/pair-zalvidea-moraga-1806.jpg" data-paircap="Dance of the Indians at Mission San José. Wilhelm Gottlieb Tilesius, drawn 1806." data-ca="0" data-cited="26" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-zalvidea-moraga-1806.jpg" alt="Map preview: The 1806 Interior Expeditions" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">The 1806 Interior Expeditions</span></span><span class="sr"> · 2 expeditions · 57 stops · 26 villages</span></a></li><li class="card s2"><a class="card-hit" href="maps/sf-bay-expeditions.html" data-id="sf-bay-expeditions" data-title="San Francisco Bay Expeditions" data-name="San Francisco Bay Expeditions" data-years="" data-short="SF Bay Expeditions" data-meta="Sea &amp; land, 1542–1776 · plus Moraga 1806" data-basis="The diaries and Bancroft" data-lead="Five sea approaches as coastal ribbons, Ayala&#x27;s longboat surveys, and the six land expeditions of 1769–1776, each stop carrying the diary&#x27;s account of the day." data-thumb="img/map-sf-bay-expeditions.jpg" data-extent="36.600,-122.950,38.040,-121.840" data-group="routes" data-glabel="Routes" data-gglyph="ship" data-pair="img/pair-sf-bay-expeditions.jpg" data-paircap="Chart of the Coast of N.W. America, 30 degrees to 38 degrees 30 minutes north. George Vancouver, 1798. Courtesy David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries. CC BY-NC-SA." data-ca="7" data-cited="14" data-unit="routes" aria-haspopup="dialog"><span class="card-img"><img src="img/map-sf-bay-expeditions.jpg" alt="Map preview: San Francisco Bay Expeditions" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">San Francisco Bay Expeditions</span></span><span class="sr"> · Sea &amp; land, 1542–1776 · plus Moraga 1806</span></a></li></ul></div>
+</section>
+<section class="subject" id="peoples" aria-labelledby="h-peoples">
+  <div class="opener">
+    <div class="op-art"><div class="frame"><figure class="work kb-a is-on is-moving" data-cap="Danse des habitans de Californie à la mission de San Francisco. Louis Choris, 1816 (lithograph 1822)." style="--fx:56%;--fy:62%"><div class="kb"><img src="img/band-choris-dance.jpg" alt="Danse des habitans de Californie à la mission de San Francisco. Louis Choris, 1816 (lithograph 1822)." style="object-position:56% 62%" loading="lazy" decoding="async"></div></figure><figure class="work kb-b" data-cap="Bateau du port de San Francisco. Louis Choris, 1816 (lithograph 1822)." aria-hidden="true" style="--fx:56%;--fy:56%"><div class="kb"><img data-src="img/band-choris-tule.jpg" alt="Bateau du port de San Francisco. Louis Choris, 1816 (lithograph 1822)." style="object-position:56% 56%" decoding="async"></div></figure></div></div>
+    <div class="op-scrim" aria-hidden="true"></div>
+    <div class="wrap op-in"><div class="op-row"><span class="op-g" data-glyph="rancheria" data-glyph-light aria-hidden="true"></span><div class="op-t"><h2 id="h-peoples">Peoples</h2><p class="op-d">Native homelands, languages and the rancherías the archive names.</p></div></div></div>
+    <div class="wrap dock"><div class="capbar" role="group" aria-label="Pictures for Peoples"><div class="ctrl"><button type="button" class="ib prev" aria-label="Previous view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ib play" aria-label="Pause the slideshow" aria-pressed="false"><span class="i-pause"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.5v9M10.8 3.5v9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span><span class="i-play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.4v9.2L12.6 8z" fill="currentColor"/></svg></span></button><button type="button" class="ib next" aria-label="Next view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><span class="dots" aria-hidden="true"><i class="on"></i><i></i></span><p class="cap" aria-live="off">Danse des habitans de Californie à la mission de San Francisco. Louis Choris, 1816 (lithograph 1822).</p></div></div>
+  </div>
+  <div class="wrap s-in"><ul class="grid"><li class="card s3"><a class="card-hit" href="maps/native-california.html" data-id="native-california" data-title="Native California" data-name="Native California" data-years="" data-short="Native California" data-meta="Homelands, subgroups and the rancherías the archive names" data-basis="Handbook of North American Indians, vols. 8, 10 and 11" data-lead="The Native nations of California: their homelands, their subgroups and communities, and the rancherías the colonial archive names. These are living nations." data-thumb="img/map-native-california.jpg" data-extent="32.810,-124.225,41.812,-114.509" data-group="peoples" data-glabel="Peoples" data-gglyph="rancheria" data-pair="img/pair-native-california.jpg" data-paircap="Malaspina expedition figure study, Monterey, 1791. José Cardero or Tomás de Suría." data-ca="7" data-cited="113" data-unit="pins" aria-haspopup="dialog"><span class="card-img"><img src="img/map-native-california.jpg" alt="Map preview: Native California" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Native California</span></span><span class="sr"> · Homelands, subgroups and the rancherías the archive names</span></a></li><li class="card s3"><a class="card-hit" href="maps/languages.html" data-id="languages" data-title="Languages &amp; Native California" data-name="Languages &amp; Native California" data-years="" data-short="Languages" data-meta="Language families · archive-named rancherías" data-basis="The Native California layers and language families" data-lead="The Native California layers over the pre-1850 shoreline." data-thumb="img/map-languages.jpg" data-extent="32.810,-124.225,41.812,-114.509" data-group="peoples" data-glabel="Peoples" data-gglyph="rancheria" data-pair="img/pair-languages.jpg" data-paircap="Indio de Monterey. Malaspina expedition, 1791. José Cardero or Tomás de Suría." aria-haspopup="dialog"><span class="card-img"><img src="img/map-languages.jpg" alt="Map preview: Languages &amp; Native California" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Languages &amp; Native California</span></span><span class="sr"> · Language families · archive-named rancherías</span></a></li></ul></div>
+</section>
+<section class="subject is-after" id="after-1848" aria-labelledby="h-after-1848">
+  <div class="opener">
+    <div class="op-art"><div class="frame"><figure class="work kb-a is-on is-moving" data-cap="Gordon&#x27;s Chute at Tunitas Creek. Lithograph from Moore &amp; DePue, The Illustrated History of San Mateo County." style="--fx:56%;--fy:50%"><div class="kb"><img src="img/band-gordons-chute.jpg" alt="Gordon&#x27;s Chute at Tunitas Creek. Lithograph from Moore &amp; DePue, The Illustrated History of San Mateo County." style="object-position:56% 50%" loading="lazy" decoding="async"></div></figure><figure class="work kb-b" data-cap="Farallon Islands Light (Southeast Farallon). U.S. Coast Guard Historian&#x27;s Office, historic light-station photograph collection." aria-hidden="true" style="--fx:52%;--fy:42%"><div class="kb"><img data-src="img/band-farallon.jpg" alt="Farallon Islands Light (Southeast Farallon). U.S. Coast Guard Historian&#x27;s Office, historic light-station photograph collection." style="object-position:52% 42%" decoding="async"></div></figure></div></div>
+    <div class="op-scrim" aria-hidden="true"></div>
+    <div class="wrap op-in"><div class="op-row"><span class="op-g" data-glyph="lighthouse" data-glyph-light aria-hidden="true"></span><div class="op-t"><h2 id="h-after-1848">After 1848</h2></div></div></div>
+    <div class="wrap dock"><div class="capbar" role="group" aria-label="Pictures for After 1848"><div class="ctrl"><button type="button" class="ib prev" aria-label="Previous view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="ib play" aria-label="Pause the slideshow" aria-pressed="false"><span class="i-pause"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.5v9M10.8 3.5v9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span><span class="i-play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.4v9.2L12.6 8z" fill="currentColor"/></svg></span></button><button type="button" class="ib next" aria-label="Next view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><span class="dots" aria-hidden="true"><i class="on"></i><i></i></span><p class="cap" aria-live="off">Gordon&#x27;s Chute at Tunitas Creek. Lithograph from Moore &amp; DePue, The Illustrated History of San Mateo County.</p></div></div>
+  </div>
+  <div class="wrap s-in after-in"><p class="after-intro">Two maps of the coast after the American conquest. They belong to the project but draw on federal and later records, so they are kept apart from the earlier maps.</p><ul class="grid"><li class="card s2"><a class="card-hit" href="maps/lighthouses.html" data-id="lighthouses" data-title="Lighthouses of California, 1854–1939" data-name="Lighthouses of California" data-years="1854–1939" data-short="Lighthouses of California" data-meta="48 stations · lightships · the Light-House Board quoted" data-basis="Light-House Board annual reports" data-lead="Every light station, fog-signal station, and lightship station on the coast and inside San Francisco Bay, from the first federal cohort of 1854 to the last towers built before the war. The primary layer is the Light-House Board itself: 163 passages quoted from its annual reports, cited to report year and page." data-thumb="img/map-lighthouses.jpg" data-extent="32.665,-124.499,41.837,-117.240" data-group="after-1848" data-glabel="After 1848" data-gglyph="lighthouse" data-pair="img/pair-lighthouses.jpg" data-paircap="Point Pinos Light Station. U.S. Coast Guard Historian&#x27;s Office, historic light-station photograph collection." aria-haspopup="dialog"><span class="card-img"><img src="img/map-lighthouses.jpg" alt="Map preview: Lighthouses of California, 1854–1939" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Lighthouses of California</span><span class="ct-y">1854–1939</span></span><span class="sr"> · 48 stations · lightships · the Light-House Board quoted</span></a></li><li class="card s2"><a class="card-hit" href="maps/lumber-ports.html" data-id="lumber-ports" data-title="Lumber Ports of the California Coast, c.1850–1940" data-name="Lumber Ports of the California Coast" data-years="c.1850–1940" data-short="Lumber Ports of the California Coast" data-meta="78 ports &amp; landings · 15 railroads · 7 mills &amp; shipyards · 5 lighthouses" data-basis="NRHP doghole-port inventory and period sources" data-lead="Every documented lumber shipping point from chute-only dogholes to the deepwater mills of Humboldt Bay; the NRHP doghole-port inventory mapped with tonnage classes, loading technology, companies, cargo streams, the logging railroads that reached tidewater, and the lighthouses this deadly trade built. The last survivor of the sailing fleet, the schooner C.A. Thayer, threads through it." data-thumb="img/map-lumber-ports.jpg" data-extent="35.575,-124.376,41.928,-121.115" data-group="after-1848" data-glabel="After 1848" data-gglyph="lighthouse" data-pair="img/pair-lumber-ports.jpg" data-paircap="Newport Landing. mendorailhistory.org (defunct), ‘The chute at Newport’, via Wayback Machine." aria-haspopup="dialog"><span class="card-img"><img src="img/map-lumber-ports.jpg" alt="Map preview: Lumber Ports of the California Coast, c.1850–1940" width="1100" height="596" loading="lazy" decoding="async"></span><span class="card-t"><span class="ct-n">Lumber Ports of the California Coast</span><span class="ct-y">c.1850–1940</span></span><span class="sr"> · 78 ports &amp; landings · 15 railroads · 7 mills &amp; shipyards · 5 lighthouses</span></a></li></ul></div>
+</section>
+</div>
+<section class="intro" id="project" aria-labelledby="project-h"><div class="wrap intro-in">
+  <div class="intro-a">
+    <h2 id="project-h">The project</h2>
+    <p class="intro-goal">The main goal is to put the Archives of California on the map, together with the evidence that surrounds it.</p>
+    <p class="intro-goal-2">Help readers understand California from 1769 to 1848 through maps, data and visualization.</p>
+<p class="intro-about">Maps of the expeditions, engagements, and imperial contests of California, from the first claiming ceremonies to the American conquest, reconstructed point-by-point from the archival record; above all the <em>Archives of California</em> (BANC MSS C–A), the Savage transcript copies that are the principal surviving record of the province's government archive after 1906. Every pin carries its source, and some locations are approximate; the map styling marks which ones.</p>
+    <p class="intro-go"><a class="btn btn-primary" href="project.html">About the project <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  </div>
+  <div class="intro-b">
+    <h3 class="ib-h">From document to pin</h3>
+    <ol class="flowstrip"><li><span class="fs-n">1</span><span class="fs-t">The document</span></li><li><span class="fs-n">2</span><span class="fs-t">The record</span></li><li><span class="fs-n">3</span><span class="fs-t">The register</span></li><li><span class="fs-n">4</span><span class="fs-t">The pin</span></li><li><span class="fs-n">5</span><span class="fs-t">The citation</span></li></ol>
+    <ul class="entries"><li><a href="project.html#aims">Goal and aims<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="project.html#method">How the maps are built<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="sources.html">Sources and method<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="corrections.html">Corrections<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="data.html">Data and citation<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li></ul>
+  </div>
+</div></section>
+<section class="band" aria-label="Collections, coming works and the wider project"><div class="wrap band-in">
+<section class="col" id="collections" aria-labelledby="coll-h"><h2 id="coll-h"><a href="collections.html">Collections</a></h2><ul class="list"><li><a class="item" href="gallery/index.html"><span class="thumb"><img src="img/thumb-gallery-vaugondy.jpg" alt="Map gallery" loading="lazy" decoding="async"></span><span class="it-b"><span class="it-t">Map gallery</span><span class="it-m">132 period maps, each linked to its original</span></span></a></li><li><a class="item" href="gallery/disenos.html"><span class="thumb"><img src="img/thumb-disenos.jpg" alt="Diseños" loading="lazy" decoding="async"></span><span class="it-b"><span class="it-t">Diseños</span><span class="it-m">1,396 land-grant maps from the land-case files, in 1,870 sheets</span></span></a></li><li><a class="item" href="peoples.html"><span class="thumb"><img src="img/map-languages.jpg" alt="Native peoples index" loading="lazy" decoding="async"></span><span class="it-b"><span class="it-t">Native peoples index</span><span class="it-m">63 nations and 11 named people, linked to the pins that name them</span></span></a></li></ul></section>
+<section class="col" id="coming" aria-labelledby="coming-h"><h2 id="coming-h">Coming works</h2><ul class="list"><li><figure class="item soon"><span class="thumb"><img src="img/thumb-atlas-sanpasqual.jpg" alt="San Pasqual, December 6, 1846: the mêlée, from Plate I." loading="lazy" decoding="async"></span><span class="it-b"><span class="it-t">California Military Atlas</span><span class="it-m">The engagements of early California, plate by plate</span><span class="it-row"><span class="chip st-prep"><i aria-hidden="true"></i>In preparation</span><span class="it-p">25 plates planned</span></span><figcaption class="it-c">San Pasqual, December 6, 1846: the mêlée, from Plate I.</figcaption></span></figure></li><li><figure class="item soon"><span class="thumb"><img src="img/thumb-presidio-return.jpg" alt="Artillery of the four presidios, 7 December 1830. C–A 18." loading="lazy" decoding="async"></span><span class="it-b"><span class="it-t">The Presidio Register</span><span class="it-m">The garrisons of Alta California, year by year</span><span class="it-row"><span class="chip st-way"><i aria-hidden="true"></i>In progress</span></span><figcaption class="it-c">Artillery of the four presidios, 7 December 1830. C–A 18.</figcaption></span></figure></li></ul></section>
+<section class="col col-wide" id="wider" aria-labelledby="wider-h"><h2 id="wider-h">The wider project</h2><p class="col-intro">The maps are one part of a set of open research tools for the period.</p><ul class="fam"><li><a class="fam-t" href="https://archivesofcalifornia.com/">Archives of California<svg class="ext-i" viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="fam-d">A documentary calendar of the Savage transcripts</span><a class="doi" href="https://doi.org/10.5281/zenodo.21327098">DOI 10.5281/zenodo.21327098</a></li><li><a class="fam-t" href="https://ranchos.archivesofcalifornia.com/">Ranchos de Alta California<svg class="ext-i" viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="fam-d">A register of the land grants</span><a class="doi" href="https://doi.org/10.5281/zenodo.22185500">DOI 10.5281/zenodo.22185500</a></li><li><a class="fam-t" href="https://ships.archivesofcalifornia.com/">California Ship Registry<svg class="ext-i" viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="fam-d">Documented vessel visits to the Californias</span><a class="doi" href="https://doi.org/10.5281/zenodo.22105908">DOI 10.5281/zenodo.22105908</a></li><li><a class="fam-t" href="data.html">Map data</a><span class="fam-d">GeoJSON for every dataset, plus one combined CSV</span><span class="doi plan">Version 2.0.0; no DOI release yet</span></li></ul></section>
+</div></section>
 </main>
-
-<footer class="site-footer">
-  <p><a href="https://aodhancoyne.com/" rel="author">Aodhan Coyne</a> · <a href="https://orcid.org/0009-0002-8630-3768">ORCID 0009-0002-8630-3768</a> ·
-  <a href="https://github.com/Aodhanm/california-history-maps">Repository &amp; corrections</a> ·
-  <a href="https://archivesofcalifornia.com/">Archives of California</a> ·
-  <a href="https://ships.archivesofcalifornia.com/">Ship registry</a> ·
-  Content CC-BY-4.0, code MIT ·
-  <a href="errata.html">Errata &amp; editorial policy</a> · <a href="peoples.html">Native peoples index</a> ·
-  Companion: <a href="https://archivesofcalifornia.com/">Archives of California</a></p>
-</footer>
-
-<script>
-(function () {
-  var maps = ["possession-acts", "native-california", "military-engagements", "california-fortifications", "bay-coastal-defense", "presidial-system", "bodega-ross-corridor", "ranchos", "secularization-missions", "population-californias", "borderlands-frontier", "moraga-expeditions", "zalvidea-moraga-1806", "lumber-ports", "lighthouses",
-    "missionization-establishments", "missionization-extras", "sf-bay-expeditions", "ranchos-by-era"];
-  // one entry per landing card; the four exhibit maps draw on the data files above (no double counting)
-  var mapCount = document.querySelectorAll('a.card[href^="maps/"]').length;
-  var total = 0, done = 0, engagements = 0;
-  maps.forEach(function (id) {
-    fetch("data/" + id + ".json").then(function (r) { return r.json(); }).then(function (d) {
-      var n = (d.features || []).length;
-      (d.routes || []).forEach(function (r) { n += (r.stops || []).length; });
-      total += n;
-      if (id === "military-engagements") {
-        engagements = (d.features || []).filter(function (f) {
-          return (f.tags || []).indexOf("reference") === -1;
-        }).length;
-      }
-      var meta = document.querySelector('[data-count="' + id + '"]');
-      if (meta) meta.textContent = n + " features · " + meta.textContent;
-      if (++done === maps.length) {
-        document.getElementById("stat-maps").textContent = mapCount;
-        document.getElementById("stat-features").textContent = total.toLocaleString();
-        document.getElementById("stat-engagements").textContent = engagements;
-      }
-    });
-  });
-})();
-</script>
+<footer class="foot" id="site-foot"><div class="wrap">
+  <div class="cols">
+    <div class="about">
+      <a class="brand brand-foot" href="index.html"><img class="brand-mark" src="img/ac-mark-gold.svg" alt="" width="40" height="40"><span class="brand-rule" aria-hidden="true"></span><span class="brand-name">California History Maps</span></a>
+      <p>Created and maintained by <a href="https://aodhancoyne.com/">Aodhan Coyne</a> · <a href="https://orcid.org/0009-0002-8630-3768">ORCID 0009-0002-8630-3768</a></p>
+    </div>
+    <div><h2 class="fh">Maps</h2><a href="#garrisons">Garrisons, censuses and missions</a><a href="#conflict">Conflict and empire</a><a href="#land">Land</a><a href="#routes">Routes</a><a href="#peoples">Peoples</a><a href="#after-1848">After 1848</a></div>
+    <div><h2 class="fh">Project</h2><a href="project.html">The project</a><a href="project.html#method">How the maps are built</a><a href="sources.html">Sources and method</a><a href="data.html">Data and citation</a><a href="corrections.html">Corrections</a><a href="https://github.com/Aodhanm/california-history-maps/commits/main">Changelog</a></div>
+    <div><h2 class="fh">Collections</h2><a href="gallery/index.html">Map gallery</a><a href="gallery/disenos.html">Diseños</a><a href="peoples.html">Native peoples index</a><a href="collections.html">All collections</a></div>
+    <div><h2 class="fh">Wider project</h2><a href="https://archivesofcalifornia.com/">Archives of California</a><a href="https://ranchos.archivesofcalifornia.com/">Ranchos de Alta California</a><a href="https://ships.archivesofcalifornia.com/">California Ship Registry</a><a href="https://github.com/Aodhanm/california-history-maps">Repository &amp; corrections</a></div>
+  </div>
+  <div class="bottom">
+    <span>Companion to <a href="https://archivesofcalifornia.com/">Archives of California</a></span>
+    <span>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a> · code MIT · images: rights as credited</span>
+    <details class="ai"><summary>AI assistance</summary><p>This site is built and maintained with substantial AI assistance (Anthropic&#x27;s Claude), under the author&#x27;s direction: the register compilation, verification passes, data files, and site code are AI-drafted and human-reviewed. Errors are mine; corrections are welcome and logged.</p></details>
+  </div>
+</div></footer>
+<div class="veil" id="veil" hidden></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t" hidden>
+  <div class="sh-top"><p class="sh-ch"><span class="sh-g" aria-hidden="true"></span><span class="sh-chn"></span></p>
+    <button type="button" class="x" id="sh-x" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div>
+  <div class="sh-body">
+    <a class="sh-fig" id="sh-fig" href="index.html" tabindex="-1"><img id="sh-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Map preview" decoding="async"></a>
+   
+    <h2 class="sh-t" id="sh-t">Map</h2>
+    <p class="sh-meta" id="sh-meta"></p>
+    <p class="sh-lead" id="sh-lead"></p>
+    <div class="sh-src" id="sh-src"></div>
+    <div class="sh-act"><a class="btn btn-primary" id="sh-open" href="index.html">Open the map <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button type="button" class="btn btn-quiet" id="sh-show"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 4.6 6.6 3l4.8 1.8 4.1-1.6v10.2l-4.1 1.6-4.8-1.8-4.1 1.6z M6.6 3v10.2 M11.4 4.8V15" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Show on map</span></button></div>
+    <figure class="sh-pair"><img id="sh-pair-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Period picture" decoding="async"><figcaption id="sh-pair-cap"></figcaption></figure>
+  </div>
+</aside>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="ov-h" hidden>
+  <div class="ov-bar">
+    <img class="ov-mark" src="img/ac-seal.svg" alt="" width="28" height="28">
+    <h2 class="ov-h" id="ov-h">Map</h2>
+    <p class="ov-lg" id="ov-lg"></p>
+    <button type="button" class="ov-x" id="ov-x" aria-label="Close the map" aria-keyshortcuts="Escape"><span>Close</span><kbd aria-hidden="true">Esc</kbd><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="ov-map" id="ov-map" role="region" aria-label="Map of California with the extent of each map"></div>
+  <aside class="ov-side" id="ov-side" aria-label="Maps"></aside>
+</div>
+<template id="tpl-back"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></template>
+<template id="tpl-arrow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></template>
+<template id="tpl-home"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.2v2.3M8 11.5v2.3M2.2 8h2.3M11.5 8h2.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></template>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="assets/js/glyphs.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/home.js"></script>
+<script type="application/json" id="home-datasets">["bay-coastal-defense", "bodega-ross-corridor", "borderlands-frontier", "california-fortifications", "lighthouses", "lumber-ports", "military-engagements", "missionization-establishments", "missionization-extras", "moraga-expeditions", "native-california", "population-californias", "possession-acts", "presidial-system", "ranchos", "ranchos-by-era", "secularization-missions", "sf-bay-expeditions", "zalvidea-moraga-1806"]</script>
 </body>
 </html>

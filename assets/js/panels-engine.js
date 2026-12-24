@@ -248,7 +248,10 @@
     });
     if (f.coord_precision && f.coord_precision !== 'exact')
       h += '<p class="precision">📍 ' + esc(PRECISION_LABEL[f.coord_precision] || f.coord_precision) + '</p>';
-    if (f.notes) h += '<p class="notes">' + esc(f.notes) + '</p>';
+    // notes sit in a fold-out, closed by default: the same markup as map-engine.js
+    if (f.notes) h += '<details class="series-box notes-box"><summary>Source notes</summary>' + '<p class="notes">' + esc(f.notes) + '</p></details>';
+    // permalink: same markup as map-engine.js, so a pin on these maps can be cited the same way
+    if (f.id) h += '<p class="permalink"><a href="#' + encodeURIComponent(f.id) + '" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href.split(\'#\')[0]+\'#' + esc(f.id) + '\');return false;" title="Copy permalink">🔗 permalink</a></p>';
     return h + '</div>';
   }
 
@@ -267,7 +270,7 @@
     },
     missionization: {
       id: 'missionization',
-      note: 'Missions, asistencias, outstations, the pueblos, the presidios, the Spanish batteries, the crown stock ranches, and the Russian posts, in pictorial symbols. Founding orders from the C-A catalog sit on the establishments (catalog-matched, leaf review pending, except where leaf-read).',
+      note: 'Missions, asistencias, outstations, the pueblos, the presidios, the Spanish batteries, the crown stock ranches, and the Russian posts, in pictorial symbols. Founding orders from the C-A catalog sit on the establishments (catalogue matches, not yet read at the leaf, except where a citation says read at the leaf).',
       phase2: '',
       files: [
         { f: '../data/missionization-establishments.json' },
@@ -357,8 +360,10 @@
       lyr = L.polygon(f.polygon, { pane: 'quilt', color: color, weight: 1.1, opacity: 0.9, fillColor: color, fillOpacity: 0.16 });
     } else if (f.coords) {
       var g = glyphFor(f);
-      if (g) {
-        lyr = L.marker(f.coords, { icon: glyphIcon(g, glyphColor(f, color), f.layer === 'missions' || f.type === 'presidio' ? 26 : 21) });
+      // a symbol this engine has no drawing for (the decree pins' 'scroll') falls through to a plain dot
+      var gi = g ? glyphIcon(g, glyphColor(f, color), f.layer === 'missions' || f.type === 'presidio' ? 26 : 21) : null;
+      if (gi) {
+        lyr = L.marker(f.coords, { icon: gi });
         if (f.name && (f.layer === 'missions' || f.layer === 'russian' || f.type === 'presidio' || f.type === 'parish')) {
           var yr = (f.type === 'parish') ? '' : (f.date && f.date.display ? f.date.display.replace(/^est\.\s*/, '') : '');
           lyr.bindTooltip(esc(f.name) + (yr ? '<br>' + esc(yr) : ''), {
@@ -460,6 +465,8 @@
         });
       });
       document.getElementById('feat-count').textContent = count + ' features · anchors in every popup';
+      lastUpdated = (datasets[0] && datasets[0].last_updated) || '';   // the page's own dataset; overlays do not date the map
+      if (!hashOpened) { hashOpened = true; openHash(); }
       var sb = document.getElementById('spot-btn');
       if (sb && era.spotlight) sb.addEventListener('click', function () {
         var lyr = featureIndex[era.spotlight.feature];
@@ -529,7 +536,54 @@
       ['rancheria','Ranchería named in the colonial archive','#c0392b']
     ]
   };
+  // ---------- cite this map + pin permalinks (wording and markup follow map-engine.js) ----------
+  var lastUpdated = '', hashOpened = false;
+  function showCite() {
+    var today = new Date().toISOString().slice(0, 10);
+    var url = location.href.split('#')[0];
+    var titleEl = document.getElementById('map-title');
+    var title = titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : document.title;
+    var txt = 'Coyne, Aodhan. \u201c' + title + '.\u201d California History Maps. ' +
+      'Interactive map. Last updated ' + (lastUpdated || today) + '. ' + url +
+      ' (accessed ' + today + ').';
+    var box = document.getElementById('cite-box');
+    if (!box) { box = document.createElement('div'); box.className = 'cite-box'; box.id = 'cite-box'; document.body.appendChild(box); }
+    box.innerHTML = '<p>' + esc(txt) + '</p>';
+    var copyBtn = document.createElement('button'); copyBtn.textContent = 'Copy';
+    copyBtn.addEventListener('click', function () {
+      if (navigator.clipboard) { navigator.clipboard.writeText(txt); }
+      copyBtn.textContent = 'Copied';
+    });
+    var closeBtn = document.createElement('button'); closeBtn.textContent = 'Close';
+    closeBtn.addEventListener('click', function () { box.style.display = 'none'; });
+    box.appendChild(copyBtn); box.appendChild(closeBtn);
+    box.style.display = 'block';
+  }
+  function addCiteButton() {
+    var head = document.querySelector('.map-head');
+    if (!head || document.getElementById('cite-btn')) return;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'cite-btn'; b.id = 'cite-btn'; b.textContent = 'Cite this map';
+    b.addEventListener('click', showCite);
+    head.appendChild(b);
+  }
+  // #feature-id in the address opens that pin, switching its layer on if it was off
+  function openHash() {
+    try {
+      var id = decodeURIComponent((location.hash || '').slice(1));
+      var lyr = id && featureIndex[id];
+      if (!lyr) return;
+      Object.keys(layerGroups).forEach(function (k) {
+        var g = layerGroups[k].group;
+        if (g.hasLayer(lyr) && !eraGroup.hasLayer(g)) eraGroup.addLayer(g);
+      });
+      if (lyr.getBounds) map.fitBounds(lyr.getBounds().pad(0.3)); else map.setView(lyr.getLatLng(), Math.max(map.getZoom(), 11));
+      setTimeout(function () { try { lyr.openPopup(); } catch (e) {} }, 150);
+    } catch (e) { /* a malformed fragment or a pin that cannot be shown: leave the map as it is */ }
+  }
+  window.addEventListener('hashchange', openHash);
+
   // ---------- boot: one page, chosen by <body data-panel> ----------
   var page = PAGES[document.body.getAttribute('data-panel')];
-  if (page) { showEra(page); addSymbolKey(SYMBOL_KEYS[page.id], 'What the symbols mean'); }
+  if (page) { showEra(page); addSymbolKey(SYMBOL_KEYS[page.id], 'What the symbols mean'); addCiteButton(); }
 })();
