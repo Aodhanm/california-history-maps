@@ -645,8 +645,8 @@
     "confidence": "exact"
    },
    "coords": [
-    37.7899,
-    -122.4585
+    37.797459,
+    -122.459074
    ],
    "coord_precision": "exact",
    "type": "presidio",
@@ -798,8 +798,8 @@
     "confidence": "exact"
    },
    "coords": [
-    32.7573,
-    -117.1966
+    32.758611,
+    -117.193333
    ],
    "coord_precision": "exact",
    "type": "presidio",
@@ -2179,8 +2179,8 @@
     "confidence": "exact"
    },
    "coords": [
-    36.5966,
-    -121.8923
+    36.595556,
+    -121.890411
    ],
    "coord_precision": "exact",
    "type": "event",
@@ -2310,8 +2310,8 @@
     "confidence": "exact"
    },
    "coords": [
-    37.5333,
-    -121.919
+    37.533933,
+    -121.92005
    ],
    "coord_precision": "exact",
    "type": "event",

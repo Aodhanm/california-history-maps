@@ -487,8 +487,8 @@
     "confidence": "year"
    },
    "coords": [
-    37.5333,
-    -121.919
+    37.533933,
+    -121.92005
    ],
    "coord_precision": "exact",
    "type": "mission",
@@ -1378,8 +1378,8 @@
     "confidence": "year"
    },
    "coords": [
-    36.5971,
-    -121.8929
+    36.595556,
+    -121.890411
    ],
    "coord_precision": "exact",
    "type": "parish",

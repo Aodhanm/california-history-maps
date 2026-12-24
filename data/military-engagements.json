@@ -4171,7 +4171,7 @@
    "coord_precision": "area",
    "type": "battle",
    "layer": "mexican",
-   "summary": "Vallejo's third command; prior campaigns: Sierra Nevada from S. Miguel (1 killed, 15 wounded), Tulares (35 men, \"slain 48 Indians, no casualties\"). 107 men and a cannon ('un cañón violento') with 3,500 cartridges. Set impenetrable wood on fire. Sánchez with 25 men fought 2½ hours in the burning wood. Next morning Vallejo entered the first wood with 27 men and found «innumerables fosos bien atrincherados comunicándose interiormente» (Bancroft: 'pits and ditches arranged with considerable skill'); his report judges the troops could have done them no harm 'sino hubiera sido precipitándose', except by charging into the works. Pursued to Arroyo Seco: \"some negotiations\" then Indians declared \"they would die rather than surrender.\" Cut road through chaparral with axes; 8 wounded; ammunition ran out. Night: Indians escaped one by one. Morning: only dead bodies and 3 women. Vallejo's own report, read at the leaf, counts seven Indian corpses a little over half a league downriver, 'muertos en el sitio de la noche', and three women 'que tambien se encontraron muertas de balazos'; 18 stolen horses recovered; 11 of his own men and 2 Indian auxiliaries wounded, none thought to be in danger. ATROCITY: Piña records 6+ captives killed. Osio: \"order of no quarter given by Vallejo, infuriated auxiliaries wrought terrible carnage, pits for defences utilized as graves.\" Fiscal concluded: only 1 man + 1 woman killed; woman \"unjustifiably by soldier Joaquín Alvarado.\" Martínez: \"no decisive results obtained.\" Pardoned Oct 7, 1829.",
+   "summary": "Vallejo's third command; prior campaigns: Sierra Nevada from S. Miguel (1 killed, 15 wounded), Tulares (35 men, \"slain 48 Indians, no casualties\"). 107 men and a cannon ('un cañón violento') with 3,500 cartridges. Set impenetrable wood on fire. Sánchez with 25 men fought 2½ hours in the burning wood. Next morning Vallejo entered the first wood with 27 men and found «innumerables fosos bien atrincherados comunicandose interiormente» (Bancroft: 'pits and ditches arranged with considerable skill'); his report judges the troops could have done them no harm 'sino hubiera sido precipitandose', except by charging into the works. Pursued to Arroyo Seco: \"some negotiations\" then Indians declared \"they would die rather than surrender.\" Cut road through chaparral with axes; 8 wounded; ammunition ran out. Night: Indians escaped one by one. Morning: only dead bodies and 3 women. Vallejo's own report, read at the leaf, counts seven Indian corpses a little over half a league downriver, 'muertos en el sitio de la noche', and three women 'que tambien se encontraron muertas de balazos'; 18 stolen horses recovered; 11 of his own men and 2 Indian auxiliaries wounded, none thought to be in danger. ATROCITY: Piña records 6+ captives killed. Osio: \"order of no quarter given by Vallejo, infuriated auxiliaries wrought terrible carnage, pits for defences utilized as graves.\" Fiscal concluded: only 1 man + 1 woman killed; woman \"unjustifiably by soldier Joaquín Alvarado.\" Martínez: \"no decisive results obtained.\" Pardoned Oct 7, 1829.",
    "result": "Pyrrhic Mexican victory; Estanislao escaped; atrocity investigation",
    "quote": null,
    "sources": [
@@ -6904,8 +6904,8 @@
     "confidence": "exact"
    },
    "coords": [
-    32.7573,
-    -117.1966
+    32.758611,
+    -117.193333
    ],
    "coord_precision": "exact",
    "type": "presidio",
@@ -7228,8 +7228,8 @@
     "confidence": "exact"
    },
    "coords": [
-    37.5293,
-    -121.9178
+    37.533933,
+    -121.92005
    ],
    "coord_precision": "exact",
    "type": "mission",
@@ -7282,8 +7282,8 @@
     "confidence": "exact"
    },
    "coords": [
-    37.7862,
-    -122.4572
+    37.797459,
+    -122.459074
    ],
    "coord_precision": "exact",
    "type": "presidio",
@@ -7309,8 +7309,8 @@
     "confidence": "exact"
    },
    "coords": [
-    36.6002,
-    -121.8947
+    36.595556,
+    -121.890411
    ],
    "coord_precision": "exact",
    "type": "presidio",

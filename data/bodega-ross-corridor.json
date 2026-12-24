@@ -987,8 +987,8 @@
     "confidence": "circa"
    },
    "coords": [
-    37.7862,
-    -122.4572
+    37.797459,
+    -122.459074
    ],
    "coord_precision": "exact",
    "type": "presidio",
@@ -1639,8 +1639,8 @@
       "confidence": "circa"
      },
      "coords": [
-      37.7862,
-      -122.4572
+      37.797459,
+      -122.459074
      ],
      "coord_precision": "area",
      "type": "expedition-leg",
@@ -1824,8 +1824,8 @@
       "confidence": "circa"
      },
      "coords": [
-      37.7862,
-      -122.4572
+      37.797459,
+      -122.459074
      ],
      "coord_precision": "area",
      "type": "expedition-leg",
@@ -1865,8 +1865,8 @@
       "confidence": "circa"
      },
      "coords": [
-      37.7862,
-      -122.4572
+      37.797459,
+      -122.459074
      ],
      "coord_precision": "area",
      "type": "expedition-leg",
@@ -2021,8 +2021,8 @@
       "confidence": "circa"
      },
      "coords": [
-      37.7862,
-      -122.4572
+      37.797459,
+      -122.459074
      ],
      "coord_precision": "area",
      "type": "expedition-leg",
@@ -2056,8 +2056,8 @@
       "confidence": "circa"
      },
      "coords": [
-      37.7862,
-      -122.4572
+      37.797459,
+      -122.459074
      ],
      "coord_precision": "area",
      "type": "expedition-leg",
@@ -2188,8 +2188,8 @@
       "confidence": "circa"
      },
      "coords": [
-      37.7862,
-      -122.4572
+      37.797459,
+      -122.459074
      ],
      "coord_precision": "area",
      "type": "expedition-leg",

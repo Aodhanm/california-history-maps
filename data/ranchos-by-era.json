@@ -117322,8 +117322,8 @@
     "confidence": "year"
    },
    "coords": [
-    32.7549,
-    -117.1836
+    32.758611,
+    -117.193333
    ],
    "coord_precision": "exact",
    "type": "presidio",
@@ -117352,8 +117352,8 @@
     "confidence": "year"
    },
    "coords": [
-    36.5966,
-    -121.8946
+    36.595556,
+    -121.890411
    ],
    "coord_precision": "exact",
    "type": "presidio",
@@ -117382,8 +117382,8 @@
     "confidence": "year"
    },
    "coords": [
-    37.7986,
-    -122.4585
+    37.797459,
+    -122.459074
    ],
    "coord_precision": "exact",
    "type": "presidio",

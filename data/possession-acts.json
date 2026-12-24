@@ -2444,8 +2444,8 @@
     "confidence": "exact"
    },
    "coords": [
-    37.8,
-    -122.46
+    37.797459,
+    -122.459074
    ],
    "coord_precision": "place",
    "type": "event",

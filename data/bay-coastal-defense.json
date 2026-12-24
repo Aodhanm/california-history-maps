@@ -54,8 +54,8 @@
    "type": "presidio",
    "layer": "spanish",
    "coords": [
-    37.79861,
-    -122.45722
+    37.797459,
+    -122.459074
    ],
    "coord_precision": "area",
    "date": {
@@ -203,8 +203,8 @@
    "type": "presidio",
    "layer": "mexican",
    "coords": [
-    37.79861,
-    -122.45722
+    37.797459,
+    -122.459074
    ],
    "coord_precision": "area",
    "date": {

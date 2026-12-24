@@ -278,8 +278,8 @@
     "confidence": "exact"
    },
    "coords": [
-    37.7862,
-    -122.4572
+    37.797459,
+    -122.459074
    ],
    "coord_precision": "exact",
    "type": "presidio",
@@ -406,8 +406,8 @@
     "confidence": "exact"
    },
    "coords": [
-    32.7573,
-    -117.1966
+    32.758611,
+    -117.193333
    ],
    "coord_precision": "exact",
    "type": "presidio",
