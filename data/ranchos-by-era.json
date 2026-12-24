@@ -16662,8 +16662,8 @@
    "id": "rancho-santa-gertrudes",
    "name": "Santa Gertrudes (Colima)",
    "date": {
-    "iso": "1846",
-    "display": "1846",
+    "iso": "1834",
+    "display": "1834",
     "confidence": "year"
    },
    "coords": [
@@ -16672,8 +16672,8 @@
    ],
    "coord_precision": "exact",
    "type": "rancho",
-   "layer": "pico",
-   "summary": "Granted 1846 by Gov. Pío Pico to Tomás Sanchez Colima. Present-day Los Angeles County. 3,696 acres. U.S. land case SD 272: Confirmed.",
+   "layer": "figueroa",
+   "summary": "Granted 1834 by Gov. Figueroa to Tomás Sanchez Colima. Present-day Los Angeles County. 3,696 acres. U.S. land case SD 272: Confirmed.",
    "owner": "Tomás Sanchez Colima",
    "image": "https://maps.archivesofcalifornia.com/gallery/disenos-img/sketch-of-the-rancho-santa-gertrudes-calif-geo-hansen--rec78889.jpg",
    "land_case": "SD 272",
@@ -16760,7 +16760,7 @@
    "acres": 3696,
    "rank_note": "409th of 482 by area (3,696 acres)",
    "grantee": "Tomás Sanchez Colima",
-   "governor_name": "Pío Pico",
+   "governor_name": "Figueroa",
    "outcome": "Confirmed",
    "patent": {
     "to": "Tomas S. Colima",
