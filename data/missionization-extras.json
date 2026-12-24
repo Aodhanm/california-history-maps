@@ -89,7 +89,7 @@
      "ca_record": "ca8-d374"
     }
    ],
-   "notes": "Read at the leaf 2026-11-26 (C-A 8 Doc 374, Savage p. 382, scan n380): an earlier version implied a ration was supplied; the missionaries declined."
+   "notes": "Read at the leaf (C-A 8 Doc 374, Savage p. 382, scan n380): an earlier version implied a ration was supplied; the missionaries declined."
   },
   {
    "id": "x-castillo-san-joaquin-sf",
@@ -156,7 +156,7 @@
    "type": "battery",
    "layer": "defense",
    "summary": "The capital's shore battery on the hill above the landing, described by Vancouver's 1792 visit. The leaf-verified 1795 ordnance relación counts ten bronze guns at Monterey against San Francisco's eight, the two batteries called 'construidas' and 'nuevas'.",
-   "notes": "Battery date given as circa: shown 'by 1792' on Vancouver's description; the 1795 count is AGN Californias 9, exp. 4 (read at full resolution, 2026-10).",
+   "notes": "Battery date given as circa: shown 'by 1792' on Vancouver's description; the 1795 count is AGN Californias 9, exp. 4 (read at full resolution).",
    "sources": [
     {
      "citation": "AGN Californias 9, exp. 4, ff. 149-150 (25 July 1795), leaf-verified ordnance relación; Vancouver, Voyage of Discovery."

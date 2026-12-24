@@ -73,7 +73,7 @@
      "url": "https://www.militarymuseum.org/PSF.html"
     }
    ],
-   "notes": "Bancroft i. 698 and n.: Sal reported a gun burst into ten pieces firing a saint's-day salute (30 Sep 1792), and on 31 Oct wrote that there was only one cannon and it had burst, so Bancroft doubts Vancouver's salute. An earlier version cited 'a 1792 inventory' and guns 'concentrated at the Castillo', which was not begun until August 1793; both removed 2026-11-26.",
+   "notes": "Bancroft i. 698 and n.: Sal reported a gun burst into ten pieces firing a saint's-day salute (30 Sep 1792), and on 31 Oct wrote that there was only one cannon and it had burst, so Bancroft doubts Vancouver's salute. An earlier version cited 'a 1792 inventory' and guns 'concentrated at the Castillo', which was not begun until August 1793; both removed.",
    "symbol": "presidio"
   },
   {
@@ -106,7 +106,7 @@
     }
    ],
    "symbol": "earthwork",
-   "notes": "Corrected 2026-11-26. An earlier version made this a separate six-gun earthwork 'superseded that August by the Castillo'; Bancroft (i. 698-700 and n.) describes the 1793 platform as the Castillo's own beginning, and the six guns are Sal's report of 31 Jan 1794. The two-cannon figure is from the leaf read for the military map (reg-89, C-A 55 Doc 130). Anza's 1776 cross at this site is not checked here."
+   "notes": "Correction: an earlier version made this a separate six-gun earthwork 'superseded that August by the Castillo'; Bancroft (i. 698-700 and n.) describes the 1793 platform as the Castillo's own beginning, and the six guns are Sal's report of 31 Jan 1794. The two-cannon figure is from the leaf read for the military map (#89 there, C-A 55 Doc 130). Anza's 1776 cross at this site is not checked here."
   },
   {
    "id": "castillo-san-joaquin",
@@ -139,7 +139,7 @@
      "ia_leaf_url": null
     }
    ],
-   "notes": "Six seventeenth-century Peruvian bronze cannon survive on the Presidio. Bancroft V records that one of the insurgent parties that crossed the bay on 1 and 2 July 1846 spiked the guns in the abandoned fort, and that when Lieutenant Misroon toured the place on the 11th he found the cannon 'just as Fremont had left them on July 1st, spiked, and requiring much labor to render them of any service'. He gives no count for the fort; the four spiked guns in Bancroft V belong to Castro's abandoned camp outside Los Angeles, where ten pieces were found, four of them spiked. Checked 2026-11-26 against Bancroft i. 698-701: an earlier version said the fort was 'armed 1794 with eleven' 9-pounders (eight were mounted at the blessing) and 'rebuilt to a horseshoe c.1815' (Bancroft gives the horseshoe plan for the 1794 work). The 1798 armament Bancroft gives matches the 1816 relación's exactly. ⚠ The 1 Apr 1816 battery armament above (from C-B 15, not leaf-read) disagrees with the Dec 1819 census on the presidial-system map, which puts the 6 half-culverins at the presidio, not the battery; not reconciled (2026-11-26).",
+   "notes": "Six seventeenth-century Peruvian bronze cannon survive on the Presidio. Bancroft V records that one of the insurgent parties that crossed the bay on 1 and 2 July 1846 spiked the guns in the abandoned fort, and that when Lieutenant Misroon toured the place on the 11th he found the cannon 'just as Fremont had left them on July 1st, spiked, and requiring much labor to render them of any service'. He gives no count for the fort; the four spiked guns in Bancroft V belong to Castro's abandoned camp outside Los Angeles, where ten pieces were found, four of them spiked. Checked against Bancroft i. 698-701: an earlier version said the fort was 'armed 1794 with eleven' 9-pounders (eight were mounted at the blessing) and 'rebuilt to a horseshoe c.1815' (Bancroft gives the horseshoe plan for the 1794 work). The 1798 armament Bancroft gives matches the 1816 relación's exactly. ⚠ The 1 Apr 1816 battery armament above (from C-B 15, not leaf-read) disagrees with the Dec 1819 census on the presidial-system map, which puts the 6 half-culverins at the presidio, not the battery; not reconciled.",
    "symbol": "castillo"
   },
   {
@@ -1017,7 +1017,7 @@
    ],
    "symbol": "rifle",
    "symbol_count": 3,
-   "notes": "2026-11-26: 'the first Endicott battery completed in the San Francisco defenses' replaced; Thompson p. 433 calls it the second undertaken and does not say it was the first completed."
+   "notes": "Correction: 'the first Endicott battery completed in the San Francisco defenses' replaced; Thompson p. 433 calls it the second undertaken and does not say it was the first completed."
   },
   {
    "id": "battery-saffold",
@@ -1331,7 +1331,7 @@
    ],
    "symbol": "rifle",
    "symbol_count": 2,
-   "notes": "2026-11-26: 'no other SF Endicott battery mounted this armament' removed. Thompson says so (pp. 427-28) but on p. 429 says Battery Ledyard on Angel Island duplicated Sherwood, and Batteries Call and Bruff on this map also mounted 5-inch M1900 guns."
+   "notes": "Correction: 'no other SF Endicott battery mounted this armament' removed. Thompson says so (pp. 427-28) but on p. 429 says Battery Ledyard on Angel Island duplicated Sherwood, and Batteries Call and Bruff on this map also mounted 5-inch M1900 guns."
   },
   {
    "id": "battery-slaughter",
@@ -1479,7 +1479,7 @@
     }
    ],
    "symbol": "rifle",
-   "notes": "2026-11-26: the display gun's year changed from 1977 to 1976 per Thompson, writing in 1979. 'Final coast battery to stand down (1948)' is not in Thompson and is unchecked."
+   "notes": "Correction: the display gun's year changed from 1977 to 1976 per Thompson, writing in 1979. 'Final coast battery to stand down (1948)' is not in Thompson and is unchecked."
   },
   {
    "id": "battery-livingston",
@@ -1583,7 +1583,7 @@
     "confidence": "range"
    },
    "summary": "Two 5-inch M1900 guns (from Battery Ledyard, Angel Island), Fort Miley.",
-   "result": "DEMOLISHED; destroyed by VA Hospital expansion",
+   "result": "Demolished; destroyed by VA Hospital expansion",
    "sources": [
     {
      "citation": "FortWiki",
@@ -2811,7 +2811,7 @@
     "display": "1942–1945",
     "confidence": "range"
    },
-   "summary": "Mare Island Navy Yard was defended in WWII by MOBILE 90 mm AA guns and .50-cal machine guns (211th Coast Artillery, on station a week after Pearl Harbor) plus barrage balloons (309th CA Balloon Bn), in positions spread across the south end, Hwy 37, and North Vallejo. The yard never had a FIXED coastal-defense gun battery; San Pablo Bay was screened by the Golden Gate forts ~20 mi downstream.",
+   "summary": "Mare Island Navy Yard was defended in WWII by mobile 90 mm AA guns and .50-cal machine guns (211th Coast Artillery, on station a week after Pearl Harbor) plus barrage balloons (309th CA Balloon Bn), in positions spread across the south end, Hwy 37, and North Vallejo. The yard never had a fixed coastal-defense gun battery; San Pablo Bay was screened by the Golden Gate forts ~20 mi downstream.",
    "result": "⚠ Mobile AA only; no fixed seacoast battery; air-raid siren tower & shelter booths survive",
    "sources": [
     {
@@ -2821,7 +2821,7 @@
      "url": "https://www.northamericanforts.com/West/ca-central.html"
     }
    ],
-   "notes": "Civil War: a garrison (soldiers on USS Independence, then Marines), no mounted gun battery. Endicott era: explicitly excluded from the Harbor Defenses of San Francisco. FortWiki lists Mare Island as a Navy yard, not a coast-defense fort. Position approximate (south-end AA site). The pin sat at 38.065,-122.253, which is open water in Carquinez Strait rather than the yard the guns defended. The 211th Coast Artillery's 90 mm guns were MOBILE, so no fixed emplacement exists to pin; the marker is placed on the Navy Yard at the south end of Mare Island and stays CONJECTURAL, which is what it is.",
+   "notes": "Civil War: a garrison (soldiers on USS Independence, then Marines), no mounted gun battery. Endicott era: explicitly excluded from the Harbor Defenses of San Francisco. FortWiki lists Mare Island as a Navy yard, not a coast-defense fort. Position approximate (south-end AA site). The pin sat at 38.065,-122.253, which is open water in Carquinez Strait rather than the yard the guns defended. The 211th Coast Artillery's 90 mm guns were mobile, so no fixed emplacement exists to pin; the marker is placed on the Navy Yard at the south end of Mare Island and stays conjectural, which is what it is.",
    "symbol": "aagun"
   },
   {

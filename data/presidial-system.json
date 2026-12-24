@@ -63,7 +63,7 @@
     ],
     [
      "1784 Mar 1",
-     "26 soldiers + 4 cabos, Sgt. Grijalva, Alf. Lazo, Lt. Moraga (Savage's heading 1 Mar 1784; the catalogue's 1 May 1780 is wrong, leaf n80 read 2026-11-26)",
+     "26 soldiers + 4 cabos, Sgt. Grijalva, Alf. Lazo, Lt. Moraga (Savage's heading 1 Mar 1784; the catalogue's 1 May 1780 is wrong, leaf n80 read)",
      "C-A 21 Doc 152"
     ],
     [
@@ -139,7 +139,7 @@
     ],
     [
      "1799 Jan",
-     "36 plazas — from Borica's fold-out Estado of the whole establishment: the five companies 36/63/59/59/68 (SF/Mty/SB/SD/Loreto, «plazas exclusos oficiales»; leaf-read double-blind 2026-11-13 — the catalogue's 57/57 does not sum to the stated 403), +70 Catalonian Volunteers, +18 Royal Artillery = 403 men, $98,650 situado",
+     "36 plazas — from Borica's fold-out Estado of the whole establishment: the five companies 36/63/59/59/68 (SF/Mty/SB/SD/Loreto, «plazas exclusos oficiales»; leaf-read double-blind; the catalogue's 57/57 does not sum to the stated 403), +70 Catalonian Volunteers, +18 Royal Artillery = 403 men, $98,650 situado",
      "C-A 10 Doc 233"
     ],
     [
@@ -264,7 +264,7 @@
     ],
     [
      "1793 Jul",
-     "2 cannon, both unserviceable — leaf-read C-A 14 n101 (2026-09-14): the '6' in the ca14-d93 catalogue summary is that summary's error against its own leaf, not a copy variant",
+     "2 cannon, both unserviceable — leaf-read C-A 14 n101: the '6' in the ca14-d93 catalogue summary is that summary's error against its own leaf, not a copy variant",
      "C-A 15 Doc 515"
     ],
     [
@@ -274,7 +274,7 @@
     ],
     [
      "1796 Dec",
-     "Alberni's artillery inventory of 31 Dec 1796 (the Relación de la artillería… de la batería de San Joaquín) survives in the Savage copy as a TITLE ONLY: heading and a page reference (orig. pp. 112-13), no figures. The '2 mounted field cannon' formerly shown here came from the catalogue summary and belong to San Diego's 1 Sep 1783 return (C-A 54 Doc 117); leaf-read, C-A 54 n155, 2026-11-03",
+     "Alberni's artillery inventory of 31 Dec 1796 (the Relación de la artillería… de la batería de San Joaquín) survives in the Savage copy as a TITLE ONLY: heading and a page reference (orig. pp. 112-13), no figures. The '2 mounted field cannon' formerly shown here came from the catalogue summary and belong to San Diego's 1 Sep 1783 return (C-A 54 Doc 117); leaf-read, C-A 54 n155",
      "C-A 54 Doc 118 [reg. II-19]"
     ],
     [
@@ -324,7 +324,7 @@
     ],
     [
      "1823 Jan",
-     "the province's only heavy guns: 'solo hay 3 cañones de á 24' — BOTH Savage copies of Argüello's appeal carry the 3 (they disagree on the powder request, 150 vs 50 qq ordinaria); matching Argüello's own 1819 census — the same officer's returns, consistent four years apart",
+     "the province's only heavy guns: 'solo hay 3 cañones de á 24' — both Savage copies of Argüello's appeal carry the 3 (they disagree on the powder request, 150 vs 50 qq ordinaria); matching Argüello's own 1819 census — the same officer's returns, consistent four years apart",
      "C-A 46 Doc 273 (second copy: Doc 7)"
     ],
     [
@@ -350,7 +350,7 @@
    ],
    "native_groups": [],
    "tags": [],
-   "notes": "The 1793 '6 vs 2' is resolved: the leaf of C-A 14 (n101, read 2026-09-14) says 2, agreeing with C-A 15; the 6 is a defect in the catalogue summary, not a copy variant. The 1823 copies agree on the 3 heavy guns and disagree only on the powder figure; the earlier '2 (or 3)' note was wrong and the Doc 98 citation was a mis-reference (that record is a cadet discharge). ⚠ Disagreement between maps, not reconciled (2026-11-26): the bay-coastal map, from the Vallejo Documentos relaciones (C-B 15-16, not leaf-read), has the battery mounting 3 iron 24-pdrs, 1 iron 12-pdr and 8 bronze half-culverins in April 1816; this series' Dec 1819 census puts the 6 half-culverins at the presidio, not the battery. One of the two is assigning presidio guns to the battery. The earlier summary's 'never exceeded a handful' was replaced because the 1816 relación, if right, contradicts it.",
+   "notes": "The 1793 '6 vs 2' is resolved: the leaf of C-A 14 (n101) says 2, agreeing with C-A 15; the 6 is a defect in the catalogue summary, not a copy variant. The 1823 copies agree on the 3 heavy guns and disagree only on the powder figure; the earlier '2 (or 3)' note was wrong and the Doc 98 citation was a mis-reference (that record is a cadet discharge). ⚠ Disagreement between maps, not reconciled: the bay-coastal map, from the Vallejo Documentos relaciones (C-B 15-16, not leaf-read), has the battery mounting 3 iron 24-pdrs, 1 iron 12-pdr and 8 bronze half-culverins in April 1816; this series' Dec 1819 census puts the 6 half-culverins at the presidio, not the battery. One of the two is assigning presidio guns to the battery. The earlier summary's 'never exceeded a handful' was replaced because the 1816 relación, if right, contradicts it.",
    "symbol": "fort",
    "symbol_major": true
   },
@@ -495,7 +495,7 @@
     ],
     [
      "1809 Nov",
-     "89 men (73 soldiers incl. 5 artillerymen) but dispersed; battery guard 1 cabo + 4 (leaf n423 read 2026-11-26)",
+     "89 men (73 soldiers incl. 5 artillerymen) but dispersed; battery guard 1 cabo + 4 (leaf n423 read)",
      "C-A 54 Doc 239 [reg. IV-49]"
     ],
     [
@@ -590,7 +590,7 @@
     ],
     [
      "1844 Nov",
-     "the government buys 2 six-pdrs from the American merchant Stephen Smith: $2,935.6 + $100 freight, payable in the customs duties of Smith's own ship when it arrives, or in land; Spence's endorsement, 13 Jun 1845: only $2,100 ever received — leaf-verified 2026-09-20",
+     "the government buys 2 six-pdrs from the American merchant Stephen Smith: $2,935.6 + $100 freight, payable in the customs duties of Smith's own ship when it arrives, or in land; Spence's endorsement, 13 Jun 1845: only $2,100 ever received; leaf-verified",
      "C-A 20 Doc 595"
     ],
     [
@@ -925,12 +925,12 @@
     ],
     [
      "1785 Jan",
-     "the company's arms, piece by piece: 52 escopetas (3 good / 35 medium / 14 bad, issues of 1774 and 1780), 52 pairs of pistols (38 with «llaves francesas» — French-pattern LOCKS, a mechanism, not French origin — + 14 from Sonora, 1781); 38 old swords tempered too hard + 14 new from Mexico (leaf-read 2026-11-17, C-A 3 n182)",
+     "the company's arms, piece by piece: 52 escopetas (3 good / 35 medium / 14 bad, issues of 1774 and 1780), 52 pairs of pistols (38 with «llaves francesas», French-pattern locks, meaning the mechanism rather than French origin; + 14 from Sonora, 1781); 38 old swords tempered too hard + 14 new from Mexico (leaf-read, C-A 3 n182)",
      "C-A 3 Doc 222; C-A 3 Doc 221"
     ],
     [
      "1793 Jul",
-     "3 cannon, dismounted, nobody to work them — 'sin q.e haya quien los maneje' (the C-A 14 leaf, n101, read 2026-09-14)",
+     "3 cannon, dismounted, nobody to work them — 'sin q.e haya quien los maneje' (the C-A 14 leaf, n101)",
      "C-A 15 Doc 515"
     ],
     [
@@ -980,7 +980,7 @@
     ],
     [
      "1822 May",
-     "71 men + 4 artillerymen + 19 invalids; a RESERVE (repuesto) of 25 fusiles with munitions — not the company's whole armament, which the leaf calls old and 'continually being repaired'; 437 horses; independence sworn 20 April (leaf-read 2026-11-18, C-A 18 n90)",
+     "71 men + 4 artillerymen + 19 invalids; a reserve (repuesto) of 25 fusiles with munitions — not the company's whole armament, which the leaf calls old and 'continually being repaired'; 437 horses; independence sworn 20 April (leaf-read, C-A 18 n90)",
      "C-A 18 Doc 25"
     ],
     [
@@ -1005,7 +1005,7 @@
     ],
     [
      "1828 May",
-     "40 arrobas of gunpowder the French frigate Héros (Duhaut-Cilly) had left on deposit, ordered TAKEN (purchase not stated) by Echeandía, writing from San Diego to the Monterey commandant, and divided among San Francisco, Santa Bárbara, San Diego and the San Vicente frontier; the same day the presidios were told to make 8,000–10,000 cartridges (leaf-read 2026-11-17, C-A 47 n401–402)",
+     "40 arrobas of gunpowder the French frigate Héros (Duhaut-Cilly) had left on deposit, ordered taken (purchase not stated) by Echeandía, writing from San Diego to the Monterey commandant, and divided among San Francisco, Santa Bárbara, San Diego and the San Vicente frontier; the same day the presidios were told to make 8,000–10,000 cartridges (leaf-read, C-A 47 n401–402)",
      "C-A 47 Doc 1583"
     ],
     [
@@ -1326,7 +1326,7 @@
     ],
     [
      "1833 Apr 11",
-     "Figueroa instructs Vallejo to negotiate at Ross: 200 cavalry carbines/tercerolas of calibre 18 adarmes (or, failing those, 100 fusiles), 150 sabres, 200 saddles, 100 buckskin breeches, 30 infantry shakos, 10 quintales of lead, payable in barter goods at Monterey — and three weeks later Vallejo reported the purchases and contracts made at Ross (C-A 53 Doc 120). The outcome was small: Figueroa's reply of 15 May approves the contracts but calls 15 pesos a musket 'muy excesivo' and, 'en el supuesto que solo quince fueron los contratados', takes only those 15, saying he can get cheaper carbines better suited to cavalry; payment was to be mission goods and hides delivered at Bodega (Vallejo, Documentos ii.146, leaf-read 2026-11-17)",
+     "Figueroa instructs Vallejo to negotiate at Ross: 200 cavalry carbines/tercerolas of calibre 18 adarmes (or, failing those, 100 fusiles), 150 sabres, 200 saddles, 100 buckskin breeches, 30 infantry shakos, 10 quintales of lead, payable in barter goods at Monterey — and three weeks later Vallejo reported the purchases and contracts made at Ross (C-A 53 Doc 120). The outcome was small: Figueroa's reply of 15 May approves the contracts but calls 15 pesos a musket 'muy excesivo' and, 'en el supuesto que solo quince fueron los contratados', takes only those 15, saying he can get cheaper carbines better suited to cavalry; payment was to be mission goods and hides delivered at Bodega (Vallejo, Documentos ii.146, leaf-read)",
      "C-A 20 Doc 101"
     ]
    ],
@@ -1342,7 +1342,7 @@
    ],
    "native_groups": [],
    "tags": [],
-   "notes": "Both the Ross figure (a Spanish estimate) and the SF figure (a Spanish self-inventory) are Spanish-sourced, so the comparison is internally consistent. The defensible claim is order-of-magnitude parity, not a precise gun-for-gun ratio. ⚠ 'Matches or exceeds' was softened 2026-11-26: the April 1816 relación cited on the bay-coastal map would give the SF battery a dozen pieces; see the Castillo point.",
+   "notes": "Both the Ross figure (a Spanish estimate) and the SF figure (a Spanish self-inventory) are Spanish-sourced, so the comparison is internally consistent. The defensible claim is order-of-magnitude parity, not a precise gun-for-gun ratio. ⚠ 'Matches or exceeds' was softened: the April 1816 relación cited on the bay-coastal map would give the SF battery a dozen pieces; see the Castillo point.",
    "symbol": "ross",
    "symbol_major": true
   },
@@ -1520,7 +1520,7 @@
    ],
    "native_groups": [],
    "tags": [],
-   "notes": "2026-11-26: 'still armed in the 1803 … censuses' removed; no 1803 return is in the series.",
+   "notes": "Correction: 'still armed in the 1803 … censuses' removed; no 1803 return is in the series.",
    "symbol": "mission"
   },
   {
@@ -1613,7 +1613,7 @@
    ],
    "native_groups": [],
    "tags": [],
-   "notes": "Corrected at the leaf 2026-11-26: the 1805 row said 'mal montado'; the return says 'sin cureña' (no carriage).",
+   "notes": "Corrected at the leaf: the 1805 row said 'mal montado'; the return says 'sin cureña' (no carriage).",
    "symbol": "mission"
   },
   {
@@ -2103,7 +2103,7 @@
     ],
     [
      "1828 Apr",
-     "320 fusiles allotted to the Californias in the national reparto of 24,000 muskets — ✅ leaf-verified (n19, 2026-09-21): the table reads exactly 'Californias — 1 [diputado] — 80,000 — 320'. The population is the table's own paper figure, 2–4x any census of the Californias (the catalogue notes it probably counts gentiles — Native people outside the state's control), and the formula holds at one musket per 250 inhabitants. An allocation on paper, computed from a population on paper, with no recorded delivery",
+     "320 fusiles allotted to the Californias in the national reparto of 24,000 muskets — leaf-verified (n19): the table reads exactly 'Californias — 1 [diputado] — 80,000 — 320'. The population is the table's own paper figure, 2–4x any census of the Californias (the catalogue notes it probably counts gentiles — Native people outside the state's control), and the formula holds at one musket per 250 inhabitants. An allocation on paper, computed from a population on paper, with no recorded delivery",
      "C-A 57 Doc 32"
     ]
    ],
