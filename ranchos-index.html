@@ -111,7 +111,7 @@ function render(){
   var rows=DATA.filter(function(r){
     if(filter==='mapped'&&!r.mapped)return false;
     if(filter==='nobnd'&&r.mapped)return false;
-    if(filter==='conf'&&r.outcome!=='Confirmed')return false;
+    if(filter==='conf'&&r.outcome!=='Confirmed'&&r.outcome!=='Patented')return false;
     if(filter==='rej'&&r.outcome!=='Rejected')return false;
     if(!q)return true;
     return (r.name+' '+r.grantee+' '+r.governor+' '+r.county+' '+r.land_case).toLowerCase().indexOf(q)!==-1;
@@ -119,7 +119,7 @@ function render(){
   rows.sort(function(a,b){return cmp(a,b,sortK)*sortDir;});
   var h='';
   rows.forEach(function(r){
-    var oc=r.outcome==='Confirmed'?'<span class="chip conf">confirmed</span>':r.outcome==='Rejected'?'<span class="chip rej">rejected</span>':'';
+    var oc=r.outcome==='Confirmed'?'<span class="chip conf">confirmed</span>':r.outcome==='Patented'?'<span class="chip conf">patented</span>':r.outcome==='Rejected'?'<span class="chip rej">rejected</span>':'';
     var dzl=(r.dz_imgs&&r.dz_imgs.length)?' <a class="dzl" href="#" data-img="'+esc(r.dz_imgs[0])+'" title="View diseño">▦ '+r.dz_n+' diseño'+(r.dz_n>1?'s':'')+'</a>':'';
     var km=r.kind==='mission'?' <span class="mb">ex-mission</span>':'';
     var nm=r.mapped?'<a class="maplink" href="maps/ranchos-experimental.html#'+encodeURIComponent(r.id)+'">'+esc(r.name)+'</a>'+km+(r.dz_n?' <span class="dz">('+r.dz_n+' diseño'+(r.dz_n>1?'s':'')+')</span>':''):esc(r.name)+km+'<span class="nb">no boundary</span>'+dzl;
