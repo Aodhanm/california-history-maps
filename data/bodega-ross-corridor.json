@@ -1627,7 +1627,7 @@
    "layer": "overland",
    "color": "#8e44ad",
    "path_confidence": "reconstructed",
-   "citation": "Prov. St. Pap. (C-A 12) Doc 335 — Moraga's own diary of the Bodega expedition, 23 Sep–2 Oct 1810 (Savage pp. 276–279, the leaves Langelier & Rosen cite at fn. 52). Indians at the estero de San Juan Francisco reported a frigate at Bodega and two Unalaska men who had come that morning to look at it.",
+   "citation": "Prov. St. Pap. (C-A 12) Doc 335: Moraga's own diary of the Bodega expedition, 23 Sep–2 Oct 1810 (Savage pp. 276–279, the leaves Langelier & Rosen cite at fn. 52). Indians at the estero de San Juan Francisco reported a frigate at Bodega and two Unalaska men who had come that morning to look at it.",
    "stops": [
     {
      "id": "rbodega-1-presidio-of-san-francisco",
@@ -1667,7 +1667,7 @@
     {
      "id": "rbodega-2-bay-crossing-to-marin",
      "register_no": null,
-     "name": "Bay Crossing — to Marin",
+     "name": "Bay Crossing to Marin",
      "date": {
       "iso": null,
       "display": "",
@@ -1680,7 +1680,7 @@
      "coord_precision": "area",
      "type": "crossing",
      "layer": "overland",
-     "summary": "Crossed the bay from the Presidio to the Marin shore. Method uncertain — possibly native balsas or a borrowed vessel.",
+     "summary": "Crossed the bay from the Presidio to the Marin shore. Method uncertain: possibly native balsas or a borrowed vessel.",
      "result": "",
      "quote": null,
      "sources": [
@@ -1740,7 +1740,7 @@
      "coord_precision": "area",
      "type": "expedition-leg",
      "layer": "overland",
-     "summary": "Route north through Marin. Approximate — following the natural corridor through the Novato gap toward Petaluma Creek and the coast.",
+     "summary": "Route north through Marin. Approximate, following the natural corridor through the Novato gap toward Petaluma Creek and the coast.",
      "result": "",
      "quote": null,
      "sources": [
@@ -1853,7 +1853,7 @@
    "layer": "overland",
    "color": "#8B2500",
    "path_confidence": "reconstructed",
-   "citation": "Prov. St. Pap. (C-A 12) Doc 407 — Argüello reports Moraga's second reconnaissance, returned 1 September 1812. Cf. Langelier & Rosen, ch. 3.",
+   "citation": "Prov. St. Pap. (C-A 12) Doc 407: Argüello reports Moraga's second reconnaissance, returned 1 September 1812. Cf. Langelier & Rosen, ch. 3.",
    "stops": [
     {
      "id": "rross1812-1-presidio-of-san-francisco",
@@ -1871,7 +1871,7 @@
      "coord_precision": "area",
      "type": "expedition-leg",
      "layer": "overland",
-     "summary": "July 1812. Argüello sends Moraga with 4 men to investigate construction of a small Russian fort on the Sonoma coast. Fort Ross had been dedicated Sept. 10, 1812 — but Kuskov had been building since spring.",
+     "summary": "July 1812. Argüello sends Moraga with 4 men to investigate construction of a small Russian fort on the Sonoma coast. Fort Ross had been dedicated Sept. 10, 1812, but Kuskov had been building since spring.",
      "result": "",
      "quote": null,
      "sources": [
@@ -1888,7 +1888,7 @@
     {
      "id": "rross1812-2-bay-crossing-to-marin",
      "register_no": null,
-     "name": "Bay Crossing — to Marin",
+     "name": "Bay Crossing to Marin",
      "date": {
       "iso": null,
       "display": "",
@@ -2044,7 +2044,7 @@
    "layer": "overland",
    "color": "#e67e22",
    "path_confidence": "reconstructed",
-   "citation": "Prov. St. Pap. (C-A 12) Doc 439 — Moraga's reconnaissance and defence assessment of Ross: artillery could not reach it without a better road; about forty *personas de razón* and many Kodiaks. Cf. Langelier & Rosen, ch. 3.",
+   "citation": "Prov. St. Pap. (C-A 12) Doc 439: Moraga's reconnaissance and defence assessment of Ross: artillery could not reach it without a better road; about forty *personas de razón* and many Kodiaks. Cf. Langelier & Rosen, ch. 3.",
    "stops": [
     {
      "id": "rross1813-1-presidio-of-san-francisco",
@@ -2062,7 +2062,7 @@
      "coord_precision": "area",
      "type": "expedition-leg",
      "layer": "overland",
-     "summary": "January 1813. Moraga drives 20 cattle and 3 horses to Fort Ross — practical diplomacy. Returns again in 1814 with Cadet Gervasio Argüello.",
+     "summary": "January 1813. Moraga drives 20 cattle and 3 horses to Fort Ross: practical diplomacy. Returns again in 1814 with Cadet Gervasio Argüello.",
      "result": "",
      "quote": null,
      "sources": [
@@ -2079,7 +2079,7 @@
     {
      "id": "rross1813-2-bay-crossing-to-marin",
      "register_no": null,
-     "name": "Bay Crossing — to Marin",
+     "name": "Bay Crossing to Marin",
      "date": {
       "iso": null,
       "display": "",

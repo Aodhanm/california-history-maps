@@ -17,7 +17,7 @@
  "layers": [
   {
    "id": "r1807",
-   "label": "Moraga 1807 — San Joaquin Reconnaissance",
+   "label": "Moraga 1807: San Joaquin Reconnaissance",
    "color": "#b7791f"
   },
   {
@@ -32,27 +32,27 @@
   },
   {
    "id": "rSuisun",
-   "label": "Moraga May 1810 — Suisun Campaign",
+   "label": "Moraga May 1810: Suisun Campaign",
    "color": "#c0392b"
   },
   {
    "id": "rBodega",
-   "label": "Moraga October 1810 — Bodega Reconnaissance",
+   "label": "Moraga October 1810: Bodega Reconnaissance",
    "color": "#8e44ad"
   },
   {
    "id": "rRoss1812",
-   "label": "Moraga 1812 — First Visit to Ross",
+   "label": "Moraga 1812: First Visit to Ross",
    "color": "#8B2500"
   },
   {
    "id": "rRoss1813",
-   "label": "Moraga 1813 — Second Ross Mission",
+   "label": "Moraga 1813: Second Ross Mission",
    "color": "#e67e22"
   },
   {
    "id": "rSanRafael",
-   "label": "Moraga 1817 — San Rafael Founding Escort",
+   "label": "Moraga 1817: San Rafael Founding Escort",
    "color": "#2e6f40"
   },
   {
@@ -1125,7 +1125,7 @@
    "layer": "r1807",
    "color": "#b7791f",
    "path_confidence": "reconstructed",
-   "citation": "Prov. Rec. (C-A 26) Doc 983 — *Instrucciones para el reconocimiento del interior*, the instructions for the 1806 expedition with the Cadete Moraga: the object was to learn the country next to the settlements and to enter into friendship with the gentiles. Cook noted the 1807 expedition itself is otherwise unrecorded.",
+   "citation": "Prov. Rec. (C-A 26) Doc 983: *Instrucciones para el reconocimiento del interior*, the instructions for the 1806 expedition with the Cadete Moraga: the object was to learn the country next to the settlements and to enter into friendship with the gentiles. Cook noted the 1807 expedition itself is otherwise unrecorded.",
    "stops": [
     {
      "id": "r1807-1-monterey",
@@ -1197,7 +1197,7 @@
      "coord_precision": "area",
      "type": "expedition-leg",
      "layer": "r1807",
-     "summary": "'From there to the Laguna we called Buena Vista in one day and a half.' Went after runaway neophytes — 'did not get any.'",
+     "summary": "'From there to the Laguna we called Buena Vista in one day and a half.' Went after runaway neophytes: 'did not get any.'",
      "result": "",
      "quote": null,
      "sources": [
@@ -1219,7 +1219,7 @@
     {
      "id": "r1807-4-mountains-salinas-de-cortez",
      "register_no": null,
-     "name": "Mountains — Salinas de Cortéz",
+     "name": "Mountains: Salinas de Cortéz",
      "date": {
       "iso": null,
       "display": "",
@@ -1349,7 +1349,7 @@
     {
      "id": "r1810a-2-valley-of-san-jose-pool",
      "register_no": null,
-     "name": "Valley of San José — Pool",
+     "name": "Valley of San José: Pool",
      "date": {
       "iso": null,
       "display": "",
@@ -1414,7 +1414,7 @@
     {
      "id": "r1810a-4-end-of-walnut-creek-estuaries",
      "register_no": null,
-     "name": "End of Walnut Creek — Estuaries",
+     "name": "End of Walnut Creek: Estuaries",
      "date": {
       "iso": null,
       "display": "",
@@ -1444,7 +1444,7 @@
     {
      "id": "r1810a-5-san-joaquin-r-tulpunes-antioch",
      "register_no": null,
-     "name": "San Joaquin R. / Tulpunes — Antioch",
+     "name": "San Joaquin R. / Tulpunes: Antioch",
      "date": {
       "iso": null,
       "display": "",
@@ -1479,7 +1479,7 @@
     {
      "id": "r1810a-6-oak-forest-oakley",
      "register_no": null,
-     "name": "Oak Forest — Oakley",
+     "name": "Oak Forest: Oakley",
      "date": {
       "iso": null,
       "display": "",
@@ -1509,7 +1509,7 @@
     {
      "id": "r1810a-7-pescadero-cholvones-bethany",
      "register_no": null,
-     "name": "Pescadero / Cholvones — Bethany",
+     "name": "Pescadero / Cholvones: Bethany",
      "date": {
       "iso": null,
       "display": "",
@@ -1679,7 +1679,7 @@
     {
      "id": "r1810a-12-skirmish-tationes-apaglamenes",
      "register_no": null,
-     "name": "Skirmish — Tationes / Apaglamenes",
+     "name": "Skirmish: Tationes / Apaglamenes",
      "date": {
       "iso": null,
       "display": "",
@@ -1692,7 +1692,7 @@
      "coord_precision": "area",
      "type": "skirmish",
      "layer": "r1810a",
-     "summary": "Aug 22. 2 leagues + 1 league. 30 armed heathen on opposite bank. Then Tationes village. Apaglamenes and Tationes attacked — 'painted, bedecked with feathers.' 12 shots fired. One Indian hit.",
+     "summary": "Aug 22. 2 leagues + 1 league. 30 armed heathen on opposite bank. Then Tationes village. Apaglamenes and Tationes attacked: 'painted, bedecked with feathers.' 12 shots fired. One Indian hit.",
      "result": "",
      "quote": {
       "es": "",
@@ -1753,7 +1753,7 @@
     {
      "id": "r1810a-14-creek-orestimba",
      "register_no": null,
-     "name": "Creek — Orestimba",
+     "name": "Creek: Orestimba",
      "date": {
       "iso": null,
       "display": "",
@@ -1788,7 +1788,7 @@
     {
      "id": "r1810a-15-pond-ne-of-gustine",
      "register_no": null,
-     "name": "Pond — NE of Gustine",
+     "name": "Pond: NE of Gustine",
      "date": {
       "iso": null,
       "display": "",
@@ -1836,7 +1836,7 @@
      "coord_precision": "area",
      "type": "expedition-leg",
      "layer": "r1810a",
-     "summary": "Aug 24. Turned back W! 10 leagues. Explored — 'no more water than a few pools.' Not suitable for mission.",
+     "summary": "Aug 24. Turned back W! 10 leagues. Explored: 'no more water than a few pools.' Not suitable for mission.",
      "result": "",
      "quote": null,
      "sources": [
@@ -1971,7 +1971,7 @@
     {
      "id": "r1810b-3-pescadero-cholvones-bethany",
      "register_no": null,
-     "name": "Pescadero / Cholvones — Bethany",
+     "name": "Pescadero / Cholvones: Bethany",
      "date": {
       "iso": null,
       "display": "",
@@ -2006,7 +2006,7 @@
     {
      "id": "r1810b-4-bolbones-villages-old-river",
      "register_no": null,
-     "name": "Bolbones Villages — Old River",
+     "name": "Bolbones Villages: Old River",
      "date": {
       "iso": null,
       "display": "",
@@ -2019,7 +2019,7 @@
      "coord_precision": "area",
      "type": "skirmish",
      "layer": "r1810b",
-     "summary": "Oct 21. 'Before dawn we assaulted a village.' Captured 15 San Jose Christians, 18 heathen men, 51 women. Women released — 'went away very happy.' Two prisoners escaped.",
+     "summary": "Oct 21. 'Before dawn we assaulted a village.' Captured 15 San Jose Christians, 18 heathen men, 51 women. Women released: 'went away very happy.' Two prisoners escaped.",
      "result": "",
      "quote": {
       "es": "",
@@ -2215,7 +2215,7 @@
     {
      "id": "r1810b-10-toward-tuolumne-blocked",
      "register_no": null,
-     "name": "Toward Tuolumne — Blocked",
+     "name": "Toward Tuolumne: Blocked",
      "date": {
       "iso": null,
       "display": "",
@@ -2288,7 +2288,7 @@
      "coord_precision": "area",
      "type": "expedition-leg",
      "layer": "r1810b",
-     "summary": "Oct 24. Reached Merced R. 'Almost swimming the horses.' Much wood — oak, cypress, cottonwood.",
+     "summary": "Oct 24. Reached Merced R. 'Almost swimming the horses.' Much wood: oak, cypress, cottonwood.",
      "result": "",
      "quote": null,
      "sources": [
@@ -2370,7 +2370,7 @@
     {
      "id": "r1810b-15-orestimba-creek-apalamenes",
      "register_no": null,
-     "name": "Orestimba Creek — Apalamenes",
+     "name": "Orestimba Creek: Apalamenes",
      "date": {
       "iso": null,
       "display": "",
@@ -2435,7 +2435,7 @@
     {
      "id": "r1810b-17-del-puerto-creek-corpus-christi",
      "register_no": null,
-     "name": "Del Puerto Creek — Corpus Christi",
+     "name": "Del Puerto Creek: Corpus Christi",
      "date": {
       "iso": null,
       "display": "",
@@ -2589,7 +2589,7 @@
    "layer": "rSuisun",
    "color": "#c0392b",
    "path_confidence": "conjectural",
-   "citation": "Prov. Rec. (C-A 26) Doc 1203 — the Alférez Gabriel Moraga's sortie of 1810, with Doc 1205 recording his return from the reconnaissance of the Sierra de Santa Clara 'en solicitud de conversiones', bringing in twenty people.",
+   "citation": "Prov. Rec. (C-A 26) Doc 1203: the Alférez Gabriel Moraga's sortie of 1810, with Doc 1205 recording his return from the reconnaissance of the Sierra de Santa Clara 'en solicitud de conversiones', bringing in twenty people.",
    "stops": [
     {
      "id": "rsuisun-1-presidio-of-san-francisco",
@@ -2629,7 +2629,7 @@
     {
      "id": "rsuisun-2-overland-march-east-bay-hills",
      "register_no": null,
-     "name": "Overland March — East Bay Hills",
+     "name": "Overland March: East Bay Hills",
      "date": {
       "iso": null,
       "display": "",
@@ -2740,7 +2740,7 @@
      "coord_precision": "area",
      "type": "skirmish",
      "layer": "rSuisun",
-     "summary": "Main engagement, May 22, 1810. Captured 18 gentiles (released — too wounded to transport). Survivors retreated into 3 tule huts. 2 corporals (Herrera, Soto) and 2 soldiers (Briones, Zúñiga) wounded. After 2 huts stormed, 3rd set on fire. Defenders burned alive rather than surrender. ~120 Suisun fighters. Chief Malaca's speech: 'It is better to die free than to live as slaves, despised by our Puy.'",
+     "summary": "Main engagement, May 22, 1810. Captured 18 gentiles (released: too wounded to transport). Survivors retreated into 3 tule huts. 2 corporals (Herrera, Soto) and 2 soldiers (Briones, Zúñiga) wounded. After 2 huts stormed, 3rd set on fire. Defenders burned alive rather than surrender. ~120 Suisun fighters. Chief Malaca's speech: 'It is better to die free than to live as slaves, despised by our Puy.'",
      "result": "",
      "sources": [
       {
@@ -2766,7 +2766,7 @@
     {
      "id": "rsuisun-6-return-crossing-carquinez-strait",
      "register_no": null,
-     "name": "Return Crossing — Carquinez Strait",
+     "name": "Return Crossing: Carquinez Strait",
      "date": {
       "iso": null,
       "display": "",
@@ -2826,7 +2826,7 @@
    "layer": "rBodega",
    "color": "#8e44ad",
    "path_confidence": "conjectural",
-   "citation": "Prov. St. Pap. (C-A 12) Doc 335 — Moraga's own overland-and-naval reconnaissance diary of Bodega, 23 Sep–2 Oct 1810 (Savage pp. 276–279, the leaves cited by Langelier & Rosen). At the estero de San Juan Francisco the Indians told him a frigate lay at Bodega and that two Unalaska men had come that morning to look at it.",
+   "citation": "Prov. St. Pap. (C-A 12) Doc 335: Moraga's own overland-and-naval reconnaissance diary of Bodega, 23 Sep–2 Oct 1810 (Savage pp. 276–279, the leaves cited by Langelier & Rosen). At the estero de San Juan Francisco the Indians told him a frigate lay at Bodega and that two Unalaska men had come that morning to look at it.",
    "stops": [
     {
      "id": "rbodega-1-presidio-of-san-francisco",
@@ -2866,7 +2866,7 @@
     {
      "id": "rbodega-2-bay-crossing-to-marin",
      "register_no": null,
-     "name": "Bay Crossing — to Marin",
+     "name": "Bay Crossing to Marin",
      "date": {
       "iso": null,
       "display": "",
@@ -2879,7 +2879,7 @@
      "coord_precision": "area",
      "type": "crossing",
      "layer": "rBodega",
-     "summary": "Crossed the bay from the Presidio to the Marin shore. Method uncertain — possibly native balsas or a borrowed vessel.",
+     "summary": "Crossed the bay from the Presidio to the Marin shore. Method uncertain: possibly native balsas or a borrowed vessel.",
      "result": "",
      "quote": null,
      "sources": [
@@ -2939,7 +2939,7 @@
      "coord_precision": "area",
      "type": "expedition-leg",
      "layer": "rBodega",
-     "summary": "Route north through Marin. Approximate — following the natural corridor through the Novato gap toward Petaluma Creek and the coast.",
+     "summary": "Route north through Marin. Approximate: following the natural corridor through the Novato gap toward Petaluma Creek and the coast.",
      "result": "",
      "quote": null,
      "sources": [
@@ -3046,7 +3046,7 @@
    "layer": "rRoss1812",
    "color": "#8B2500",
    "path_confidence": "conjectural",
-   "citation": "Prov. St. Pap. (C-A 12) Doc 407 — Argüello reports Moraga's second reconnaissance, departed with four soldiers and returned 1 September 1812.",
+   "citation": "Prov. St. Pap. (C-A 12) Doc 407: Argüello reports Moraga's second reconnaissance, departed with four soldiers and returned 1 September 1812.",
    "stops": [
     {
      "id": "rross1812-1-presidio-of-san-francisco",
@@ -3064,7 +3064,7 @@
      "coord_precision": "area",
      "type": "expedition-leg",
      "layer": "rRoss1812",
-     "summary": "Late August 1812 (departed 25 August, returned 1 September). Argüello sends Moraga with 4 men to investigate construction of a small Russian fort on the Sonoma coast. Fort Ross had been dedicated Sept. 10, 1812 — but Kuskov had been building since spring.",
+     "summary": "Late August 1812 (departed 25 August, returned 1 September). Argüello sends Moraga with 4 men to investigate construction of a small Russian fort on the Sonoma coast. Fort Ross had been dedicated Sept. 10, 1812, but Kuskov had been building since spring.",
      "result": "",
      "quote": null,
      "sources": [
@@ -3081,7 +3081,7 @@
     {
      "id": "rross1812-2-bay-crossing-to-marin",
      "register_no": null,
-     "name": "Bay Crossing — to Marin",
+     "name": "Bay Crossing to Marin",
      "date": {
       "iso": null,
       "display": "",
@@ -3237,7 +3237,7 @@
    "layer": "rRoss1813",
    "color": "#e67e22",
    "path_confidence": "conjectural",
-   "citation": "Prov. St. Pap. (C-A 12) Doc 439 (San Francisco, 30 July 1814) — Moraga's detailed reconnaissance and defence assessment of the Russian establishment at Ross: the approach too difficult for artillery without a better road, about forty *personas de razón* and many Kodiaks. The January 1813 visit itself is C-A 12 Doc 424 (leaf-read); Doc 439 belongs to the 1814 visit.",
+   "citation": "Prov. St. Pap. (C-A 12) Doc 439 (San Francisco, 30 July 1814): Moraga's detailed reconnaissance and defence assessment of the Russian establishment at Ross: the approach too difficult for artillery without a better road, about forty *personas de razón* and many Kodiaks. The January 1813 visit itself is C-A 12 Doc 424 (leaf-read); Doc 439 belongs to the 1814 visit.",
    "stops": [
     {
      "id": "rross1813-1-presidio-of-san-francisco",
@@ -3277,7 +3277,7 @@
     {
      "id": "rross1813-2-bay-crossing-to-marin",
      "register_no": null,
-     "name": "Bay Crossing — to Marin",
+     "name": "Bay Crossing to Marin",
      "date": {
       "iso": null,
       "display": "",
@@ -3444,7 +3444,7 @@
     {
      "id": "rsanrafael-2-bay-crossing-to-marin",
      "register_no": null,
-     "name": "Bay Crossing — to Marin",
+     "name": "Bay Crossing to Marin",
      "date": {
       "iso": null,
       "display": "",
@@ -3457,7 +3457,7 @@
      "coord_precision": "area",
      "type": "crossing",
      "layer": "rSanRafael",
-     "summary": "Crossed the bay to the Marin shore. SF Presidio had no proper boat from Feb. 1816 to Nov. 1818 — crossing method uncertain. Possibly native tule balsas.",
+     "summary": "Crossed the bay to the Marin shore. SF Presidio had no proper boat from Feb. 1816 to Nov. 1818; crossing method uncertain. Possibly native tule balsas.",
      "result": "",
      "quote": null,
      "sources": [
@@ -3487,7 +3487,7 @@
      "coord_precision": "area",
      "type": "expedition-leg",
      "layer": "rSanRafael",
-     "summary": "Moraga selects this site — 5 leagues north of the Presidio, on the other side of the Bay. Warmer climate, near homeland of many SF neophytes. Mission founded Dec. 14, 1817 under Fr. Luis Gil y Taboada, escorted by Cpl. José Herrera (wounded at Suisun 1810, promoted to Sgt.). Vallejo says the Suisun victory led directly to the decision to found the mission.",
+     "summary": "Moraga selects this site, 5 leagues north of the Presidio, on the other side of the Bay. Warmer climate, near homeland of many SF neophytes. Mission founded Dec. 14, 1817 under Fr. Luis Gil y Taboada, escorted by Cpl. José Herrera (wounded at Suisun 1810, promoted to Sgt.). Vallejo says the Suisun victory led directly to the decision to found the mission.",
      "result": "",
      "quote": {
       "es": "'Con la mira tambien de atraer los muchos gentiles que existen por allí.'",

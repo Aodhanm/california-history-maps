@@ -296,17 +296,17 @@
      "ca_record": "ca22-d170"
     },
     {
-     "citation": "SF company list, 1 Mar 1784 (Savage's heading; the catalogue dates it 1 May 1780) — Lt. Moraga, Alf. Lazo, Sgt. Grijalva, 4 cabos, 26 soldiers: C-A 21 Doc 152, scan n80 (read at the leaf)",
+     "citation": "SF company list, 1 Mar 1784 (Savage's heading; the catalogue dates it 1 May 1780), Lt. Moraga, Alf. Lazo, Sgt. Grijalva, 4 cabos, 26 soldiers: C-A 21 Doc 152, scan n80 (read at the leaf)",
      "ca_record": "ca21-d152",
      "ia_leaf_url": null
     },
     {
-     "citation": "SF presidial company muster, 1 Dec 1808 — 73 men + 5 artillery + 9 invalids: C-A 16 Doc 604",
+     "citation": "SF presidial company muster, 1 Dec 1808, 73 men + 5 artillery + 9 invalids: C-A 16 Doc 604",
      "ca_record": "ca16-d604",
      "ia_leaf_url": null
     },
     {
-     "citation": "SF company and arms, 4 Dec 1815 — 57 soldiers: C-A 21 Doc 150",
+     "citation": "SF company and arms, 4 Dec 1815, 57 soldiers: C-A 21 Doc 150",
      "ca_record": "ca21-d150",
      "ia_leaf_url": null
     },
@@ -345,12 +345,12 @@
      "ca_record": "ca1-d23"
     },
     {
-     "citation": "Estudillo's estado de fuerza efectiva, Monterey, 1 Nov 1809 — 89 men, the garrison dispersed, battery guard 1 cabo + 4 (read at the leaf, scan n423): C-A 54 Doc 239",
+     "citation": "Estudillo's estado de fuerza efectiva, Monterey, 1 Nov 1809, 89 men, the garrison dispersed, battery guard 1 cabo + 4 (read at the leaf, scan n423): C-A 54 Doc 239",
      "ca_record": "ca54-d239",
      "ia_leaf_url": null
     },
     {
-     "citation": "Borica's 1 Jan 1799 Estado of the whole establishment — Monterey the largest company at 63 plazas: C-A 10 Doc 233",
+     "citation": "Borica's 1 Jan 1799 Estado of the whole establishment, Monterey the largest company at 63 plazas: C-A 10 Doc 233",
      "ca_record": "ca10-d233",
      "ia_leaf_url": null
     }
@@ -385,12 +385,12 @@
      "ia_leaf_url": null
     },
     {
-     "citation": "Santa Bárbara presidial muster, 1 Sep 1782 — 51 soldiers, 58 men: C-A 54 Doc 229",
+     "citation": "Santa Bárbara presidial muster, 1 Sep 1782, 51 soldiers, 58 men: C-A 54 Doc 229",
      "ca_record": "ca54-d229",
      "ia_leaf_url": null
     },
     {
-     "citation": "Goycoechea's war assessment, 31 May 1797 — '118 cartuchos' for the six-pounder, no artilleryman to serve it, and his refusal to build a beach battery: C-A 8 Doc 292",
+     "citation": "Goycoechea's war assessment, 31 May 1797, '118 cartuchos' for the six-pounder, no artilleryman to serve it, and his refusal to build a beach battery: C-A 8 Doc 292",
      "ca_record": "ca8-d292",
      "ia_leaf_url": null
     }
@@ -420,12 +420,12 @@
      "ia_leaf_url": null
     },
     {
-     "citation": "San Diego presidial company, full nominal roster, 1 Sep 1783 — 5 corporals and 43 soldiers, 50 men: C-A 54 Doc 117",
+     "citation": "San Diego presidial company, full nominal roster, 1 Sep 1783, 5 corporals and 43 soldiers, 50 men: C-A 54 Doc 117",
      "ca_record": "ca54-d117",
      "ia_leaf_url": null
     },
     {
-     "citation": "State and needed reinforcement of the California presidios, 16 Jul 1793 — the guns dismounted, 'sin q.e haya quien los maneje': C-A 15 Doc 515",
+     "citation": "State and needed reinforcement of the California presidios, 16 Jul 1793, the guns dismounted, 'sin q.e haya quien los maneje': C-A 15 Doc 515",
      "ca_record": "ca15-d515",
      "ia_leaf_url": null
     }
@@ -447,7 +447,7 @@
    "coord_precision": "exact",
    "type": "presidio",
    "layer": "presidios",
-   "summary": "The old Baja capital, included for context: its company ran from 47 officers and men in 1783 to 85 in 1805, with a marine department attached — six rated men in 1783, and thirty of maestranza y marinería alongside 68 plazas in Borica's Estado of 1799. It was comparable to any Alta California presidio.",
+   "summary": "The old Baja capital, included for context: its company ran from 47 officers and men in 1783 to 85 in 1805, with a marine department attached, six rated men in 1783, and thirty of maestranza y marinería alongside 68 plazas in Borica's Estado of 1799. It was comparable to any Alta California presidio.",
    "sources": [
     {
      "citation": "Presidio garrison & artillery register (project compilation, unpublished)",
@@ -455,17 +455,17 @@
      "ia_leaf_url": null
     },
     {
-     "citation": "Loreto presidial company roster, 1 Jun 1783 — Cañete, 2 sergeants, 3 corporals, 39 soldiers, plus the Departamento de Marina: C-A 62 Doc 17",
+     "citation": "Loreto presidial company roster, 1 Jun 1783, Cañete, 2 sergeants, 3 corporals, 39 soldiers, plus the Departamento de Marina: C-A 62 Doc 17",
      "ca_record": "ca62-d17",
      "ia_leaf_url": null
     },
     {
-     "citation": "Borica's Estado of the peninsula, 1 Jan 1799 — 68 plazas with 30 of maestranza y marinería: C-A 10 Doc 233",
+     "citation": "Borica's Estado of the peninsula, 1 Jan 1799, 68 plazas with 30 of maestranza y marinería: C-A 10 Doc 233",
      "ca_record": "ca10-d233",
      "ia_leaf_url": null
     },
     {
-     "citation": "Loreto presidial company muster, 31 Dec 1805 — 85 men: C-A 16 Doc 550",
+     "citation": "Loreto presidial company muster, 31 Dec 1805, 85 men: C-A 16 Doc 550",
      "ca_record": "ca16-d550",
      "ia_leaf_url": null
     }

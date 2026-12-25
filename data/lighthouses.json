@@ -55,7 +55,7 @@
    "values": [
     "standing",
     "building survives, moved",
-    "gone — site only"
+    "gone (site only)"
    ]
   },
   {
@@ -587,7 +587,7 @@
     "last": null
    },
    "station_type": "light station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "north-coast",
    "summary": "Lit on 20 December 1856, the Humboldt Harbor light was a brick Cape Cod dwelling-tower planted on the low, unstable North Spit of Humboldt Bay. Sited too low and plagued by fog and settling ground, it was criticized for decades; the Coast Survey was already reporting a proposal to move the light to Table Bluff in 1889, and the 1892 Table Bluff station superseded it.",
    "facts": [
@@ -1650,7 +1650,7 @@
     "last": null
    },
    "station_type": "light station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "central-coast",
    "summary": "Año Nuevo was a fog station first and a lighthouse second: the government set a steam whistle on the islet in 1872 and added a five-story tower only in 1890. A buoy replaced the whole apparatus in 1948, and the island's keeper buildings have been decaying amid elephant seals and cormorants inside a state park ever since.",
    "facts": [
@@ -1767,7 +1767,7 @@
     "last": null
    },
    "station_type": "light station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "central-coast",
    "summary": "Santa Cruz's little wooden harbor light of 1869-70 spent seven decades marking the wharves of Monterey Bay's north shore under just three keepers, most famously Laura Hecox. Discontinued in 1941 and razed in 1948, it was succeeded in spirit and function by the Mark Abbott Memorial Lighthouse, a 1960s brick memorial that now carries the official Santa Cruz Light and a surfing museum.",
    "facts": [
@@ -1805,7 +1805,7 @@
     ],
     [
      "Keeper",
-     "Laura Hecox succeeded her father A.A. Hecox as keeper in 1883 and served until her retirement in 1916 or 1917 (the Coast Guard's station page and its women-keepers list disagree) — a tenure of 33 or 34 years; only three keepers ran the light in its whole life (USCG). Her natural-history collection seeded the Santa Cruz city museum (tertiary; not verified)."
+     "Laura Hecox succeeded her father A.A. Hecox as keeper in 1883 and served until her retirement in 1916 or 1917 (the Coast Guard's station page and its women-keepers list disagree), a tenure of 33 or 34 years; only three keepers ran the light in its whole life (USCG). Her natural-history collection seeded the Santa Cruz city museum (tertiary; not verified)."
     ],
     [
      "Coordinate source",
@@ -2555,7 +2555,7 @@
     "last": null
    },
    "station_type": "light station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "south-coast",
    "summary": "Santa Barbara's 1856 lighthouse was a classic first-generation dwelling-tower, best remembered for Julia Williams's forty-year vigil over its fixed light. The 1925 earthquake flattened the old building at dawn on 29 June; a plain automated tower has marked the Mesa site ever since.",
    "facts": [
@@ -3239,7 +3239,7 @@
     "last": null
    },
    "station_type": "light station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "south-coast",
    "summary": "Ballast Point's 1890 Stick-style lighthouse guarded the inner entrance of San Diego Bay from the spit where Cabrillo had anchored in 1542. Its green-shaded fifth-order lens was the Pacific coast's last fixed classical light; when the failing tower came down around 1960 the optic went to Cabrillo National Monument and a utilitarian light took over the point.",
    "facts": [
@@ -3572,7 +3572,7 @@
     "last": null
    },
    "station_type": "lightship station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "offshore",
    "summary": "From 1898 the San Francisco lightship rode outside the bar where Alcatraz and Fort Point ranged in line, showing masthead electric lanterns to funnel traffic into the Golden Gate's main ship channel. Five vessels held the station over 73 years - LV-70, LV-83, WLV-612 and LV-100 among them - until a lighted horn buoy replaced the last ship in 1971.",
    "facts": [
@@ -3801,7 +3801,7 @@
     "last": null
    },
    "station_type": "light station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "sf-bay",
    "summary": "Alcatraz carried what the standard accounts call the Pacific coast's first lighthouse: a Gibbons & Kelly contract dwelling finished in 1853 that finally showed its third-order light on June 1, 1854, once the lens arrived. After the 1906 earthquake cracked the old building and the new cell house crowded it, the Lighthouse Service transferred the light on December 1, 1909 to the present 84-foot octagonal concrete tower, a move documented in the printed Notice to Mariners of December 2, 1909. Automated in 1963 during the island's federal-prison era, the tower still operates inside Golden Gate NRA.",
    "facts": [
@@ -3811,7 +3811,7 @@
     ],
     [
      "First lit",
-     "June 1, 1854 — the first lighthouse lighted on the US Pacific coast. Grade: exact day from lighthousefriends.com (citing Lighthouse Board annual reports; primary report not directly examined); 'first on the West Coast' corroborated by NPS (nps.gov/alca history page: 'first lighthouse on the West Coast') and by a primary federal source, Annual Report of the Commissioner of Lighthouses FY1915, which exhibits 'the first lens used on the Pacific coast at Alcatraz, Cal., in 1854.' Fort Point's 1853 building was structurally finished earlier but was demolished unlit, and the next lights (Point Pinos Feb. 1855, Fort Point Mar. 1855) followed Alcatraz - lighthousefriends' Fort Point page calls Fort Point 'the third lighthouse to be activated on the west coast,' consistent with Alcatraz first."
+     "June 1, 1854: the first lighthouse lighted on the US Pacific coast. Grade: exact day from lighthousefriends.com (citing Lighthouse Board annual reports; primary report not directly examined); 'first on the West Coast' corroborated by NPS (nps.gov/alca history page: 'first lighthouse on the West Coast') and by a primary federal source, Annual Report of the Commissioner of Lighthouses FY1915, which exhibits 'the first lens used on the Pacific coast at Alcatraz, Cal., in 1854.' Fort Point's 1853 building was structurally finished earlier but was demolished unlit, and the next lights (Point Pinos Feb. 1855, Fort Point Mar. 1855) followed Alcatraz - lighthousefriends' Fort Point page calls Fort Point 'the third lighthouse to be activated on the west coast,' consistent with Alcatraz first."
     ],
     [
      "Structures",
@@ -4123,7 +4123,7 @@
     ],
     [
      "Why built",
-     "To mark the north head of the Golden Gate approach, where fog and the bar concentrated wrecks; site of the coast's first fog signal, an army 24-pounder cannon; the Lighthouse Service's own later account dates the first firing to August 1855, while the Board's 1874 fog-signal appendix says the notice took effect 8 August 1856 — the sources conflict (lighthousefriends; the FY1915 Commissioner's report exhibited 'the old cannon used from 1855 to 1857 at Point Bonita, Cal., being the first fog signal on the Pacific coast')."
+     "To mark the north head of the Golden Gate approach, where fog and the bar concentrated wrecks; site of the coast's first fog signal, an army 24-pounder cannon; the Lighthouse Service's own later account dates the first firing to August 1855, while the Board's 1874 fog-signal appendix says the notice took effect 8 August 1856; the sources conflict (lighthousefriends; the FY1915 Commissioner's report exhibited 'the old cannon used from 1855 to 1857 at Point Bonita, Cal., being the first fog signal on the Pacific coast')."
     ],
     [
      "Automated",
@@ -4250,7 +4250,7 @@
     "last": null
    },
    "station_type": "fog-signal station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "sf-bay",
    "summary": "Lime Point began in September 1883 as a pure fog-signal station, its twin steam whistles answering Fort Point across the narrowest reach of the Golden Gate. A modest lens-lantern hung on the signal building's gallery from November 1900 gave it a light, but it was always a keeper-run fog station first. De-staffed and automated in 1961, when its dwellings were razed, the brick signal house still carries an active light at the foot of the bridge's north tower.",
    "facts": [
@@ -4377,7 +4377,7 @@
     ],
     [
      "Why built",
-     "Direct response to the wreck of the Pacific Mail steamer City of Rio de Janeiro on Fort Point Ledge, February 22, 1901, with 128 of ~210 aboard lost — usually described as the deadliest wreck in San Francisco Bay's history; Congress appropriated $100,000 on June 28, 1902 (lighthousefriends; USCG Historian recounts the Rio wreck, though its page misprints the wreck date as Feb. 2)."
+     "Direct response to the wreck of the Pacific Mail steamer City of Rio de Janeiro on Fort Point Ledge, February 22, 1901, with 128 of ~210 aboard lost, usually described as the deadliest wreck in San Francisco Bay's history; Congress appropriated $100,000 on June 28, 1902 (lighthousefriends; USCG Historian recounts the Rio wreck, though its page misprints the wreck date as Feb. 2)."
     ],
     [
      "Automated",
@@ -5060,7 +5060,7 @@
     "last": null
    },
    "station_type": "light station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "delta-estuary",
    "summary": "Lighted on September 1, 1873 at the southeastern tip of the Navy Yard island, Mare Island Light was East Brother's near-twin, a Victorian tower-dwelling with a fourth-order fixed white light and a fog bell moved up from Point Bonita. It is remembered for Kate McDougal, appointed in December 1881 months after her husband, the district's lighthouse inspector, drowned at Cape Mendocino, and keeper here for some 35 years until the light's discontinuation on July 1, 1917, by which time the new Carquinez Strait Light half a mile off had taken its work. The Navy razed the empty buildings in the 1930s; only the site remains, on the former shipyard.",
    "facts": [
@@ -5357,7 +5357,7 @@
     "last": null
    },
    "station_type": "light station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "delta-estuary",
    "summary": "The only staffed light station east of Carquinez Strait, Roe Island Light went into service on February 16, 1891, a low cottage lantern on pilings marking the Suisun Bay channel to the upriver ports. It survived half a century of fog and grain traffic only to be wrecked from within the bay: the Port Chicago explosion of July 17, 1944 tore its bell house loose from 3,000 yards away. Discontinued in 1945 and sold, the buildings later burned; only channel range lights carry the name today.",
    "facts": [
@@ -5375,7 +5375,7 @@
     ],
     [
      "Optic",
-     "Fifth-order Fresnel, fixed white, 1891 — the Board's report for that year (p. 158) records a fixed white light exhibited when the station went into operation; the later flashing characteristic in the Coast Guard's records reflects a subsequent change, not the original apparatus."
+     "Fifth-order Fresnel, fixed white, 1891: the Board's report for that year (p. 158) records a fixed white light exhibited when the station went into operation; the later flashing characteristic in the Coast Guard's records reflects a subsequent change, not the original apparatus."
     ],
     [
      "Why built",
@@ -5471,7 +5471,7 @@
     "last": null
    },
    "station_type": "light station",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "sf-bay",
    "summary": "Angel Island's light station began as a fog-bell post at Point Knox in November 1886, a bell house and cottage bolted to the island's fog-blind western bluff, gaining a small fixed-red light in 1900. Keeper Juliet Fish Nichols made it famous in July 1906 when the striking machinery shattered in dense fog and she beat the bell by hand through the night and the next day. After 1915 its keepers also ran the island's Point Stuart and Point Blunt minor lights; the station closed October 31, 1960 and was burned in 1963, leaving the bell standing in the state park.",
    "facts": [
@@ -5591,7 +5591,7 @@
     "last": null
    },
    "station_type": "minor light",
-   "status": "gone — site only",
+   "status": "gone (site only)",
    "region": "sf-bay",
    "summary": "Point Stuart got its light and electric fog siren in fiscal 1915 as one of a pair of unwatched aids added to Angel Island and run by wire from the Point Knox keepers. A white frame signal house on the island's western nose, it marked the mouth of Raccoon Strait for seventy-odd years, latterly under the name Raccoon Strait Light, before being supplanted by a buoy. Its establishment is documented directly in the Commissioner of Lighthouses' FY1915 annual report.",
    "facts": [

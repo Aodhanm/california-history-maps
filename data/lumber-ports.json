@@ -2262,7 +2262,7 @@
     ],
     [
      "Wharf/pier",
-     "yes — ~100 yards, 15 ft at end (1889); successively rebuilt (incl. after the 1983 storm)"
+     "yes: ~100 yards, 15 ft at end (1889); successively rebuilt (incl. after the 1983 storm)"
     ],
     [
      "Operators",
@@ -2764,7 +2764,7 @@
     ],
     [
      "Wharf/pier",
-     "yes — small wharves in the inner cove; rail-served wharf"
+     "yes: small wharves in the inner cove; rail-served wharf"
     ],
     [
      "Rail",
@@ -2867,7 +2867,7 @@
     ],
     [
      "Operators",
-     "Cole Brothers (1865); C.D. Robinson (1866-); Gualala Mill Co. — Rutherford & Webber 1862; S.H. Harmon, C.L. Dingley, W.B. & F. Heywood by 1880"
+     "Cole Brothers (1865); C.D. Robinson (1866-); Gualala Mill Co.: Rutherford & Webber 1862; S.H. Harmon, C.L. Dingley, W.B. & F. Heywood by 1880"
     ]
    ],
    "sources": [
@@ -3640,7 +3640,7 @@
     ],
     [
      "Wharf/pier",
-     "yes — Benitz stone wharf (pre-1870s) and Call wharf+warehouse (1870s-1901)"
+     "yes: Benitz stone wharf (pre-1870s) and Call wharf+warehouse (1870s-1901)"
     ],
     [
      "Rail",
@@ -6237,7 +6237,7 @@
    "photo": {
     "url": "../assets/photos/lumber-ports/bendixsen-shipyard-fairhaven.jpg",
     "credit": "Cal Poly Humboldt Library Special Collections, A.W. Ericson Photograph Collection — \"Bendixsen's Ship Yard,\" 1892 (schooner on the ways, possibly O.M. Kellogg) · 1892",
-    "alt": "Bendixsen shipyard, Fairhaven — birthplace of C.A. Thayer"
+    "alt": "Bendixsen shipyard, Fairhaven, birthplace of C.A. Thayer"
    },
    "symbol": "shipyard"
   },
@@ -6730,7 +6730,7 @@
    "photo": {
     "url": "../assets/photos/lumber-ports/reeds-sawmill-mill-valley.jpg",
     "credit": "George Tasheira photograph of the Old Mill (John Reed's sawmill), Lucretia Little History Room, Mill Valley Public Library, via Internet Archive · undated (19th c. ruin)",
-    "alt": "Reed's Sawmill (Rancho Corte Madera del Presidio) — the Mexican-period prelude"
+    "alt": "Reed's Sawmill (Rancho Corte Madera del Presidio), the Mexican-period prelude"
    },
    "symbol": "mill"
   }
@@ -6759,7 +6759,7 @@
       "confidence": "circa"
      },
      "summary": "Bear Harbor Landing pier (second landing, Cluster Cone Rocks; 550-600 ft pier w/ wire chute; rails ran the length of the pier).",
-     "notes": "Waypoint source: GNIS 221267 Cluster Cone Rocks (Island); NRHP §7: pier 'extended out from the cliffside just east of Cluster Cone Rocks', operated 1890-1907 — precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
+     "notes": "Waypoint source: GNIS 221267 Cluster Cone Rocks (Island); NRHP §7: pier 'extended out from the cliffside just east of Cluster Cone Rocks', operated 1890-1907; precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
     },
     {
      "id": "bear-harbor-eel-river-railroad-bear-harb-bear-harbor-gulch-storage-yard-bear-harb",
@@ -6776,7 +6776,7 @@
       "confidence": "circa"
      },
      "summary": "Bear Harbor Gulch storage yard / Bear Harbor cove.",
-     "notes": "Waypoint source: GNIS 1666467 Bear Harbor (Bay); NRHP §8 (Ferndale Enterprise 9 Jun 1893): clearing with buildings and storage area beside the tracks just inland of the landing — precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
+     "notes": "Waypoint source: GNIS 1666467 Bear Harbor (Bay); NRHP §8 (Ferndale Enterprise 9 Jun 1893): clearing with buildings and storage area beside the tracks just inland of the landing; precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
     },
     {
      "id": "bear-harbor-eel-river-railroad-bear-harb-railroad-creek-railbed-corridor-lost-coa",
@@ -6793,7 +6793,7 @@
       "confidence": "circa"
      },
      "summary": "Railroad Creek railbed corridor (Lost Coast Trail follows the grade; Railroad Camp campsite ~1,375 ft inland of Bear Harbor).",
-     "notes": "Waypoint source: NHD flowline point ~1.0 km up the NW drainage into Bear Harbor (hydro.nationalmap.gov); liveandlethike.com Needle Rock-Wheeler trail description ('the trail along here roughly follows the railbed... along the broader Railroad Creek'); NRHP §7 Railroad Camp — precision: area; reconstructed Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
+     "notes": "Waypoint source: NHD flowline point ~1.0 km up the NW drainage into Bear Harbor (hydro.nationalmap.gov); liveandlethike.com Needle Rock-Wheeler trail description ('the trail along here roughly follows the railbed... along the broader Railroad Creek'); NRHP §7 Railroad Camp; precision: area; reconstructed Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
     },
     {
      "id": "bear-harbor-eel-river-railroad-bear-harb-incline-base-cookhouse-3-rail-gravity-in",
@@ -6810,11 +6810,11 @@
       "confidence": "circa"
      },
      "summary": "Incline base (cookhouse; 3-rail gravity incline starts 2.0 rail-miles from the landing).",
-     "notes": "Waypoint source: from the written description: ~600 m downslope S of the documented incline top (incline length 1,900-2,000 ft, 600-ft rise, NRHP §7-8; NCJ (byline correction per audit: Evans)) — precision: area; conjectural bearing Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
+     "notes": "Waypoint source: from the written description: ~600 m downslope S of the documented incline top (incline length 1,900-2,000 ft, 600-ft rise, NRHP §7-8; NCJ (byline correction per audit: Evans)); precision: area; conjectural bearing Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
     },
     {
      "id": "bear-harbor-eel-river-railroad-bear-harb-incline-top-usal-road-at-the-head-of-and",
-     "name": "Incline top — Usal Road at the head of Anderson Creek",
+     "name": "Incline top: Usal Road at the head of Anderson Creek",
      "type": "rail-point",
      "coords": [
       39.94286,
@@ -6826,8 +6826,8 @@
       "display": "Built 1892-93",
       "confidence": "circa"
      },
-     "summary": "Incline top — Usal Road at the head of Anderson Creek.",
-     "notes": "Waypoint source: NHD Anderson Creek headwater tip, measured 158 m from OSM 'Usal Road' way (Overpass); NRHP §8: 'at the top of the incline, at the head of Anderson Creek at the ridge road (present-day Usal Road)' — precision: place; derived intersection of two named geometries Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
+     "summary": "Incline top: Usal Road at the head of Anderson Creek.",
+     "notes": "Waypoint source: NHD Anderson Creek headwater tip, measured 158 m from OSM 'Usal Road' way (Overpass); NRHP §8: 'at the top of the incline, at the head of Anderson Creek at the ridge road (present-day Usal Road)'; precision: place; derived intersection of two named geometries Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
     },
     {
      "id": "bear-harbor-eel-river-railroad-bear-harb-anderson-creek-indian-creek-confluence-l",
@@ -6844,7 +6844,7 @@
       "confidence": "circa"
      },
      "summary": "Anderson Creek-Indian Creek confluence (line descended to Indian Creek).",
-     "notes": "Waypoint source: GNIS 218252 Anderson Creek (Stream, mouth coords); NRHP §8: from the incline top 'the railway went to Indian Creek' — precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
+     "notes": "Waypoint source: GNIS 218252 Anderson Creek (Stream, mouth coords); NRHP §8: from the incline top 'the railway went to Indian Creek'; precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
     },
     {
      "id": "bear-harbor-eel-river-railroad-bear-harb-moody-engine-house-shops-warehouse-hotel",
@@ -6861,7 +6861,7 @@
       "confidence": "circa"
      },
      "summary": "Moody (engine house, shops, warehouse, hotel/saloon; terminus 10 rail-miles from the port).",
-     "notes": "Waypoint source: GNIS 229000 Moody Creek (Stream, mouth-on-Indian-Creek coords) as proxy; NRHP §8: 'Moody sat on the northwest bank of Indian Creek'; NCJ (byline correction per audit: Evans) same — precision: place (proxy via eponymous creek confluence) Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
+     "notes": "Waypoint source: GNIS 229000 Moody Creek (Stream, mouth-on-Indian-Creek coords) as proxy; NRHP §8: 'Moody sat on the northwest bank of Indian Creek'; NCJ (byline correction per audit: Evans) same; precision: place (proxy via eponymous creek confluence) Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
     },
     {
      "id": "bear-harbor-eel-river-railroad-bear-harb-indian-creek-mouth-at-south-fork-eel-and",
@@ -6878,7 +6878,7 @@
       "confidence": "circa"
      },
      "summary": "Indian Creek mouth at South Fork Eel (Andersonia dam & 20-million-ft log pond site).",
-     "notes": "Waypoint source: GNIS 234067 Indian Creek (Stream, mouth coords); NRHP §8: sawmill, dam and mill pond 'sat on Indian Creek where it connected into the south fork of the Eel River across from Piercy' — precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
+     "notes": "Waypoint source: GNIS 234067 Indian Creek (Stream, mouth coords); NRHP §8: sawmill, dam and mill pond 'sat on Indian Creek where it connected into the south fork of the Eel River across from Piercy'; precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
     },
     {
      "id": "bear-harbor-eel-river-railroad-bear-harb-andersonia-sawmill-town-formerly-camp-10",
@@ -6895,7 +6895,7 @@
       "confidence": "circa"
      },
      "summary": "Andersonia (sawmill town, formerly Camp 10; railhead terminus, ~17.5-18 rail-miles from Bear Harbor).",
-     "notes": "Waypoint source: GNIS 1657931 Andersonia (Populated Place); Wikipedia 'Andersonia, California' gives 39.97806, -123.80722 (agrees within ~15 m) — precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
+     "notes": "Waypoint source: GNIS 1657931 Andersonia (Populated Place); Wikipedia 'Andersonia, California' gives 39.97806, -123.80722 (agrees within ~15 m); precision: place Built 1892-93 (locomotive No. 1 delivered by steamer 1892; line to Moody with incline completed June 1893); extended 1.5 mi down Indian Creek 1895 and 3.0 mi toward the Eel 1898."
     }
    ],
    "notes": "Alignment: the project's fixed waypoints (pier, incline base and top, Anderson/Indian Creek confluence, Moody, Andersonia), densified with USGS National Hydrography Dataset flowlines: Anderson Creek from the incline top to the confluence, then Indian Creek from the confluence to its named upstream limit near -123.831. 26.5 km total. The coastal terrace leg (pier to incline base) is reconstructed along the shore bench, and the final ~2 km of the lower Indian Creek canyon into Andersonia is traced by hand; the gravity incline is drawn as the straight segment [39.9378,-123.9502] to [39.94286,-123.94783]. Total length: 17.5 mi (NRHP §7); 'nearly 18 miles of track ran from Bear Harbor wharf to Andersonia' by fall 1905 (North Coast Journal, 22 Nov 2018, quoted in the NRHP nomination). Incline: three readings, 1,900 ft (archaeological Feature 1, MEN-2149H), 2,000 ft (NRHP §7-8 narrative) and 'pushed out 3,000 feet' in August 1898 (Fort Bragg Advocate, 17 Aug 1898).",
@@ -7205,7 +7205,7 @@
       "confidence": "circa"
      },
      "summary": "Morgan Rock (pier crossed the rock; leveled shelf with in-situ wooden planks, Feature 3 of CA-MEN-3852H).",
-     "notes": "Waypoint source: GNIS 229055 Morgan Rock (Arch); NRHP §7: pier and trough chute alignment over Morgan Rock matches Peterson 1885 map — precision: place"
+     "notes": "Waypoint source: GNIS 229055 Morgan Rock (Arch); NRHP §7: pier and trough chute alignment over Morgan Rock matches Peterson 1885 map; precision: place"
     },
     {
      "id": "bear-harbor-first-landing-rail-line-at-m-coastal-terrace-rail-landing-area-15-acr",
@@ -7222,10 +7222,10 @@
       "confidence": "circa"
      },
      "summary": "Coastal-terrace rail/landing area (15-acre site, rail-to-pier transition = Feature 1).",
-     "notes": "Waypoint source: GNIS 1666467 Bear Harbor (Bay) as terrace anchor; NRHP §7: site 'west of Briceland Thorn Road and about 1,200 feet northwest of Orchard Camp' — precision: area; reconstructed"
+     "notes": "Waypoint source: GNIS 1666467 Bear Harbor (Bay) as terrace anchor; NRHP §7: site 'west of Briceland Thorn Road and about 1,200 feet northwest of Orchard Camp'; precision: area; reconstructed"
     }
    ],
-   "notes": "Distinct from the BH&ER: separate NRHP contributing site (MEN-3852H, 'lumber rail line, circa 1885 to 1889') at the first landing; the 1892-93 railroad served the second landing (MEN-2149H). Horse haulage is documented on the second landing's coastal stretch; motive power on the 1885-89 line is not stated — do not label it 'horse tram' as fact."
+   "notes": "Distinct from the BH&ER: separate NRHP contributing site (MEN-3852H, 'lumber rail line, circa 1885 to 1889') at the first landing; the 1892-93 railroad served the second landing (MEN-2149H). Horse haulage is documented on the second landing's coastal stretch; motive power on the 1885-89 line is not stated; do not label it 'horse tram' as fact."
   },
   {
    "id": "california-western-railroad-ex-fort-bragg-railroad-the-skunk",
@@ -7250,7 +7250,7 @@
       "confidence": "circa"
      },
      "summary": "Fort Bragg (mill site/depot).",
-     "notes": "Waypoint source: GNIS 1656027 Fort Bragg (Populated Place) — precision: place Opened 1885 as Fort Bragg Railroad (Fort Bragg Redwood Co., 6.6 mi up Pudding Creek to Glen Blair); renamed California Western Railroad & Navigation Co. 1905 under Union Lumber."
+     "notes": "Waypoint source: GNIS 1656027 Fort Bragg (Populated Place); precision: place Opened 1885 as Fort Bragg Railroad (Fort Bragg Redwood Co., 6.6 mi up Pudding Creek to Glen Blair); renamed California Western Railroad & Navigation Co. 1905 under Union Lumber."
     },
     {
      "id": "california-western-railroad-ex-fort-brag-northspur-mid-line-station-on-the-noyo-r",
@@ -7267,7 +7267,7 @@
       "confidence": "circa"
      },
      "summary": "Northspur (mid-line station on the Noyo River).",
-     "notes": "Waypoint source: GNIS 1659255 Northspur (Populated Place) — precision: place Opened 1885 as Fort Bragg Railroad (Fort Bragg Redwood Co., 6.6 mi up Pudding Creek to Glen Blair); renamed California Western Railroad & Navigation Co. 1905 under Union Lumber."
+     "notes": "Waypoint source: GNIS 1659255 Northspur (Populated Place); precision: place Opened 1885 as Fort Bragg Railroad (Fort Bragg Redwood Co., 6.6 mi up Pudding Creek to Glen Blair); renamed California Western Railroad & Navigation Co. 1905 under Union Lumber."
     },
     {
      "id": "california-western-railroad-ex-fort-brag-irmulco-irvine-muir-lumber-co-station",
@@ -7284,7 +7284,7 @@
       "confidence": "circa"
      },
      "summary": "Irmulco (Irvine & Muir Lumber Co. station).",
-     "notes": "Waypoint source: GNIS 1658833 Irmulco (Populated Place) — precision: place Opened 1885 as Fort Bragg Railroad (Fort Bragg Redwood Co., 6.6 mi up Pudding Creek to Glen Blair); renamed California Western Railroad & Navigation Co. 1905 under Union Lumber."
+     "notes": "Waypoint source: GNIS 1658833 Irmulco (Populated Place); precision: place Opened 1885 as Fort Bragg Railroad (Fort Bragg Redwood Co., 6.6 mi up Pudding Creek to Glen Blair); renamed California Western Railroad & Navigation Co. 1905 under Union Lumber."
     },
     {
      "id": "california-western-railroad-ex-fort-brag-willits-nwp-interchange-1911",
@@ -7301,7 +7301,7 @@
       "confidence": "circa"
      },
      "summary": "Willits (NWP interchange, 1911).",
-     "notes": "Waypoint source: GNIS 1652654 Willits (Populated Place) — precision: place Opened 1885 as Fort Bragg Railroad (Fort Bragg Redwood Co., 6.6 mi up Pudding Creek to Glen Blair); renamed California Western Railroad & Navigation Co. 1905 under Union Lumber."
+     "notes": "Waypoint source: GNIS 1652654 Willits (Populated Place); precision: place Opened 1885 as Fort Bragg Railroad (Fort Bragg Redwood Co., 6.6 mi up Pudding Creek to Glen Blair); renamed California Western Railroad & Navigation Co. 1905 under Union Lumber."
     }
    ],
    "notes": "Alignment: OpenStreetMap, 78 ways tagged 'California Western Railroad' (operator Sierra Northern Railway), joined from the Fort Bragg depot to Willits; 63.1 km as joined, before simplification, consistent with the line's 40 miles. Mapped geometry throughout: Fort Bragg, Pudding Creek, the Tunnel 1 crossover into the Noyo watershed at [39.44846,-123.76426], the Noyo canyon, and the summit horseshoe loops west of Willits. The 1885 original main ran up Pudding Creek to Glen Blair; the Noyo River alignment with its tunnel became the through main, and Pudding Creek became the Glen Blair branch (see Glen Blair route).",
@@ -7711,7 +7711,7 @@
       "confidence": "circa"
      },
      "summary": "Caspar mill (at Caspar Creek mouth).",
-     "notes": "Waypoint source: GNIS 1658232 Caspar (Populated Place); Caspar Creek mouth GNIS 220677 at 39.36184,-123.81808 — precision: place 1874 wooden-railed Jughandle RR (horse+mules) 1.5 mi north to Jug Handle Creek; 1875 first steam locomotive on the Mendocino coast; 1884 160-ft trestle over Jug Handle Creek."
+     "notes": "Waypoint source: GNIS 1658232 Caspar (Populated Place); Caspar Creek mouth GNIS 220677 at 39.36184,-123.81808; precision: place 1874 wooden-railed Jughandle RR (horse+mules) 1.5 mi north to Jug Handle Creek; 1875 first steam locomotive on the Mendocino coast; 1884 160-ft trestle over Jug Handle Creek."
     },
     {
      "id": "caspar-south-fork-eastern-railroad-caspa-jug-handle-creek-crossing-1884-160-ft-tr",
@@ -7728,7 +7728,7 @@
       "confidence": "circa"
      },
      "summary": "Jug Handle Creek crossing (1884 160-ft trestle; creek-mouth coordinate, trestle stood inland of it).",
-     "notes": "Waypoint source: GNIS 234098 Jug Handle Creek (Stream, mouth coords); Wikipedia CSF&E for the trestle — precision: area 1874 wooden-railed Jughandle RR (horse+mules) 1.5 mi north to Jug Handle Creek; 1875 first steam locomotive on the Mendocino coast; 1884 160-ft trestle over Jug Handle Creek."
+     "notes": "Waypoint source: GNIS 234098 Jug Handle Creek (Stream, mouth coords); Wikipedia CSF&E for the trestle; precision: area 1874 wooden-railed Jughandle RR (horse+mules) 1.5 mi north to Jug Handle Creek; 1875 first steam locomotive on the Mendocino coast; 1884 160-ft trestle over Jug Handle Creek."
     },
     {
      "id": "caspar-south-fork-eastern-railroad-caspa-south-fork-hare-creek-confluence-hare-cr",
@@ -7745,7 +7745,7 @@
       "confidence": "circa"
      },
      "summary": "South Fork Hare Creek confluence (Hare Creek watershed logging).",
-     "notes": "Waypoint source: GNIS 235014 South Fork Hare Creek (Stream) — precision: place 1874 wooden-railed Jughandle RR (horse+mules) 1.5 mi north to Jug Handle Creek; 1875 first steam locomotive on the Mendocino coast; 1884 160-ft trestle over Jug Handle Creek."
+     "notes": "Waypoint source: GNIS 235014 South Fork Hare Creek (Stream); precision: place 1874 wooden-railed Jughandle RR (horse+mules) 1.5 mi north to Jug Handle Creek; 1875 first steam locomotive on the Mendocino coast; 1884 160-ft trestle over Jug Handle Creek."
     },
     {
      "id": "caspar-south-fork-eastern-railroad-caspa-upper-hare-creek-drainage-6-km-up-the-cr",
@@ -7762,7 +7762,7 @@
       "confidence": "circa"
      },
      "summary": "Upper Hare Creek drainage (~6 km up the creek; '8 miles from the sawmill by 1890').",
-     "notes": "Waypoint source: NHD Hare Creek flowline point ~6 km upstream (hydro.nationalmap.gov) + Wikipedia mileage — precision: area; reconstructed 1874 wooden-railed Jughandle RR (horse+mules) 1.5 mi north to Jug Handle Creek; 1875 first steam locomotive on the Mendocino coast; 1884 160-ft trestle over Jug Handle Creek."
+     "notes": "Waypoint source: NHD Hare Creek flowline point ~6 km upstream (hydro.nationalmap.gov) + Wikipedia mileage; precision: area; reconstructed 1874 wooden-railed Jughandle RR (horse+mules) 1.5 mi north to Jug Handle Creek; 1875 first steam locomotive on the Mendocino coast; 1884 160-ft trestle over Jug Handle Creek."
     }
    ],
    "notes": "Alignment: USGS National Hydrography Dataset flowline of Caspar Creek from the tidewater mill at Caspar anchorage upstream ~11 km, then a 1.9 km connector over the low divide (the straight step [39.37593,-123.71673] to [39.3876,-123.73232]), then the upper Hare Creek flowline southeast to the camp country around -123.695. 18.1 km drawn. The divide connector into the Hare Creek watershed is conjectural in its exact crossing point; the creek corridors on either side are the sourced route. Ted Wurm, 'Mallets on the Mendocino Coast', is the standard monograph (not consulted directly). The 'South Fork' of the corporate name refers to the later push toward the South Fork Noyo watershed.",
@@ -8060,7 +8060,7 @@
       "confidence": "circa"
      },
      "summary": "Mendocino Lumber Co. mill at Big River mouth (lumber shipped from the bluff at the river mouth).",
-     "notes": "Waypoint source: GNIS 219234 Big River (Stream, mouth coords); Wikipedia: mill on the navigable Big River estuary — precision: place Railroad operations 1883-1931 (Wikipedia); upper-river steel line built from 1900 (first locomotive steamed 17 Aug 1900, krisweb Big River history)."
+     "notes": "Waypoint source: GNIS 219234 Big River (Stream, mouth coords); Wikipedia: mill on the navigable Big River estuary; precision: place Railroad operations 1883-1931 (Wikipedia); upper-river steel line built from 1900 (first locomotive steamed 17 Aug 1900, krisweb Big River history)."
     },
     {
      "id": "mendocino-lumber-co-railroad-big-river-mendocino-town-headland-shipping-point-a",
@@ -8077,7 +8077,7 @@
       "confidence": "circa"
      },
      "summary": "Mendocino town (headland shipping point above the mill).",
-     "notes": "Waypoint source: GNIS 1659106 Mendocino (Populated Place) — precision: place Railroad operations 1883-1931 (Wikipedia); upper-river steel line built from 1900 (first locomotive steamed 17 Aug 1900, krisweb Big River history)."
+     "notes": "Waypoint source: GNIS 1659106 Mendocino (Populated Place); precision: place Railroad operations 1883-1931 (Wikipedia); upper-river steel line built from 1900 (first locomotive steamed 17 Aug 1900, krisweb Big River history)."
     },
     {
      "id": "mendocino-lumber-co-railroad-big-river-little-north-fork-big-river-confluence-1",
@@ -8094,7 +8094,7 @@
       "confidence": "circa"
      },
      "summary": "Little North Fork Big River confluence (1912 railhead).",
-     "notes": "Waypoint source: GNIS 227311 Little North Fork Big River (Stream); krisweb: 'newly completed 3 mile railroad extension from Laguna Creek to the Little Northfork' — precision: place Railroad operations 1883-1931 (Wikipedia); upper-river steel line built from 1900 (first locomotive steamed 17 Aug 1900, krisweb Big River history)."
+     "notes": "Waypoint source: GNIS 227311 Little North Fork Big River (Stream); krisweb: 'newly completed 3 mile railroad extension from Laguna Creek to the Little Northfork'; precision: place Railroad operations 1883-1931 (Wikipedia); upper-river steel line built from 1900 (first locomotive steamed 17 Aug 1900, krisweb Big River history)."
     },
     {
      "id": "mendocino-lumber-co-railroad-big-river-laguna-creek-confluence-1900-railhead-ar",
@@ -8111,7 +8111,7 @@
       "confidence": "circa"
      },
      "summary": "Laguna Creek confluence (1900 railhead area; 'Fraser's landing to near Laguna Creek').",
-     "notes": "Waypoint source: GNIS 234124 Laguna Creek (Stream); krisweb Big River infrastructure notes 6 Jul 1900 — precision: place Railroad operations 1883-1931 (Wikipedia); upper-river steel line built from 1900 (first locomotive steamed 17 Aug 1900, krisweb Big River history)."
+     "notes": "Waypoint source: GNIS 234124 Laguna Creek (Stream); krisweb Big River infrastructure notes 6 Jul 1900; precision: place Railroad operations 1883-1931 (Wikipedia); upper-river steel line built from 1900 (first locomotive steamed 17 Aug 1900, krisweb Big River history)."
     }
    ],
    "notes": "Alignment: USGS National Hydrography Dataset flowline of Big River from the tidewater mill and boom at the river mouth (Mendocino), followed upstream and trimmed at 13.5 km. Rails ran along the north bank above tidewater; the river centerline is used as the corridor. The terminus at ~8.5 miles is approximate because railheads and camps moved progressively upstream over the company's life. Unusual layout: the railroad fed logs into the river for drives down to the mill pond at tidewater rather than hauling to the wharf.",
@@ -8353,7 +8353,7 @@
       "confidence": "circa"
      },
      "summary": "Albion mill & wharf (Albion River mouth).",
-     "notes": "Waypoint source: GNIS 218079 Albion River (Stream, mouth coords); Albion PPL GNIS 1657904 at 39.22352,-123.76864 — precision: place 1889 rails onto the 1,200-ft Albion wharf; Albion & Southeastern formed 1 Apr 1902 to extend toward the Navarro/Anderson Valley; renamed Fort Bragg & Southeastern 1905."
+     "notes": "Waypoint source: GNIS 218079 Albion River (Stream, mouth coords); Albion PPL GNIS 1657904 at 39.22352,-123.76864; precision: place 1889 rails onto the 1,200-ft Albion wharf; Albion & Southeastern formed 1 Apr 1902 to extend toward the Navarro/Anderson Valley; renamed Fort Bragg & Southeastern 1905."
     },
     {
      "id": "albion-lumber-co-line-albion-southeaster-albion-river-mid-valley-6-km-upriver",
@@ -8370,7 +8370,7 @@
       "confidence": "circa"
      },
      "summary": "Albion River mid-valley (~6 km upriver).",
-     "notes": "Waypoint source: NHD Albion River flowline point ~6 km upstream — precision: area; reconstructed 1889 rails onto the 1,200-ft Albion wharf; Albion & Southeastern formed 1 Apr 1902 to extend toward the Navarro/Anderson Valley; renamed Fort Bragg & Southeastern 1905."
+     "notes": "Waypoint source: NHD Albion River flowline point ~6 km upstream; precision: area; reconstructed 1889 rails onto the 1,200-ft Albion wharf; Albion & Southeastern formed 1 Apr 1902 to extend toward the Navarro/Anderson Valley; renamed Fort Bragg & Southeastern 1905."
     },
     {
      "id": "albion-lumber-co-line-albion-southeaster-keene-summit-divide-crossing-into-the-na",
@@ -8387,7 +8387,7 @@
       "confidence": "circa"
      },
      "summary": "Keene Summit (divide crossing into the Navarro watershed).",
-     "notes": "Waypoint source: GNIS 226449 Keene Summit (Gap); Wikipedia FB&SE: construction 'from Keene's Summit to Wendling' — precision: place 1889 rails onto the 1,200-ft Albion wharf; Albion & Southeastern formed 1 Apr 1902 to extend toward the Navarro/Anderson Valley; renamed Fort Bragg & Southeastern 1905."
+     "notes": "Waypoint source: GNIS 226449 Keene Summit (Gap); Wikipedia FB&SE: construction 'from Keene's Summit to Wendling'; precision: place 1889 rails onto the 1,200-ft Albion wharf; Albion & Southeastern formed 1 Apr 1902 to extend toward the Navarro/Anderson Valley; renamed Fort Bragg & Southeastern 1905."
     },
     {
      "id": "albion-lumber-co-line-albion-southeaster-wendling-navarro-mill-town-terminus-ande",
@@ -8404,7 +8404,7 @@
       "confidence": "circa"
      },
      "summary": "Wendling / Navarro (mill town terminus, Anderson Valley).",
-     "notes": "Waypoint source: GNIS 229429 Navarro (Populated Place); Wendling was renamed Navarro — precision: place 1889 rails onto the 1,200-ft Albion wharf; Albion & Southeastern formed 1 Apr 1902 to extend toward the Navarro/Anderson Valley; renamed Fort Bragg & Southeastern 1905."
+     "notes": "Waypoint source: GNIS 229429 Navarro (Populated Place); Wendling was renamed Navarro; precision: place 1889 rails onto the 1,200-ft Albion wharf; Albion & Southeastern formed 1 Apr 1902 to extend toward the Navarro/Anderson Valley; renamed Fort Bragg & Southeastern 1905."
     }
    ],
    "notes": "Alignment: USGS National Hydrography Dataset flowlines of the Albion River and South Fork Albion River from the tidewater mill up the valley; a ~2.6 km conjectural divide crossing from the upper South Fork ([39.23762,-123.60649]) to the Flynn Creek headwaters; Flynn Creek down to the North Fork Navarro River, then east; the final ~2.6 km into Navarro (Wendling, [39.1546,-123.5372]) drawn by hand. 40.2 km drawn, consistent with the ~25-mile Albion-to-Wendling line as completed in 1905. The Albion valley and Navarro valley segments are creek-corridor reconstructions; the divide crossing between the South Fork Albion and Flynn Creek is conjectural in its exact saddle. Despite the 1905 'Fort Bragg' name, the line never reached Fort Bragg; it was the Albion River line.",
@@ -8850,7 +8850,7 @@
       "confidence": "circa"
      },
      "summary": "Fort Bragg (mill/wharf end).",
-     "notes": "Waypoint source: GNIS 1656027 Fort Bragg — precision: place First Fort Bragg RR rails 1885; rails reached the Glen Blair mill 1887; Glen Blair mill operated 1886-1928 (part of Union Lumber from 1891)."
+     "notes": "Waypoint source: GNIS 1656027 Fort Bragg; precision: place First Fort Bragg RR rails 1885; rails reached the Glen Blair mill 1887; Glen Blair mill operated 1886-1928 (part of Union Lumber from 1891)."
     },
     {
      "id": "glen-blair-branch-fort-bragg-railroad-18-pudding-creek-mid-valley-4-km-up-glen-bl",
@@ -8867,7 +8867,7 @@
       "confidence": "circa"
      },
      "summary": "Pudding Creek mid-valley (~4 km up; Glen Blair Junction area on the branch).",
-     "notes": "Waypoint source: NHD Pudding Creek flowline point ~4 km upstream; skunktrain.com locates Glen Blair Junction on Pudding Creek Rd — precision: area; reconstructed First Fort Bragg RR rails 1885; rails reached the Glen Blair mill 1887; Glen Blair mill operated 1886-1928 (part of Union Lumber from 1891)."
+     "notes": "Waypoint source: NHD Pudding Creek flowline point ~4 km upstream; skunktrain.com locates Glen Blair Junction on Pudding Creek Rd; precision: area; reconstructed First Fort Bragg RR rails 1885; rails reached the Glen Blair mill 1887; Glen Blair mill operated 1886-1928 (part of Union Lumber from 1891)."
     },
     {
      "id": "glen-blair-branch-fort-bragg-railroad-18-glenblair-mill-town-6-6-rail-miles-up-pu",
@@ -8884,7 +8884,7 @@
       "confidence": "circa"
      },
      "summary": "Glenblair (mill town, 6.6 rail-miles up Pudding Creek).",
-     "notes": "Waypoint source: GNIS 1658616 Glenblair (Populated Place); mcmrhs.org/skunktrain: 'location of the mill is 6.6 miles by rail up Pudding Creek' — precision: place First Fort Bragg RR rails 1885; rails reached the Glen Blair mill 1887; Glen Blair mill operated 1886-1928 (part of Union Lumber from 1891)."
+     "notes": "Waypoint source: GNIS 1658616 Glenblair (Populated Place); mcmrhs.org/skunktrain: 'location of the mill is 6.6 miles by rail up Pudding Creek'; precision: place First Fort Bragg RR rails 1885; rails reached the Glen Blair mill 1887; Glen Blair mill operated 1886-1928 (part of Union Lumber from 1891)."
     }
    ],
    "notes": "Alignment: the junction is taken from the OpenStreetMap California Western geometry where the mapped main line leaves Pudding Creek for Tunnel 1 (39.4485,-123.7643, within 77 m of the NHD creek line); the branch then follows the National Hydrography Dataset flowline of Pudding Creek upstream for 5.2 km. The junction is where today's mapped Skunk Train alignment turns away from Pudding Creek. The terminus is placed 5.2 km up the creek per the roughly 3-mile branch length in California Western accounts; the Glen Blair townsite coordinates could not be independently checked, so the last kilometer is approximate. GNIS spells the place 'Glenblair'. The Glen Blair company also ran its own logging trackage above the mill (not mapped).",
@@ -9030,7 +9030,7 @@
       "confidence": "circa"
      },
      "summary": "Usal wharf & mill (Usal Creek mouth).",
-     "notes": "Waypoint source: GNIS 236939 Usal Creek (Stream, mouth coords); Wikipedia 'Lost Coast': 'sawmill and 1,600-foot wharf at the mouth of Usal Creek in 1889' — precision: place Mill and 1,600-ft wharf built 1889 at Usal Creek mouth (Robert Dollar bought in 1888-89); railroad ran ~3 mi up Usal Creek."
+     "notes": "Waypoint source: GNIS 236939 Usal Creek (Stream, mouth coords); Wikipedia 'Lost Coast': 'sawmill and 1,600-foot wharf at the mouth of Usal Creek in 1889'; precision: place Mill and 1,600-ft wharf built 1889 at Usal Creek mouth (Robert Dollar bought in 1888-89); railroad ran ~3 mi up Usal Creek."
     },
     {
      "id": "usal-railroad-usal-redwood-co-robert-dol-usal-creek-valley-2-mi-up",
@@ -9047,7 +9047,7 @@
       "confidence": "circa"
      },
      "summary": "Usal Creek valley (~2 mi up).",
-     "notes": "Waypoint source: NHD Usal Creek flowline point ~3.2 km upstream — precision: area; reconstructed Mill and 1,600-ft wharf built 1889 at Usal Creek mouth (Robert Dollar bought in 1888-89); railroad ran ~3 mi up Usal Creek."
+     "notes": "Waypoint source: NHD Usal Creek flowline point ~3.2 km upstream; precision: area; reconstructed Mill and 1,600-ft wharf built 1889 at Usal Creek mouth (Robert Dollar bought in 1888-89); railroad ran ~3 mi up Usal Creek."
     },
     {
      "id": "usal-railroad-usal-redwood-co-robert-dol-upper-railhead-3-mi-up-usal-creek",
@@ -9064,7 +9064,7 @@
       "confidence": "circa"
      },
      "summary": "Upper railhead (~3 mi up Usal Creek).",
-     "notes": "Waypoint source: NHD Usal Creek flowline point ~4.8 km upstream; Wikipedia 'Lost Coast': 'a railroad for transporting logs extended three miles up Usal Creek' — precision: area; placed from the written description. Mill and 1,600-ft wharf built 1889 at Usal Creek mouth (Robert Dollar bought in 1888-89); railroad ran ~3 mi up Usal Creek."
+     "notes": "Waypoint source: NHD Usal Creek flowline point ~4.8 km upstream; Wikipedia 'Lost Coast': 'a railroad for transporting logs extended three miles up Usal Creek'; precision: area; placed from the written description. Mill and 1,600-ft wharf built 1889 at Usal Creek mouth (Robert Dollar bought in 1888-89); railroad ran ~3 mi up Usal Creek."
     }
    ],
    "notes": "Alignment: NHD flowline GNIS 'Usal Creek' from the beach and wharf site at Usal cove, followed upstream and trimmed at 5.5 km (~3.4 mi). Wharf point at the creek mouth; the mill stood just upstream. Creek centerline used as the corridor for the roughly 3-mile line; terminus approximate. Usal townsite itself is not a GNIS feature; Usal Rock GNIS 236940 (39.83238 area) marks the cove. The doghole MPDF covers 'Monroe Landing (Hale's Grove/Usal Landing)' south of Usal as a separate later port.",
@@ -9234,7 +9234,7 @@
       "confidence": "circa"
      },
      "summary": "Crescent City wharf & Hobbs Wall mill.",
-     "notes": "Waypoint source: GNIS 277494 Crescent City (Populated Place) — precision: place (wharf on the bay at town) Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894' — dates conflict, report both."
+     "notes": "Waypoint source: GNIS 277494 Crescent City (Populated Place); precision: place (wharf on the bay at town) Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894'; dates conflict, report both."
     },
     {
      "id": "crescent-city-smith-river-railroad-hobbs-elk-valley",
@@ -9251,7 +9251,7 @@
       "confidence": "circa"
      },
      "summary": "Elk Valley.",
-     "notes": "Waypoint source: GNIS 223129 Elk Valley (Valley, Del Norte) — precision: place Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894' — dates conflict, report both."
+     "notes": "Waypoint source: GNIS 223129 Elk Valley (Valley, Del Norte); precision: place Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894'; dates conflict, report both."
     },
     {
      "id": "crescent-city-smith-river-railroad-hobbs-lake-earl-east-side-1870-lake-earl-mill-",
@@ -9268,7 +9268,7 @@
       "confidence": "circa"
      },
      "summary": "Lake Earl (east side; 1870 Lake Earl mill of Crescent City Mill & Transportation Co.).",
-     "notes": "Waypoint source: GNIS 222843 Lake Earl (Lake); Del Norte County Historical Society economic history — precision: area (lake feature, line passed east of it) Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894' — dates conflict, report both."
+     "notes": "Waypoint source: GNIS 222843 Lake Earl (Lake); Del Norte County Historical Society economic history; precision: area (lake feature, line passed east of it) Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894'; dates conflict, report both."
     },
     {
      "id": "crescent-city-smith-river-railroad-hobbs-fort-dick-branch-terminus-north-of-lake-",
@@ -9285,7 +9285,7 @@
       "confidence": "circa"
      },
      "summary": "Fort Dick (branch terminus north of Lake Earl).",
-     "notes": "Waypoint source: GNIS 223696 Fort Dick (Populated Place); wx4.org '2.6 Fort Dick branch, north of Lake Earl' — precision: place Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894' — dates conflict, report both."
+     "notes": "Waypoint source: GNIS 223696 Fort Dick (Populated Place); wx4.org '2.6 Fort Dick branch, north of Lake Earl'; precision: place Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894'; dates conflict, report both."
     },
     {
      "id": "crescent-city-smith-river-railroad-hobbs-smith-river-south-bank-main-line-railhea",
@@ -9302,7 +9302,7 @@
       "confidence": "circa"
      },
      "summary": "Smith River, south bank (main-line railhead; town of Smith River).",
-     "notes": "Waypoint source: GNIS 1659799 Smith River (Populated Place); JPR 'As It Was': rails 'extended from Crescent City out to the south bank of the Smith River' — precision: place Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894' — dates conflict, report both."
+     "notes": "Waypoint source: GNIS 1659799 Smith River (Populated Place); JPR 'As It Was': rails 'extended from Crescent City out to the south bank of the Smith River'; precision: place Initial ~5 mi operating 1884 (wx4.org); NPS Redwood history says the 12-mi Smith River line was 'built in the period 1890-1894'; dates conflict, report both."
     }
    ],
    "notes": "Alignment: the wharf-to-town leg is traced by hand northeast from the Crescent City wharf; the Elk Valley leg follows the National Hydrography Dataset flowline of Elk Creek (Del Norte County) northeast through Elk Valley, trimmed near the mill site. OpenStreetMap has no historic trace here. 6.4 km trunk drawn: wharf, through town, up Elk Valley to the mill area. The town leg is conjectural street-level routing. The northern branch toward Lake Earl and Smith River (via Fort Dick) is not drawn. Hobbs, Wall & Co. owned ~8,700 acres between Crescent City and Smith River; the line doubled as a popular passenger picnic railway.",
@@ -9399,7 +9399,7 @@
    "stops": [
     {
      "id": "arcata-mad-river-railroad-ex-union-plank-arcata-plaza-wharf-ran-2-mi-11-000-ft-so",
-     "name": "Arcata (plaza; wharf ran ~2 mi / 11,000 ft south into Humboldt Bay — wharf-end coords not established, see gaps)",
+     "name": "Arcata (plaza; wharf ran ~2 mi / 11,000 ft south into Humboldt Bay; wharf-end coords not established, see gaps)",
      "type": "rail-point",
      "coords": [
       40.86652,
@@ -9411,8 +9411,8 @@
       "display": "Union Plank Walk, Rail Track & Wharf Co. incorporated 15 Dec 1854",
       "confidence": "circa"
      },
-     "summary": "Arcata (plaza; wharf ran ~2 mi / 11,000 ft south into Humboldt Bay — wharf-end coords not established, see gaps).",
-     "notes": "Waypoint source: GNIS 277471 Arcata (Populated Place); pacificng.com A&MR page for the wharf — precision: place Union Plank Walk, Rail Track & Wharf Co. incorporated 15 Dec 1854 (horse-powered, along an 11,000-ft wharf into Humboldt Bay and across the marsh into Union/Arcata — oldest railroad operation in."
+     "summary": "Arcata (plaza; wharf ran ~2 mi / 11,000 ft south into Humboldt Bay; wharf-end coords not established, see gaps).",
+     "notes": "Waypoint source: GNIS 277471 Arcata (Populated Place); pacificng.com A&MR page for the wharf; precision: place Union Plank Walk, Rail Track & Wharf Co. incorporated 15 Dec 1854 (horse-powered, along an 11,000-ft wharf into Humboldt Bay and across the marsh into Union/Arcata; oldest railroad operation in."
     },
     {
      "id": "arcata-mad-river-railroad-ex-union-plank-korblex-junction-mad-river-crossing-area",
@@ -9429,7 +9429,7 @@
       "confidence": "circa"
      },
      "summary": "Korblex (junction, Mad River crossing area).",
-     "notes": "Waypoint source: GNIS 1658921 Korblex (Populated Place) — precision: place Union Plank Walk, Rail Track & Wharf Co. incorporated 15 Dec 1854 (horse-powered, along an 11,000-ft wharf into Humboldt Bay and across the marsh into Union/Arcata — oldest railroad operation in."
+     "notes": "Waypoint source: GNIS 1658921 Korblex (Populated Place); precision: place Union Plank Walk, Rail Track & Wharf Co. incorporated 15 Dec 1854 (horse-powered, along an 11,000-ft wharf into Humboldt Bay and across the marsh into Union/Arcata; oldest railroad operation in."
     },
     {
      "id": "arcata-mad-river-railroad-ex-union-plank-blue-lake-chl-842-marker-at-blue-lake-mu",
@@ -9446,7 +9446,7 @@
       "confidence": "circa"
      },
      "summary": "Blue Lake (CHL 842 marker at Blue Lake Museum/depot).",
-     "notes": "Waypoint source: californiahistoricallandmarks.com CHL #842 GPS 40.8814888,-123.9909138 — precision: exact (marker) Union Plank Walk, Rail Track & Wharf Co. incorporated 15 Dec 1854 (horse-powered, along an 11,000-ft wharf into Humboldt Bay and across the marsh into Union/Arcata — oldest railroad operation in."
+     "notes": "Waypoint source: californiahistoricallandmarks.com CHL #842 GPS 40.8814888,-123.9909138; precision: exact (marker) Union Plank Walk, Rail Track & Wharf Co. incorporated 15 Dec 1854 (horse-powered, along an 11,000-ft wharf into Humboldt Bay and across the marsh into Union/Arcata; oldest railroad operation in."
     },
     {
      "id": "arcata-mad-river-railroad-ex-union-plank-korbel-terminus-north-fork-mad-river-mil",
@@ -9463,7 +9463,7 @@
       "confidence": "circa"
      },
      "summary": "Korbel (terminus, North Fork Mad River mills).",
-     "notes": "Waypoint source: GNIS 1658920 Korbel (Populated Place) — precision: place Union Plank Walk, Rail Track & Wharf Co. incorporated 15 Dec 1854 (horse-powered, along an 11,000-ft wharf into Humboldt Bay and across the marsh into Union/Arcata — oldest railroad operation in."
+     "notes": "Waypoint source: GNIS 1658920 Korbel (Populated Place); precision: place Union Plank Walk, Rail Track & Wharf Co. incorporated 15 Dec 1854 (horse-powered, along an 11,000-ft wharf into Humboldt Bay and across the marsh into Union/Arcata; oldest railroad operation in."
     }
    ],
    "notes": "Alignment: OpenStreetMap abandoned and disused ways, including one tagged 'Arcata and Mad River Railroad', the 'Annie & Mary Bridge', and connected logging-railroad ways, joined from Arcata to Korbel; one 3.4 km unmapped gap across the Arcata bottoms is bridged with a straight line ([40.87946,-124.08479] to [40.90501,-124.06917], the Warren Creek corridor), and the bay wharf approach is added by hand. 20 km. The path passes Glendale (40.903,-124.041), the Annie & Mary bridge site, and Blue Lake (40.884,-123.994) on the way to Korbel on the North Fork Mad River. The wharf leg into Humboldt Bay is reconstructed. The 1854 plank-walk/wharf horse tramway is the 'oldest railroad in California' claim usually cited for Arcata (CHL 842 marker text: 'the oldest line on the north coast').",
@@ -9681,7 +9681,7 @@
       "confidence": "circa"
      },
      "summary": "Scotia (Pacific Lumber mill; earlier Forestville).",
-     "notes": "Waypoint source: GNIS 232715 Scotia (Census) — precision: place Chartered Nov 1882 by Pacific Lumber; operations 1885; completed across the Scotia Bluffs to Alton 20 Aug 1885."
+     "notes": "Waypoint source: GNIS 232715 Scotia (Census); precision: place Chartered Nov 1882 by Pacific Lumber; operations 1885; completed across the Scotia Bluffs to Alton 20 Aug 1885."
     },
     {
      "id": "humboldt-bay-eel-river-railroad-pacific--alton-junction-with-eel-river-eureka-rr-",
@@ -9698,7 +9698,7 @@
       "confidence": "circa"
      },
      "summary": "Alton (junction with Eel River & Eureka RR, 1885).",
-     "notes": "Waypoint source: GNIS 1655796 Alton (Populated Place); Wikipedia 'Eel River and Eureka Railroad' — precision: place Chartered Nov 1882 by Pacific Lumber; operations 1885; completed across the Scotia Bluffs to Alton 20 Aug 1885."
+     "notes": "Waypoint source: GNIS 1655796 Alton (Populated Place); Wikipedia 'Eel River and Eureka Railroad'; precision: place Chartered Nov 1882 by Pacific Lumber; operations 1885; completed across the Scotia Bluffs to Alton 20 Aug 1885."
     },
     {
      "id": "humboldt-bay-eel-river-railroad-pacific--fortuna",
@@ -9715,7 +9715,7 @@
       "confidence": "circa"
      },
      "summary": "Fortuna.",
-     "notes": "Waypoint source: GNIS 277520 Fortuna (Populated Place) — precision: place Chartered Nov 1882 by Pacific Lumber; operations 1885; completed across the Scotia Bluffs to Alton 20 Aug 1885."
+     "notes": "Waypoint source: GNIS 277520 Fortuna (Populated Place); precision: place Chartered Nov 1882 by Pacific Lumber; operations 1885; completed across the Scotia Bluffs to Alton 20 Aug 1885."
     },
     {
      "id": "humboldt-bay-eel-river-railroad-pacific--fields-landing-deep-water-shipping-point",
@@ -9732,7 +9732,7 @@
       "confidence": "circa"
      },
      "summary": "Fields Landing (deep-water shipping point on Humboldt Bay).",
-     "notes": "Waypoint source: GNIS 1656012 Fields Landing (Populated Place) — precision: place Chartered Nov 1882 by Pacific Lumber; operations 1885; completed across the Scotia Bluffs to Alton 20 Aug 1885."
+     "notes": "Waypoint source: GNIS 1656012 Fields Landing (Populated Place); precision: place Chartered Nov 1882 by Pacific Lumber; operations 1885; completed across the Scotia Bluffs to Alton 20 Aug 1885."
     }
    ],
    "notes": "Alignment: OpenStreetMap ways of the Northwestern Pacific 'Humboldt Bay Block' (rail, disused and abandoned), joined from Scotia to Fields Landing (35.7 km, one 1.1 km gap bridged near Alton) and from Fields Landing to Bucksport (two gaps totaling 1.7 km bridged), trimmed at Bucksport. 42.3 km on the surviving NWP corridor, which directly overlies the 1880s-1900s HB&ER/Pacific Lumber route: Scotia mill, down the Eel past Alton (junction of the Carlotta branch, not drawn), through Fortuna and Loleta, around Table Bluff to Fields Landing, ending at Bucksport. This corridor became the NWP main; the Scotia Bluffs stretch was notoriously unstable ('Our Doomed Railroad', Lost Coast Outpost).",
@@ -10006,7 +10006,7 @@
       "confidence": "circa"
      },
      "summary": "Bucksport (Humboldt Bay railhead).",
-     "notes": "Waypoint source: GNIS 1655852 Bucksport (Populated Place) — precision: place Company records incl. Bucksport & Elk River Railroad Co. span ca. 1884-1941 (OAC finding aid); 1881-82 newspapers report steam logging at Salmon Creek and a planned railroad to Elk River."
+     "notes": "Waypoint source: GNIS 1655852 Bucksport (Populated Place); precision: place Company records incl. Bucksport & Elk River Railroad Co. span ca. 1884-1941 (OAC finding aid); 1881-82 newspapers report steam logging at Salmon Creek and a planned railroad to Elk River."
     },
     {
      "id": "dolbeer-carson-lumber-co-bucksport-elk-r-elk-river-valley-settlement",
@@ -10023,7 +10023,7 @@
       "confidence": "circa"
      },
      "summary": "Elk River (valley settlement).",
-     "notes": "Waypoint source: GNIS 223125 Elk River (Populated Place) — precision: place Company records incl. Bucksport & Elk River Railroad Co. span ca. 1884-1941 (OAC finding aid); 1881-82 newspapers report steam logging at Salmon Creek and a planned railroad to Elk River."
+     "notes": "Waypoint source: GNIS 223125 Elk River (Populated Place); precision: place Company records incl. Bucksport & Elk River Railroad Co. span ca. 1884-1941 (OAC finding aid); 1881-82 newspapers report steam logging at Salmon Creek and a planned railroad to Elk River."
     },
     {
      "id": "dolbeer-carson-lumber-co-bucksport-elk-r-north-fork-elk-river-confluence-1930s-lo",
@@ -10040,7 +10040,7 @@
       "confidence": "circa"
      },
      "summary": "North Fork Elk River confluence (1930s logging railhead direction).",
-     "notes": "Waypoint source: GNIS 255115 North Fork Elk River (Stream); Calisphere 1934 photo captions (not read) — precision: area; reconstructed Company records incl. Bucksport & Elk River Railroad Co. span ca. 1884-1941 (OAC finding aid); 1881-82 newspapers report steam logging at Salmon Creek and a planned railroad to Elk River."
+     "notes": "Waypoint source: GNIS 255115 North Fork Elk River (Stream); Calisphere 1934 photo captions (not read); precision: area; reconstructed Company records incl. Bucksport & Elk River Railroad Co. span ca. 1884-1941 (OAC finding aid); 1881-82 newspapers report steam logging at Salmon Creek and a planned railroad to Elk River."
     }
    ],
    "notes": "Alignment: drawn by hand from Bucksport along the bay shore to the Elk River mouth; then the National Hydrography Dataset flowlines of the Elk River (mainstem) and South Fork Elk River to Falk at 40.6895,-124.1308 (Wikipedia article coordinates; the South Fork flowline passes 74 m from the townsite, the North Fork over 1 km away). 21.3 km including creek meanders. Today's BLM Elk River Trail into Headwaters Forest Reserve overlies the grade near Falk. The creek centerline stands in for the grade, which ran on the adjacent valley floor; the Bucksport shore lead-in is reconstructed. John Dolbeer patented the steam donkey (1881-82, first used in D&C's Salmon Creek operations). D&C's mill was on the Eureka waterfront (Eureka GNIS 277605: 40.80208,-124.16369). Their separate Humboldt Northern Railway (sold 1927 to Little River Redwood) is a different, more northerly line.",
@@ -10358,7 +10358,7 @@
       "confidence": "circa"
      },
      "summary": "Salt Point (quarry outcrops; cut stone and tool marks still visible).",
-     "notes": "Waypoint source: GNIS 232328 Salt Point (Cape) — precision: place Quarrying from 1853-55 ('as early as 1855 stone was cut on site and transported from a pier' — doghole MPDF)."
+     "notes": "Waypoint source: GNIS 232328 Salt Point (Cape); precision: place Quarrying from 1853-55 ('as early as 1855 stone was cut on site and transported from a pier', doghole MPDF)."
     },
     {
      "id": "salt-point-horse-railroad-quarry-mill-to-gerstle-cove-landing-two-trough-chutes-o",
@@ -10375,7 +10375,7 @@
       "confidence": "circa"
      },
      "summary": "Gerstle Cove landing (two trough chutes on the western side; eyebolts in the rocks).",
-     "notes": "Waypoint source: GNIS 224133 Gerstle Cove (Bay); doghole MPDF Salt Point Landing section — precision: place Quarrying from 1853-55 ('as early as 1855 stone was cut on site and transported from a pier' — doghole MPDF)."
+     "notes": "Waypoint source: GNIS 224133 Gerstle Cove (Bay); doghole MPDF Salt Point Landing section; precision: place Quarrying from 1853-55 ('as early as 1855 stone was cut on site and transported from a pier', doghole MPDF)."
     }
    ],
    "notes": "Alignment: drawn by hand: OpenStreetMap has no trace, and a National Hydrography Dataset search of the Salt Point area returned no feature named Miller Gulch. A straight terrace alignment from the Miller Gulch mill area to the Gerstle Cove landing, conjectural throughout. The mill area is placed at the gulch ~1.5 km northwest of the cove. The 1850s activity documented here is quarrying and a pier (MPDF); the rail feature documented by Wikipedia and park literature is the horse-drawn railroad of the Miller sawmill era (1870s), and Wikipedia makes no 'first railroad in California' claim. An 1850s railroad at Salt Point is unverified.",
@@ -10425,7 +10425,7 @@
       "confidence": "circa"
      },
      "summary": "Tram north end near the Duncan mill / Wrights Beach area.",
-     "notes": "Waypoint source: GNIS 238197 Wrights Beach (Beach); MPDF: 'network of horse drawn trams a mile south within the Wright Ranch' — precision: area; placed from the written description. Mill built 1860 near the south side of the Russian River mouth; horse-drawn trams moved lumber ~1 mile through Wright Ranch to the chutes on Duncans Point."
+     "notes": "Waypoint source: GNIS 238197 Wrights Beach (Beach); MPDF: 'network of horse drawn trams a mile south within the Wright Ranch'; precision: area; placed from the written description. Mill built 1860 near the south side of the Russian River mouth; horse-drawn trams moved lumber ~1 mile through Wright Ranch to the chutes on Duncans Point."
     },
     {
      "id": "duncans-landing-horse-tram-duncans-mills-duncans-point-chute-infrastructure-on-th",
@@ -10442,7 +10442,7 @@
       "confidence": "circa"
      },
      "summary": "Duncans Point (chute infrastructure on the headland).",
-     "notes": "Waypoint source: GNIS 222718 Duncans Point (Cape); MPDF: route 'connected with the infrastructure out on Duncans Point' — precision: place Mill built 1860 near the south side of the Russian River mouth; horse-drawn trams moved lumber ~1 mile through Wright Ranch to the chutes on Duncans Point."
+     "notes": "Waypoint source: GNIS 222718 Duncans Point (Cape); MPDF: route 'connected with the infrastructure out on Duncans Point'; precision: place Mill built 1860 near the south side of the Russian River mouth; horse-drawn trams moved lumber ~1 mile through Wright Ranch to the chutes on Duncans Point."
     },
     {
      "id": "duncans-landing-horse-tram-duncans-mills-duncans-cove-two-trough-chutes-projectin",
@@ -10459,7 +10459,7 @@
       "confidence": "circa"
      },
      "summary": "Duncans Cove (Duncans Cove (a pair of trough chutes shown running south over the cove on the 1876 chart)).",
-     "notes": "Waypoint source: GNIS 1723325 Duncans Cove (Bay); MPDF Duncan's Landing section — precision: place Mill built 1860 near the south side of the Russian River mouth; horse-drawn trams moved lumber ~1 mile through Wright Ranch to the chutes on Duncans Point."
+     "notes": "Waypoint source: GNIS 1723325 Duncans Cove (Bay); MPDF Duncan's Landing section; precision: place Mill built 1860 near the south side of the Russian River mouth; horse-drawn trams moved lumber ~1 mile through Wright Ranch to the chutes on Duncans Point."
     }
    ],
    "notes": "Alignment: drawn by hand, parallel to the coast on the marine terrace (today's Highway 1 bench), ending at Duncan's Landing cove (38.3927,-123.0947); ~1 mile, per the project's research. The landing endpoint is firm (Duncan's Landing/Death Rock, Sonoma Coast SP); the mill endpoint is approximate, placed ~1 mile north on the terrace. A horse-drawn, narrow-gauge, coast-parallel headland railway. The Duncans moved their mill upriver to Duncans Mills in 1877 when the NPC arrived.",
@@ -10513,7 +10513,7 @@
       "confidence": "circa"
      },
      "summary": "Sausalito (ferry pier terminal).",
-     "notes": "Waypoint source: GNIS 277597 Sausalito (Populated Place) — precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
+     "notes": "Waypoint source: GNIS 277597 Sausalito (Populated Place); precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
     },
     {
      "id": "north-pacific-coast-railroad-sausalito-d-point-reyes-station",
@@ -10530,7 +10530,7 @@
       "confidence": "circa"
      },
      "summary": "Point Reyes Station.",
-     "notes": "Waypoint source: GNIS 1659413 Point Reyes Station (Populated Place) — precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
+     "notes": "Waypoint source: GNIS 1659413 Point Reyes Station (Populated Place); precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
     },
     {
      "id": "north-pacific-coast-railroad-sausalito-d-tomales-railhead-jan-1875-east-shore-of-",
@@ -10547,7 +10547,7 @@
       "confidence": "circa"
      },
      "summary": "Tomales (railhead Jan 1875; east shore of Tomales Bay route).",
-     "notes": "Waypoint source: GNIS 236439 Tomales (Populated Place) — precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
+     "notes": "Waypoint source: GNIS 236439 Tomales (Populated Place); precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
     },
     {
      "id": "north-pacific-coast-railroad-sausalito-d-valley-ford-into-sonoma-county",
@@ -10564,7 +10564,7 @@
       "confidence": "circa"
      },
      "summary": "Valley Ford (into Sonoma County).",
-     "notes": "Waypoint source: GNIS 236972 Valley Ford (Populated Place) — precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
+     "notes": "Waypoint source: GNIS 236972 Valley Ford (Populated Place); precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
     },
     {
      "id": "north-pacific-coast-railroad-sausalito-d-occidental-howards-redwood-belt-crossing",
@@ -10581,7 +10581,7 @@
       "confidence": "circa"
      },
      "summary": "Occidental (Howards; redwood belt crossing).",
-     "notes": "Waypoint source: GNIS 277568 Occidental (Populated Place) — precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
+     "notes": "Waypoint source: GNIS 277568 Occidental (Populated Place); precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
     },
     {
      "id": "north-pacific-coast-railroad-sausalito-d-duncans-mills-russian-river-terminus-187",
@@ -10598,7 +10598,7 @@
       "confidence": "circa"
      },
      "summary": "Duncans Mills (Russian River terminus, 1877).",
-     "notes": "Waypoint source: GNIS 222722 Duncans Mills (Populated Place) — precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
+     "notes": "Waypoint source: GNIS 222722 Duncans Mills (Populated Place); precision: place Built 1874-77; opened Sausalito-Tomales Jan 1875; reached the Russian River and Duncans Mills 1877 (Cazadero extension 1886); ~93 mi with ferry connection to San Francisco."
     }
    ],
    "notes": "Alignment: mostly OpenStreetMap abandoned-railway ways over the NPC grade, joined in stages (Sausalito shore path, Alto tunnel corridor, old Corte Madera depot at Menke Park, Larkspur, Kentfield, Ross, San Anselmo, Fairfax, White's Hill, Lagunitas Creek/Cross Marin Trail, Tocaloma, Point Reyes Station, the Tomales Bay east shore, Keys Creek valley to Tomales, and on to Valley Ford); a 3 km unmapped gap through San Geronimo is bridged; Valley Ford to Freestone and Occidental is traced by hand on the road corridors that parallel the grade; Occidental to Monte Rio follows the Dutch Bill Creek flowline and Monte Rio to Duncans Mills the Russian River flowline (USGS National Hydrography Dataset). 113.6 km, simplified so that chords do not cut across Richardson or Tomales Bays. Documented (mapped abandoned grade) for roughly Sausalito to Valley Ford; the San Geronimo gap, Valley Ford to Occidental, and the Dutch Bill Creek and Russian River legs are reconstructed. Included as the rail alternative that undercut the Sonoma coast doghole trade (Duncan's Landing chutes abandoned by 1889; Davidson 1889 via the MPDF).",
@@ -11106,7 +11106,7 @@
     "Hale's Grove Landing",
     "Usal Landing (alias only)"
    ],
-   "summary": "Location unknown — south of Usal, possibly within Sinkyone Wilderness SP. the Ukiah Republican Press reported the Monroe Lumber Co. putting up a new pier at the Devilbliss Ranch in 1904; newspaper cargoes of shingles, lumber, and laths 1905-1911. The alias 'Usal Landing' does not mean Usal wharf proper.",
+   "summary": "Location unknown: south of Usal, possibly within Sinkyone Wilderness SP. the Ukiah Republican Press reported the Monroe Lumber Co. putting up a new pier at the Devilbliss Ranch in 1904; newspaper cargoes of shingles, lumber, and laths 1905-1911. The alias 'Usal Landing' does not mean Usal wharf proper.",
    "cargo": [
     "posts & split stuff",
     "redwood lumber"
@@ -11308,7 +11308,7 @@
     "Slide Rock",
     "Scoutt's Landing"
    ],
-   "summary": "Location undetermined. A 20-year franchise of 100 ft of shore was granted to Lew Gerlock in 1870. Jackson places it north of Saunders'; shares the same unnamed-chute chart evidence as Buster's — possibly the same site.",
+   "summary": "Location undetermined. A 20-year franchise of 100 ft of shore was granted to Lew Gerlock in 1870. Jackson places it north of Saunders'; shares the same unnamed-chute chart evidence as Buster's, possibly the same site.",
    "cargo": [],
    "company": [],
    "facts": [],

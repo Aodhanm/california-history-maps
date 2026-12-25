@@ -9,7 +9,7 @@
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "reg-121-the-jacum-battle-capitanejo-charagui-defeats-the",
-     "name": "The Jacum battle — capitanejo Charagui defeats the San Diego column"
+     "name": "The Jacum battle · capitanejo Charagui defeats the San Diego column"
     }
    ]
   },
@@ -21,13 +21,13 @@
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "estanislao-s-first-revolt-sanchez-defeated",
-     "name": "Estanislao's First Revolt — Sánchez Defeated"
+     "name": "Estanislao's First Revolt · Sánchez Defeated"
     },
     {
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "estanislao-s-revolt-vallejo-s-expedition",
-     "name": "Estanislao's Revolt — Vallejo's Expedition"
+     "name": "Estanislao's Revolt · Vallejo's Expedition"
     },
     {
      "map": "military-engagements",
@@ -117,7 +117,7 @@
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "reg-120-punitive-battle-near-san-juan-bautista-death-of",
-     "name": "Punitive battle near San Juan Bautista — death of captain 'Talholostl'[?]"
+     "name": "Punitive battle near San Juan Bautista · death of captain 'Talholostl'[?]"
     }
    ]
   },
@@ -147,13 +147,13 @@
      "map": "bodega-ross-corridor",
      "map_title": "The Bodega–Ross Corridor",
      "id": "guirmenes-intel-on-bodega-keep-this-indian-happy",
-     "name": "Guirmenes Intel on Bodega — \"Keep This Indian Happy\""
+     "name": "Guirmenes Intel on Bodega · \"Keep This Indian Happy\""
     },
     {
      "map": "borderlands-frontier",
      "map_title": "The Bay Area Imperial Frontier",
      "id": "guirmenes-intel-on-bodega-keep-this-indian-happy",
-     "name": "Guirmenes Intel on Bodega — \"Keep This Indian Happy\""
+     "name": "Guirmenes Intel on Bodega · \"Keep This Indian Happy\""
     }
    ]
   },
@@ -165,7 +165,7 @@
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "fages-battle-of-october-20",
-     "name": "Fages — Battle of October 20"
+     "name": "Fages · Battle of October 20"
     },
     {
      "map": "military-engagements",
@@ -305,7 +305,7 @@
   },
   {
    "name": "Kumeyaay",
-   "blurb": "The peoples of the San Diego frontier, from the 1775 destruction of the mission to the Jacum battle of 1837 — on both sides of the presidio's wars.",
+   "blurb": "The peoples of the San Diego frontier, from the 1775 destruction of the mission to the Jacum battle of 1837, on both sides of the presidio's wars.",
    "pins": [
     {
      "map": "military-engagements",
@@ -401,13 +401,13 @@
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "fages-el-canelo-skirmish",
-     "name": "Fages — El Canelo Skirmish"
+     "name": "Fages · El Canelo Skirmish"
     },
     {
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "fages-battle-of-october-20",
-     "name": "Fages — Battle of October 20"
+     "name": "Fages · Battle of October 20"
     },
     {
      "map": "military-engagements",
@@ -437,19 +437,19 @@
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "chumash-revolt-santa-ines",
-     "name": "Chumash Revolt — Santa Inés"
+     "name": "Chumash Revolt · Santa Inés"
     },
     {
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "chumash-revolt-la-purisima-seized",
-     "name": "Chumash Revolt — La Purísima Seized"
+     "name": "Chumash Revolt · La Purísima Seized"
     },
     {
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "chumash-revolt-santa-barbara",
-     "name": "Chumash Revolt — Santa Barbara"
+     "name": "Chumash Revolt · Santa Barbara"
     },
     {
      "map": "military-engagements",
@@ -587,7 +587,7 @@
      "map": "bodega-ross-corridor",
      "map_title": "The Bodega–Ross Corridor",
      "id": "farallon-islands-russian-sealing-station",
-     "name": "Farallon Islands — Russian Sealing Station"
+     "name": "Farallon Islands · Russian Sealing Station"
     },
     {
      "map": "bodega-ross-corridor",
@@ -629,7 +629,7 @@
      "map": "borderlands-frontier",
      "map_title": "The Bay Area Imperial Frontier",
      "id": "farallon-islands-russian-sealing-station",
-     "name": "Farallon Islands — Russian Sealing Station"
+     "name": "Farallon Islands · Russian Sealing Station"
     },
     {
      "map": "borderlands-frontier",
