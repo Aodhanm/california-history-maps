@@ -902,9 +902,9 @@
   {
    "station": "Ballast Point fog bell (list of new fog signals)",
    "report_year": "1891",
-   "page": "in the 'new fog signals' list between the p. 9 and p. 12 running heads; the intervening page numbers are not legible in the OCR and I did not pull this leaf's image",
+   "page": "in the 'new fog signals' list between the p. 9 and p. 12 running heads; the intervening page numbers are not legible in the OCR, and this leaf's image was not pulled",
    "quote": "Ballast Point, entrance to San Diego Bay, California.\u2014A bell struck by machinery, August 1, 1890.",
-   "establishes": "The Board's summary list dates the Ballast Point fog bell to 1 August 1890, four days earlier than the 5 August 1890 date its own Twelfth District narrative gives for the light. NOTE: this quotation is from OCR only and is NOT image-verified; the internal discrepancy with p. 156 is in the printed report, not an artifact I can rule out without the leaf image.",
+   "establishes": "The Board's summary list dates the Ballast Point fog bell to 1 August 1890, four days earlier than the 5 August 1890 date its own Twelfth District narrative gives for the light. NOTE: this quotation is from OCR only and is NOT image-verified; the internal discrepancy with p. 156 is in the printed report, not an artifact that can be ruled out without the leaf image.",
    "identifier": "annualreportlig03statgoog"
   }
  ],
@@ -1168,7 +1168,7 @@
    "report_year": "1891",
    "page": "p. 157 (image-verified)",
    "quote": "795. San Luis Obispo, near Port Harford, seacoast of California.\u2014The pipe line to convey water from Pecho Creek to the station, commenced in the last fiscal year, was completed in August, and by it an ample supply of good water was obtained. During the winter the heavy rains brought down large quantities of earth and other d\u00e9bris, which clogged the dam and pipes.",
-   "establishes": "By FY1891 San Luis Obispo was an operating station undergoing water-supply work \u2014 i.e. it was established before this report. NULL on the establishment date: no volume I obtained contains the Board's statement of when the San Luis Obispo light was first exhibited. The nearest indirect evidence is the Bodega Head recommendation reprinted in the 1891 report (p. 159) and again in 1893 (p. 166), which describes 'an engine house, such as is being constructed at San Luis Obispo, with duplicate steam fog-signal whistles, and two single dwellings for the keepers, one to have a tower for the light, as at San Luis Obispo' \u2014 stale boilerplate first written while the station was still building. Board station number 795 (1891); 15 (1901).",
+   "establishes": "By FY1891 San Luis Obispo was an operating station undergoing water-supply work \u2014 i.e. it was established before this report. NULL on the establishment date: no volume obtained contains the Board's statement of when the San Luis Obispo light was first exhibited. The nearest indirect evidence is the Bodega Head recommendation reprinted in the 1891 report (p. 159) and again in 1893 (p. 166), which describes 'an engine house, such as is being constructed at San Luis Obispo, with duplicate steam fog-signal whistles, and two single dwellings for the keepers, one to have a tower for the light, as at San Luis Obispo' \u2014 stale boilerplate first written while the station was still building. Board station number 795 (1891); 15 (1901).",
    "identifier": "annualreportlig03statgoog"
   }
  ],
@@ -1188,7 +1188,7 @@
    "report_year": "1891",
    "page": "p. 158 (image-verified)",
    "quote": "797. Point Sur, seacoast of California.\u2014Great trouble was experienced in keeping the rain from driving through the porous stone of which the dwelling walls are built. To prevent this, the Sylvester process, consisting of alternate washes of alum and soap, was tried, but with only partial success.",
-   "establishes": "Point Sur was an operating station by FY1891, with porous-stone dwelling walls that leaked; the Sylvester process (alternate alum and soap washes) was tried on them. NULL on the establishment date: Point Sur appears in every volume I obtained only under repairs, water supply, road-building and fog-signal running hours \u2014 no volume in hand contains the Board's statement of the 1889 first lighting, which belongs to the FY1889 or FY1890 report. Board station number 797 (1891); 859 (1893); 892 (1895); 993 (1896); 17 (1901).",
+   "establishes": "Point Sur was an operating station by FY1891, with porous-stone dwelling walls that leaked; the Sylvester process (alternate alum and soap washes) was tried on them. NULL on the establishment date: Point Sur appears in every volume obtained only under repairs, water supply, road-building and fog-signal running hours \u2014 no volume in hand contains the Board's statement of the 1889 first lighting, which belongs to the FY1889 or FY1890 report. Board station number 797 (1891); 859 (1893); 892 (1895); 993 (1896); 17 (1901).",
    "identifier": "annualreportlig03statgoog"
   }
  ],
@@ -1357,7 +1357,7 @@
    "identifier": "reportsdepartme03commgoog",
    "page": "690",
    "quote": "LIGHTS DISCONTINUED DURING THE FISCAL YEAR 1917. [158 lights, including float lights.] ... 18th ... Mare Island, Cal.",
-   "establishes": "Mare Island appears as a table row among lights discontinued in FY1917 (18th lighthouse district). CAUTION: this is a table entry, not a sentence, and the OCR of the district column in this table is badly garbled, so the district assignment is my reading rather than a clean transcription. It also sits one day on the other side of the line from the FY1918 narrative, which dates the discontinuance to 1 July 1917 (the first day of FY1918). Treat the FY1918 p. 567 sentence as the authoritative agency statement and this table as corroboration only."
+   "establishes": "Mare Island appears as a table row among lights discontinued in FY1917 (18th lighthouse district). CAUTION: this is a table entry, not a sentence, and the OCR of the district column in this table is badly garbled, so the district assignment is a reading rather than a clean transcription. It also sits one day on the other side of the line from the FY1918 narrative, which dates the discontinuance to 1 July 1917 (the first day of FY1918). Treat the FY1918 p. 567 sentence as the authoritative agency statement and this table as corroboration only."
   },
   {
    "station": "Mare Island",
@@ -1491,7 +1491,7 @@
    "identifier": "reportsdepartme00labogoog",
    "page": "559",
    "quote": "No. 1. Fort Point fog-signal, Cal.\u2014For the substitution of a first-class fog-signal to replace the present Daboll trumpet at the Fort Point light-station, Cal., $11,000. The present fog-signal at Fort Point, which is inadequate for this important station, is to be installed to replace the present bell fog-signal at Southampton Shoal light-station.",
-   "establishes": "Southampton Shoal Light Station was in operation with a BELL fog signal by FY1910, and the Board planned to hand it Fort Point's cast-off Daboll trumpet. This is the earliest statement in the volumes I obtained that shows the station as a working light-station rather than a construction project."
+   "establishes": "Southampton Shoal Light Station was in operation with a BELL fog signal by FY1910, and the Board planned to hand it Fort Point's cast-off Daboll trumpet. This is the earliest statement in the volumes obtained that shows the station as a working light-station rather than a construction project."
   }
  ],
  "Mile Rocks": [

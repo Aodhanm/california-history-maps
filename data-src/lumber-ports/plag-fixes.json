@@ -3,7 +3,7 @@
   "id": "walsh-landing",
   "field": "summary",
   "our_text": "Local history states timber harvested in the surrounding area was loaded from the bluffs onto doghole schooners for San Francisco",
-  "source": "Ocean Cove Campground & Store, 'History of Ocean Cove', https://www.oceancove.org/?page_id=219 (fetched via Wayback; source reads 'Timber was harvested in the surrounding area, then loaded from the bluffs onto \"Dog Hole\" schooners, and sent to San Francisco' — our sentence is the source's with only three function words changed; it evaded the n-gram scan)",
+  "source": "Ocean Cove Campground & Store, 'History of Ocean Cove', https://www.oceancove.org/?page_id=219 (fetched via Wayback; source reads 'Timber was harvested in the surrounding area, then loaded from the bluffs onto \"Dog Hole\" schooners, and sent to San Francisco' — the map's sentence is the source's with only three function words changed; it evaded the n-gram scan)",
   "fix_type": "quote_and_cite",
   "fix": "The Ocean Cove local history states: 'Timber was harvested in the surrounding area, then loaded from the bluffs onto \"Dog Hole\" schooners, and sent to San Francisco'"
  },
@@ -91,7 +91,7 @@
   "id": "timber-cove-landing",
   "field": "summary",
   "our_text": "the first such apparatus in the area",
-  "source": "NOAA GFNMS, doghole_timbercove.html ('a lumber chute built sometime that decade making it the first such apparatus in the area') — NOAA's exact words, outside our quotation marks though '(NOAA)' follows",
+  "source": "NOAA GFNMS, doghole_timbercove.html ('a lumber chute built sometime that decade making it the first such apparatus in the area') — NOAA's exact words, outside the map's quotation marks though '(NOAA)' follows",
   "fix_type": "quote_and_cite",
   "fix": "'the first such apparatus in the area'"
  },
@@ -275,7 +275,7 @@
   "id": "shelter-cove",
   "field": "facts:Operators",
   "our_text": "'people packed their wool and produce a distance north to Shelter Cove for shipment since that was their only option' - Mendocino Beacon 1 Jan 1881, in Bear Harbor NR",
-  "source": "Bear Harbor Landing NRHP nomination PDF (ohp.parks.ca.gov ..._Bear%20Harbor%20Landing_REDACTED.pdf). The sentence is the NOMINATION'S OWN unquoted narrative (\"as people at the time packed their wool and produce...\"), which merely cites (Mendocino Beacon, 1 January 1881); our version credits the Beacon with the NR authors' words and silently drops 'at the time'",
+  "source": "Bear Harbor Landing NRHP nomination PDF (ohp.parks.ca.gov ..._Bear%20Harbor%20Landing_REDACTED.pdf). The sentence is the NOMINATION'S OWN unquoted narrative (\"as people at the time packed their wool and produce...\"), which merely cites (Mendocino Beacon, 1 January 1881); the map's version credits the Beacon with the NR authors' words and silently drops 'at the time'",
   "fix_type": "quote_and_cite",
   "fix": "'people at the time packed their wool and produce a distance north to Shelter Cove for shipment since that was their only option' - Bear Harbor NR narrative (citing Mendocino Beacon 1 Jan 1881)"
  },
@@ -291,7 +291,7 @@
   "id": "crescent-city",
   "field": "facts:Operators",
   "our_text": "'the main business artery of the county'",
-  "source": "Bearss, Redwood NP history basic data, ch. 10c (nps.gov/parkhistory/online_books/redw/history10c.htm): 'Hobbs, Wall was \"termed the main business artery of the county.\"' - our quote marks are present but carry no attribution",
+  "source": "Bearss, Redwood NP history basic data, ch. 10c (nps.gov/parkhistory/online_books/redw/history10c.htm): 'Hobbs, Wall was \"termed the main business artery of the county.\"' - the map's quote marks are present but carry no attribution",
   "fix_type": "quote_and_cite",
   "fix": "'termed the main business artery of the county' (quoted in Bearss)"
  },
@@ -307,7 +307,7 @@
   "id": "san-francisco-lumber-wharves-and-yards-the-receiving-end",
   "field": "facts:Operators",
   "our_text": "'one of the powerful San Francisco lumber companies'",
-  "source": "Bear Harbor Landing NR nomination: \"partnered with George H. Collins to form Higgins and Collins, one of the powerful San Francisco lumber companies of the time\" - quoted but unattributed in our field",
+  "source": "Bear Harbor Landing NR nomination: \"partnered with George H. Collins to form Higgins and Collins, one of the powerful San Francisco lumber companies of the time\" - quoted but unattributed in the map's field",
   "fix_type": "quote_and_cite",
   "fix": "'one of the powerful San Francisco lumber companies of the time' (Bear Harbor NR)"
  },
@@ -315,7 +315,7 @@
   "id": "a-o-nuevo-point-new-year-wharf-crescent-bay-cove-beach",
   "field": "facts:Loading",
   "our_text": "southeast gales periodically cut away the sandy beach and shoaled the berth",
-  "source": "Davidson 1889 (cihm_15816): \"the southeast gales cut away the sandy beach and shoal the anchorage so that only the lightest vessels can load\" - the tail is quoted in our text but this lead-in run is not",
+  "source": "Davidson 1889 (cihm_15816): \"the southeast gales cut away the sandy beach and shoal the anchorage so that only the lightest vessels can load\" - the tail is quoted in the map's text but this lead-in run is not",
   "fix_type": "rewrite",
   "fix": "southeast gales periodically stripped the beach sand away and shoaled the berth"
  },
@@ -323,7 +323,7 @@
   "id": "lumber-ports-sources.html",
   "field": "section-3 (four-tier port classification)",
   "our_text": "vessels over ~200 tons were generally too large for the dogholes",
-  "source": "NorCal Doghole Ports MPDF draft: \"Vessels over 200 tons were generally too big to enter most doghole ports (Jackson 1977:10)\" - our sentence keeps the MPDF's skeleton while citing Jackson",
+  "source": "NorCal Doghole Ports MPDF draft: \"Vessels over 200 tons were generally too big to enter most doghole ports (Jackson 1977:10)\" - the map's sentence keeps the MPDF's skeleton while citing Jackson",
   "fix_type": "rewrite",
   "fix": "the dogholes generally could not take a vessel much over 200 tons"
  }
