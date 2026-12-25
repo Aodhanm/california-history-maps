@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Data integrity check for California History Maps. Run before any commit touching data/.
+"""Data integrity check for the Atlas of Alta California. Run before any commit touching data/.
 
 Checks every data/*.json against the schema's hard rules:
  - unique feature ids (site-wide, since permalinks are per page but ids double as anchors)

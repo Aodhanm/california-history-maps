@@ -1,4 +1,4 @@
-# California History Maps
+# Atlas of Alta California
 
 **Live: https://maps.archivesofcalifornia.com/**
 

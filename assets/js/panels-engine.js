@@ -543,7 +543,7 @@
     var url = location.href.split('#')[0];
     var titleEl = document.getElementById('map-title');
     var title = titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : document.title;
-    var txt = 'Coyne, Aodhan. \u201c' + title + '.\u201d California History Maps. ' +
+    var txt = 'Coyne, Aodhan. \u201c' + title + '.\u201d Atlas of Alta California. ' +
       'Interactive map. Last updated ' + (lastUpdated || today) + '. ' + url +
       ' (accessed ' + today + ').';
     var box = document.getElementById('cite-box');

@@ -616,9 +616,9 @@ def build(sets, w2m, m2w, unmatched, total_atoms):
     A = P.append
     A('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">')
     A('<meta name="viewport" content="width=device-width, initial-scale=1">')
-    A('<title>Sources &amp; Method &#183; California History Maps</title>')
-    A('<meta name="description" content="The full source apparatus for every map on '
-      'California History Maps: the archives, printed primary sources, datasets and '
+    A('<title>Sources &amp; Method &#183; Atlas of Alta California</title>')
+    A('<meta name="description" content="The full source apparatus for every map in the '
+      'Atlas of Alta California: the archives, printed primary sources, datasets and '
       'scholarship each map is built on, and which map uses which.">')
     A('<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">')
     A('<link rel="stylesheet" href="../assets/css/site.css">')
@@ -646,7 +646,7 @@ ul.works .caveat { display: block; margin-top: 0.3rem; font-size: 0.86rem; font-
 .mapsec .meta { color: #6b6257; font-size: 0.82rem; }
 </style>""")
     A('</head>\n<body>')
-    A('<header class="site-header">\n  <a class="brand" href="../index.html">California History Maps</a>')
+    A('<header class="site-header">\n  <a class="brand" href="../index.html">Atlas of Alta California</a>')
     A('  <nav aria-label="Site">\n    <a href="../index.html">Maps</a>\n'
       '    <a href="../gallery/index.html">Gallery</a>\n'
       '    <a href="../index.html#about">About</a>\n'
