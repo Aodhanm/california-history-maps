@@ -36,7 +36,8 @@
 .hero .kb img { filter: sepia(.2) saturate(.94) brightness(.93); }
 .hero .scrim { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, rgba(16, 11, 7, .5) 0, rgba(16, 11, 7, .22) 80px, rgba(16, 11, 7, 0) 160px), radial-gradient(ellipse 68% 84% at 0% 100%, rgba(26, 16, 8, .8) 0%, rgba(26, 16, 8, .62) 34%, rgba(26, 16, 8, .27) 60%, rgba(26, 16, 8, 0) 82%); }
 .hero-in { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding-bottom: clamp(2.6rem, 7.5vh, 4.6rem); }
-.hero h1 { font: 360 clamp(2.6rem, 5.1vw, 4.45rem)/1.02 var(--serif); letter-spacing: -.02em; max-width: 11.2em; color: #fff; text-shadow: 0 2px 24px rgba(10, 6, 3, .4), 0 1px 3px rgba(10, 6, 3, .4); text-wrap: balance; }
+.hero h1 { font: 360 clamp(2.6rem, 5.1vw, 4.45rem)/1.02 var(--serif); letter-spacing: -.02em; max-width: 13em; color: #fff; text-shadow: 0 2px 24px rgba(10, 6, 3, .4), 0 1px 3px rgba(10, 6, 3, .4); text-wrap: balance; }
+.hero-sub { margin: .75rem 0 0; max-width: 30em; font: 400 clamp(1.3rem, 2.05vw, 1.8rem)/1.2 var(--serif); letter-spacing: -.008em; color: #fff; text-shadow: 0 1px 14px rgba(10, 6, 3, .55), 0 1px 3px rgba(10, 6, 3, .4); text-wrap: balance; }
 .hero-lede { margin: 1.15rem 0 1.65rem; max-width: 31rem; font: 400 1.2rem/1.5 var(--serif); color: rgba(255, 255, 255, .95); text-shadow: 0 1px 12px rgba(10, 6, 3, .6); }
 .hero-go { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.6rem; }
 .hero-more { display: inline-flex; align-items: center; gap: .45rem; color: #fff; font: 600 .96rem/1.2 var(--sans); text-decoration: none; text-shadow: 0 1px 10px rgba(10, 6, 3, .7); border-bottom: 1px solid rgba(255, 255, 255, .5); padding-bottom: .18rem; }
@@ -284,6 +285,7 @@ path.ext { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw .9s va
   .hero .scrim { background: linear-gradient(180deg, rgba(16, 11, 7, .55) 0, rgba(16, 11, 7, .2) 100px, rgba(16, 11, 7, 0) 160px), linear-gradient(0deg, rgba(16, 11, 7, .8) 0%, rgba(16, 11, 7, .62) 36%, rgba(16, 11, 7, .2) 60%, rgba(16, 11, 7, 0) 74%); }
   .hero-in { padding-bottom: 1.6rem; }
   .hero h1 { font-size: 2.3rem; line-height: 1.04; }
+  .hero-sub { font-size: 1.22rem; margin-top: .55rem; }
   .hero-lede { font-size: 1.04rem; margin: .8rem 0 1.15rem; }
   .hero-go { gap: .8rem 1.2rem; }
   .stats { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: .2rem 1.5rem; margin-top: 1.15rem; padding-top: .75rem; font-size: .8rem; line-height: 1.25; }
