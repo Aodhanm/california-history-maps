@@ -13,7 +13,7 @@
  ],
  "zoom": 6,
  "cite_key": "secularization",
- "last_updated": "2026-10-16",
+ "last_updated": "2026-12-24",
  "layers": [
   {
    "id": "decrees",
@@ -220,7 +220,7 @@
    "coord_precision": "place",
    "type": "document",
    "layer": "decrees",
-   "summary": "The general secularization decree from Mexico: ALL the republic's missions to be secularized within four months. It reached California as Figueroa and the Diputación were already drafting their own, more gradual machinery.",
+   "summary": "The general secularization decree from Mexico: all the republic's missions to be secularized within four months. It reached California as Figueroa and the Diputación were already drafting their own, more gradual machinery.",
    "result": "",
    "quote": null,
    "sources": [

@@ -80,7 +80,7 @@
  "zoom": 6,
  "hover_labels": true,
  "legend_note": "534 of 813 claims mapped, 529 of them with a reconstructed boundary and 5 by point; the rest are indexed by land case. Boundaries: ECAI/UCSD survey reconstruction. Records: Hoffman 1862 + Bancroft. Not for legal or boundary determination.",
- "last_updated": "2026-08-23",
+ "last_updated": "2026-12-24",
  "features": [
   {
    "id": "rancho-san-gabriel",

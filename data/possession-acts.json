@@ -14,7 +14,7 @@
  "zoom": 3,
  "symbol_min_zoom": 6,
  "cite_key": "possession-acts",
- "last_updated": "2026-10-28",
+ "last_updated": "2026-12-24",
  "layers": [
   {
    "id": "spain",
@@ -973,7 +973,7 @@
     "sovereign-act",
     "pre1600"
    ],
-   "notes": "Also note the negative at San Miguel (San Diego Bay), 28 Sept - 3 Oct 1542: the surviving relación records NO act of possession there, despite the later tradition; and at the Bahía de los Pinos (Monterey Bay, mid-Nov 1542) possession was intended but the surf prevented a landing (Wagner p. 74; index 'Possession intended, 178')"
+   "notes": "Also note the negative at San Miguel (San Diego Bay), 28 Sept - 3 Oct 1542: the surviving relación records no act of possession there, despite the later tradition; and at the Bahía de los Pinos (Monterey Bay, mid-Nov 1542) possession was intended but the surf prevented a landing (Wagner p. 74; index 'Possession intended, 178')"
   },
   {
    "id": "1579-06-17-drake-post-plate-and-sixpence-at-nova",
@@ -1012,7 +1012,7 @@
      "url": null
     },
     {
-     "citation": "Bolton, \"Francis Drake's Plate of Brass,\" CHSQ 16 (1937); the plate. PROVEN HOAX 1977; cite only historiographically.",
+     "citation": "Bolton, \"Francis Drake's Plate of Brass,\" CHSQ 16 (1937); the plate. Proven a hoax, 1977; cite only historiographically.",
      "ca_record": null,
      "ia_leaf_url": null,
      "url": null
@@ -1157,7 +1157,7 @@
      "url": "https://www.jstor.org/stable/25613599"
     },
     {
-     "citation": "Wagner, Spanish Voyages (1929), ch. IX, pp. 154-167 (translation incl. the Declaración, possession passage at p. 158); Appendix No. XI, FACSIMILE of the Declaración of Cermeño, pp. 505-532; bibliographical note p. 368. Translation plus photographic facsimile of the Declaración.",
+     "citation": "Wagner, Spanish Voyages (1929), ch. IX, pp. 154-167 (translation incl. the Declaración, possession passage at p. 158); Appendix No. XI, facsimile of the Declaración of Cermeño, pp. 505-532; bibliographical note p. 368. Translation plus photographic facsimile of the Declaración.",
      "ca_record": null,
      "ia_leaf_url": null,
      "url": "https://archive.org/details/spanishvoyagesto0000henr"
@@ -1291,7 +1291,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Renaming of Cortés's Bahía de Santa Cruz as 'La Paz' because the Guaycura/Pericú received the Spaniards peacefully; a town was laid out and occupied ca. 13 Sept - 28 Oct 1596. NO separate formal act of sovereign possession at La Paz is documented in the printed extracts of Vizcaíno's relación consulted; the sovereign claim had been made days earlier at San Felipe for the whole 'kingdom'",
+   "summary": "Renaming of Cortés's Bahía de Santa Cruz as 'La Paz' because the Guaycura/Pericú received the Spaniards peacefully; a town was laid out and occupied ca. 13 Sept - 28 Oct 1596. No separate formal act of sovereign possession at La Paz is documented in the printed extracts of Vizcaíno's relación consulted; the sovereign claim had been made days earlier at San Felipe for the whole 'kingdom'",
    "result": "naming-only",
    "facts": [
     [
@@ -1418,7 +1418,7 @@
   },
   {
    "id": "1602-11-10-puerto-de-san-diego-naming-mass-of-th",
-   "name": "Puerto de San Diego (naming; mass of the feast of San Diego. NO act of possession)",
+   "name": "Puerto de San Diego (naming; mass of the feast of San Diego. No act of possession)",
    "date": {
     "iso": "1602-11-10",
     "display": "1602-11-10 (arrival) and 1602-11-12 (mass per the diary; Bolton notes the date confusion; junta on the 11th per the Libro Diario, feast of San Diego de Alcalá = 13 Nov)",
@@ -1433,7 +1433,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "A hut was built ashore and mass was said 'in celebration of the feast of Señor San Diego', after which the general held a council on refitting; the bay (Cabrillo's San Miguel) was renamed San Diego. The official diary records NO act of possession, no standard, no notarial instrument; a mass and a naming only",
+   "summary": "A hut was built ashore and mass was said 'in celebration of the feast of Señor San Diego', after which the general held a council on refitting; the bay (Cabrillo's San Miguel) was renamed San Diego. The official diary records no act of possession, no standard, no notarial instrument; a mass and a naming only",
    "result": "naming-only",
    "facts": [
     [
@@ -1504,7 +1504,7 @@
   },
   {
    "id": "1602-12-16-puerto-de-monterey-naming-in-honor-of",
-   "name": "Puerto de Monterey (naming in honor of Viceroy Conde de Monterrey; mass under the great oak. NO act of possession recorded)",
+   "name": "Puerto de Monterey (naming in honor of Viceroy Conde de Monterrey; mass under the great oak. No act of possession recorded)",
    "date": {
     "iso": "1602-12-16",
     "display": "1602-12-16 (anchored 7 p.m.) and 1602-12-17 (landing, hut/arbor under 'una gran encina', masses; junta on dispatching the Santo Tomás; the almiranta sailed 29 Dec 1602)",
@@ -1519,7 +1519,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Diary (AGI México 372): hut made by 'a great oak near the shore', mass said, the port found 'the best port that could be desired'; port named Monterey for the viceroy. Ascensión (Ayer MS 1038, trans. Wagner pp. 242-245): a large tent-church set up 'under the shade of a very large live-oak', Mass of the Holy Ghost sung, then the junta that sent the Santo Tomás home with the sick and the reports/charts. NO possession formula, standard, cross-raising as claim, or escritura appears in the diary, the Libro Diario, Vizcaíno's letter of 28 Dec 1602 written at Monterey, or either Ascensión account",
+   "summary": "Diary (AGI México 372): hut made by 'a great oak near the shore', mass said, the port found 'the best port that could be desired'; port named Monterey for the viceroy. Ascensión (Ayer MS 1038, trans. Wagner pp. 242-245): a large tent-church set up 'under the shade of a very large live-oak', Mass of the Holy Ghost sung, then the junta that sent the Santo Tomás home with the sick and the reports/charts. No possession formula, standard, cross-raising as claim, or escritura appears in the diary, the Libro Diario, Vizcaíno's letter of 28 Dec 1602 written at Monterey, or either Ascensión account",
    "result": "naming-only",
    "facts": [
     [
@@ -1714,7 +1714,7 @@
     "sovereign-act",
     "census"
    ],
-   "notes": "Pin offset ~4–6 km for display (site overlaps its neighbors); documented site = 24.16, -110.31. | Vivas were for CARLOS II (Bolton, Kino I:39-40). Servín 1963 prints \"Charles III,\" a misprint; it should not be quoted The permalink for this entry keeps its original slug; the act's date of record is 5 April 1683."
+   "notes": "Pin offset ~4–6 km for display (site overlaps its neighbors); documented site = 24.16, -110.31. | Vivas were for Carlos II (Bolton, Kino I:39-40). Servín 1963 prints \"Charles III,\" a misprint; it should not be quoted The permalink for this entry keeps its original slug; the act's date of record is 5 April 1683."
   },
   {
    "id": "1683-10-l-san-bruno-gulf-coast-c-26-5n-north-of-",
@@ -1998,7 +1998,7 @@
     "sovereign-act",
     "altacal"
    ],
-   "notes": "THE INSTRUMENT SURVIVES in at least two archival copies: the signed autos sent to the viceroy (AGN Californias, old vol. 76) and a certified copy sent via Croix to Spain (AGI Guadalajara 417, old 104-3-3). Chapman heads the AGI copy '9 June' with Fages certifying 11 June; Bolton's two independent listings date the act 3 June with certificates 3 and 11 June; i.e., instrument of 3 June, certifications 9/11 June. Bolton (1926) listed the instrument among unpublished manuscripts, but its text is printed in Engelhardt, Missions and Missionaries II, and is quoted in this entry. Old-to-new signature equivalence 104-3-3 = Guadalajara 417 rests on exact content match (same expediente, same Portolá/Fages/Serra/Costansó letters); one step short of a printed concordance, so treat as very-high-confidence inferred. The PARES catalogue could not be reached, so Guadalajara 417's digitization status is UNKNOWN, not negative. AGN's modern Repositorio (Californias fondo digitised per-expediente) does not surface the autos at item level in either modern vol. 66 or modern vol. 76; the ramo was renumbered after 1913 and the autos were not relocated; no images."
+   "notes": "The instrument survives in at least two archival copies: the signed autos sent to the viceroy (AGN Californias, old vol. 76) and a certified copy sent via Croix to Spain (AGI Guadalajara 417, old 104-3-3). Chapman heads the AGI copy '9 June' with Fages certifying 11 June; Bolton's two independent listings date the act 3 June with certificates 3 and 11 June; i.e., instrument of 3 June, certifications 9/11 June. Bolton (1926) listed the instrument among unpublished manuscripts, but its text is printed in Engelhardt, Missions and Missionaries II, and is quoted in this entry. Old-to-new signature equivalence 104-3-3 = Guadalajara 417 rests on exact content match (same expediente, same Portolá/Fages/Serra/Costansó letters); one step short of a printed concordance, so treat as very-high-confidence inferred. The PARES catalogue could not be reached, so Guadalajara 417's digitization status is unknown, not negative. AGN's modern Repositorio (Californias fondo digitised per-expediente) does not surface the autos at item level in either modern vol. 66 or modern vol. 76; the ramo was renumbered after 1913 and the autos were not relocated; no images."
   },
   {
    "id": "1775-06-11-puerto-de-la-santisima-trinidad",
@@ -2417,7 +2417,7 @@
    ],
    "sources": [
     {
-     "citation": "Wagner's intro, CHSQ 9:3 (1930), 205. Contradicted by the eyewitness 1775 record (scurvy crew, canoe smashed, no recorded landing ceremony) and by Cook, Flood Tide 83 ('four formal acts of possession far to the north' = Trinidad, Grenville, Remedios, Bucareli). Enter as a retrospective viceregal CLAIM, not a verified act; but a census built for this project cannot omit the row.",
+     "citation": "Wagner's intro, CHSQ 9:3 (1930), 205. Contradicted by the eyewitness 1775 record (scurvy crew, canoe smashed, no recorded landing ceremony) and by Cook, Flood Tide 83 ('four formal acts of possession far to the north' = Trinidad, Grenville, Remedios, Bucareli). Treated here as a retrospective viceregal claim, not a verified act; the 1793 claim itself is documented, so it is mapped as a claim.",
      "ca_record": null,
      "ia_leaf_url": null,
      "url": null
@@ -2502,7 +2502,7 @@
      "url": "https://archive.org/details/anzascaliforniae01bolt"
     },
     {
-     "citation": "Palóu, Historical Memoirs of New California, trans. Bolton (1926), vol. IV, pp. 125-127 (ceremony; arrival and layout at pp. 121-125) - pages per the NPS Presidio of San Francisco Historic Resource Study footnotes 39, 44, 45. Eyewitness DESCRIPTION in English translation (vol. IV not on IA)",
+     "citation": "Palóu, Historical Memoirs of New California, trans. Bolton (1926), vol. IV, pp. 125-127 (ceremony; arrival and layout at pp. 121-125) - pages per the NPS Presidio of San Francisco Historic Resource Study footnotes 39, 44, 45. Eyewitness description in English translation (vol. IV not on IA)",
      "ca_record": null,
      "ia_leaf_url": null,
      "url": "https://www.nps.gov/prsf/learn/historyculture/loader.cfm?csModule=security%2Fgetfile&PageID=141683"
@@ -2543,7 +2543,7 @@
    "facts": [
     [
      "Actors",
-     "Fr. Francisco Palóu (sang mass, preached; first minister, with Fr. Pedro Benito Cambón); Lt. José Joaquín Moraga and the presidio troops; Capt. Fernando Quirós, officers and crew of the San Carlos; Frs. Nocedal and Peña. Performed WITHOUT the authorization of Capt. Rivera y Moncada, which never arrived ('Thus Rivera's opposition was ignored'. Bolton)"
+     "Fr. Francisco Palóu (sang mass, preached; first minister, with Fr. Pedro Benito Cambón); Lt. José Joaquín Moraga and the presidio troops; Capt. Fernando Quirós, officers and crew of the San Carlos; Frs. Nocedal and Peña. Performed without the authorization of Capt. Rivera y Moncada, which never arrived ('Thus Rivera's opposition was ignored'. Bolton)"
     ],
     [
      "Ceremony",
@@ -2713,7 +2713,7 @@
     "sovereign-act",
     "nw1774"
    ],
-   "notes": "Wagner I, 195 (as printed): 'Certified copies of the various acts of possession were sent to Spain, the originals still existing in the Archivo General de Indias, Cor. Virreyes, Volume 125' - internally inconsistent; 'Cor[respondencia de] Virreyes, Volume 125' is AGN citation style, and the sentence logic (copies TO Spain, originals elsewhere) points to AGN Correspondencia de Virreyes vol. 125 for the retained originals. Treat the AGI Estado 38 items as the certified copies sent to Spain. Flagged, unresolved."
+   "notes": "Wagner I, 195 (as printed): 'Certified copies of the various acts of possession were sent to Spain, the originals still existing in the Archivo General de Indias, Cor. Virreyes, Volume 125' - internally inconsistent; 'Cor[respondencia de] Virreyes, Volume 125' is AGN citation style, and the sentence logic (copies to Spain, originals elsewhere) points to AGN Correspondencia de Virreyes vol. 125 for the retained originals. Treat the AGI Estado 38 items as the certified copies sent to Spain. Flagged, unresolved."
   },
   {
    "id": "1779-08-02-nuestra-senora-de-la-regla-ensenada-d",
@@ -2901,7 +2901,7 @@
      "url": "https://archive.org/details/bwhistofalaska33bancroft"
     },
     {
-     "citation": "G. I. Shelikhov, A Voyage to America 1783-1786, trans. Marina Ramsay, ed. R. A. Pierce (Kingston: Limestone Press, 1981). REAL, on IA but access-restricted (401 on full text)",
+     "citation": "G. I. Shelikhov, A Voyage to America 1783-1786, trans. Marina Ramsay, ed. R. A. Pierce (Kingston: Limestone Press, 1981). On the Internet Archive, access-restricted",
      "ca_record": null,
      "ia_leaf_url": null,
      "url": "https://archive.org/details/voyagetoamerica10000shel"
@@ -3284,7 +3284,7 @@
      "url": null
     },
     {
-     "citation": "F. W. Howay, 'The Spanish Settlement at Nootka', Washington Historical Quarterly 8:3 (July 1917), 163-171; the complete English translation of the act occupies pp. 164-167 (FULL ACT TEXT in English translation, including all signatories and the Bonilla certification)",
+     "citation": "F. W. Howay, 'The Spanish Settlement at Nootka', Washington Historical Quarterly 8:3 (July 1917), 163-171; the complete English translation of the act occupies pp. 164-167 (full act text in English translation, including all signatories and the Bonilla certification)",
      "ca_record": null,
      "ia_leaf_url": null,
      "url": "https://journals.lib.washington.edu/index.php/WHQ/article/view/9111"
@@ -3578,7 +3578,7 @@
    "facts": [
     [
      "Actors",
-     "Alférez Manuel Quimper; pilots Gonzalo López de Haro and Juan Carrasco; soldiers and sailors in the longboat and two (Clayoquot-bought) canoes; NO chaplain ('I performed the ceremonies which the instructions prescribe, except those which pertain to the chaplain, as none had been given to me')"
+     "Alférez Manuel Quimper; pilots Gonzalo López de Haro and Juan Carrasco; soldiers and sailors in the longboat and two (Clayoquot-bought) canoes; no chaplain ('I performed the ceremonies which the instructions prescribe, except those which pertain to the chaplain, as none had been given to me')"
     ],
     [
      "Ceremony",
@@ -4298,7 +4298,7 @@
     ],
     [
      "Ceremony",
-     "proclamation read aloud · standard/flag · salutes/volleys (3 warships, 21 guns) · bilingual posting. NO mass, NO notarial instrument."
+     "proclamation read aloud · standard/flag · salutes/volleys (3 warships, 21 guns) · bilingual posting. No mass, no notarial instrument."
     ]
    ],
    "sources": [
@@ -4415,7 +4415,7 @@
     ],
     [
      "Ceremony",
-     "abbreviated rite; the full formulario elements (Mass, cross, notarial instrument) were OMITTED; see summary."
+     "abbreviated rite; the full formulario elements (Mass, cross, notarial instrument) were omitted; see summary."
     ]
    ],
    "sources": [

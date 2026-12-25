@@ -13,7 +13,7 @@
  ],
  "zoom": 7,
  "cite_key": "lumberports",
- "last_updated": "2026-09-13",
+ "last_updated": "2026-12-24",
  "hover_labels": true,
  "layers": [
   {
@@ -236,7 +236,7 @@
     ],
     [
      "Rail",
-     "Bear Harbor Lumber Co. railway, completed June 1893: 2.0-mile cable+adhesion line from pier, with 2,000-ft incline rising 600 ft (NR nomination; North Coast Journal gives 1,900 ft at 31% grade) - gravity-balanced, rails splitting at midpoint for passing (NR says three rails; NCJ says four tracks at midpoint); extended to Moody on Indian Creek (10 mi from port), +1.5 mi 1895, +3 mi to Eel River 1898, ~18 mi of track by fall 1905 with dozens of trestles (many >300 ft) and a 200-ft tunnel; Bear Harbor & Eel River RR Co. from Sept 1896. GAUGE CONFLICT: NR narrative says standard gauge; the recorded archaeological feature (MEN-2149H) is narrow-gauge track, and a 1977 CA State Parks inventory found both narrow and standard gauge rails - flag unresolved. Motive power: Shay 0-4-0 'Gypsy' No. 1 (Marschutz & Cantrell, SF); Baldwin 2-4-2T No. 2 (1898); horses along the coast leg. FATE: 1899 wave, 1903 fire, 1904 forest fire (1 mi of track + 2,900 ft of bridges), Anderson killed by falling timber Oct 28/died Nov 4 1905, Christmas 1905 storm destroyed pier, 18 Apr 1906 earthquake wrecked the Andersonia mill, log-pond dam, and track - the $500,000 mill never ran; 5,000,000 ft of sawed logs abandoned in the pond; 1907 last shipment ends activity"
+     "Bear Harbor Lumber Co. railway, completed June 1893: 2.0-mile cable+adhesion line from pier, with 2,000-ft incline rising 600 ft (NR nomination; North Coast Journal gives 1,900 ft at 31% grade) - gravity-balanced, rails splitting at midpoint for passing (NR says three rails; NCJ says four tracks at midpoint); extended to Moody on Indian Creek (10 mi from port), +1.5 mi 1895, +3 mi to Eel River 1898, ~18 mi of track by fall 1905 with dozens of trestles (many >300 ft) and a 200-ft tunnel; Bear Harbor & Eel River RR Co. from Sept 1896. Gauge conflict: NR narrative says standard gauge; the recorded archaeological feature (MEN-2149H) is narrow-gauge track, and a 1977 CA State Parks inventory found both narrow and standard gauge rails - flag unresolved. Motive power: Shay 0-4-0 'Gypsy' No. 1 (Marschutz & Cantrell, SF); Baldwin 2-4-2T No. 2 (1898); horses along the coast leg. Fate: 1899 wave, 1903 fire, 1904 forest fire (1 mi of track + 2,900 ft of bridges), Anderson killed by falling timber Oct 28/died Nov 4 1905, Christmas 1905 storm destroyed pier, 18 Apr 1906 earthquake wrecked the Andersonia mill, log-pond dam, and track - the $500,000 mill never ran; 5,000,000 ft of sawed logs abandoned in the pond; 1907 last shipment ends activity"
     ],
     [
      "Operators",
@@ -3918,7 +3918,7 @@
      "url": "https://ohp.parks.ca.gov/pages/1067/files/CA_Sonoma%20and%20Mendocino%20Counties_%20Nor%20Cal%20Doghole%20Ports_MPDF_Draft.pdf"
     }
    ],
-   "notes": "Research design says the Duncans 'established lumber mill in early 1877' at Duncans Mills; start date of the landing itself is not pinned in sources located. Wrecks: Emma Adelia (1872), Sovereign (1873). Coordinate source: GNIS 222718 Duncans Point (38.3929711,-123.0947251); Wikipedia 'Duncans Landing' (redirects to Duncans Point) 38.393,-123.0947 - same point (Wikipedia's coordinate) The Duncans' mill dates from 1860; the MPDF's canonical LANDING span opens with the 1876 T-sheet chutes.",
+   "notes": "Research design says the Duncans 'established lumber mill in early 1877' at Duncans Mills; start date of the landing itself is not pinned in sources located. Wrecks: Emma Adelia (1872), Sovereign (1873). Coordinate source: GNIS 222718 Duncans Point (38.3929711,-123.0947251); Wikipedia 'Duncans Landing' (redirects to Duncans Point) 38.393,-123.0947 - same point (Wikipedia's coordinate) The Duncans' mill dates from 1860; the MPDF's canonical landing span opens with the 1876 T-sheet chutes.",
    "symbol": "chute"
   },
   {
@@ -4105,7 +4105,7 @@
    "facts": [
     [
      "Loading",
-     "Wharves along the Eureka waterfront - 'Vessels lie at the wharves to load lumber and produce, and rest on the mud at low-tide' (Davidson 1889); mill-side wharves on Indian/Gunther Island ('extensive saw-mill buildings and wharves,' 1889); channel to Eureka dredged by U.S. Engineers (1889). BAR SYSTEM: shifting bar with 12-24 ft at low water (Davidson 1889); steam tug stationed on the bar from c.1852 - flag hoisted on Red Bluff, tug goes out, 'The best advice we can offer in regard to entering the bay is to wait for the tug' (Davidson 1869); pilots' flagstaff ranges on Red Bluff; lumber-laden vessels detained up to 25-31 days in bad weather (1851, 1861); can-buoy moorings outside (1869). USACE jetties: two-parallel-jetty plan in Chief of Engineers Annual Report 1877; south jetty begun 1889, north jetty 1891 (Magoon, Sloan & Shimizu 1976)"
+     "Wharves along the Eureka waterfront - 'Vessels lie at the wharves to load lumber and produce, and rest on the mud at low-tide' (Davidson 1889); mill-side wharves on Indian/Gunther Island ('extensive saw-mill buildings and wharves,' 1889); channel to Eureka dredged by U.S. Engineers (1889). Bar system: shifting bar with 12-24 ft at low water (Davidson 1889); steam tug stationed on the bar from c.1852 - flag hoisted on Red Bluff, tug goes out, 'The best advice we can offer in regard to entering the bay is to wait for the tug' (Davidson 1869); pilots' flagstaff ranges on Red Bluff; lumber-laden vessels detained up to 25-31 days in bad weather (1851, 1861); can-buoy moorings outside (1869). USACE jetties: two-parallel-jetty plan in Chief of Engineers Annual Report 1877; south jetty begun 1889, north jetty 1891 (Magoon, Sloan & Shimizu 1976)"
     ],
     [
      "Wharf/pier",
@@ -4117,7 +4117,7 @@
     ],
     [
      "Operators",
-     "Ryan & Duff (1852, first successful mill - ship Santa Clara's engines); Martin White's Bay Mill (1852) → John Dolbeer & partners 1856 → DOLBEER & CARSON (partnership 17 Apr 1863; John Dolbeer invented the donkey engine at Eureka Aug 1881, patent 256,553 issued 18 Apr 1882; William Carson); Vance & Garwood 1853/1856 → John Vance Mill & Lumber Co. (Eureka mill burned 1892); Kentfield & Jones (Gunther Island mill from 1866); Humboldt Lumber & Manufacturing Co. (1854 pool, $380,000; exported 20,567,000 ft 1854; failed Dec 1854); California Redwood Company (Edinburgh syndicate, 1882-c.1892, land-fraud scandal - Shepherd 2010); Excelsior Redwood Co. (Freshwater logging railroad c.1890; controlled by Charles A. Hooper - succession from CRC is REPORTED but not verified in this pass); Occidental and other waterfront mills (1856: seven sawmills cutting 2,000,000 bf/month - Humboldt Bay Harbor District)"
+     "Ryan & Duff (1852, first successful mill - ship Santa Clara's engines); Martin White's Bay Mill (1852) → John Dolbeer & partners 1856 → Dolbeer & Carson (partnership 17 Apr 1863; John Dolbeer invented the donkey engine at Eureka Aug 1881, patent 256,553 issued 18 Apr 1882; William Carson); Vance & Garwood 1853/1856 → John Vance Mill & Lumber Co. (Eureka mill burned 1892); Kentfield & Jones (Gunther Island mill from 1866); Humboldt Lumber & Manufacturing Co. (1854 pool, $380,000; exported 20,567,000 ft 1854; failed Dec 1854); California Redwood Company (Edinburgh syndicate, 1882-c.1892, land-fraud scandal - Shepherd 2010); Excelsior Redwood Co. (Freshwater logging railroad c.1890; controlled by Charles A. Hooper - succession from CRC is reported but not verified); Occidental and other waterfront mills (1856: seven sawmills cutting 2,000,000 bf/month - Humboldt Bay Harbor District)"
     ]
    ],
    "sources": [
@@ -4223,7 +4223,7 @@
     ],
     [
      "Operators",
-     "Dolbeer & Carson (with Elk River Mill & Lumber Co. built the 1885 standard-gauge, 12-mile Elk River log railroad to the bay; 'Three sawmills depended upon railroad deliveries by 1887' (Wikipedia 'Bucksport, California')); Elk River Mill and Lumber Company (Noah Falk, mill and company town of FALK 1884, ~400 residents; mill closed 1937; lumber out via Bucksport); Pacific Lumber Co. (operated the Bucksport & Elk River line until 15 Jan 1953)"
+     "Dolbeer & Carson (with Elk River Mill & Lumber Co. built the 1885 standard-gauge, 12-mile Elk River log railroad to the bay; 'Three sawmills depended upon railroad deliveries by 1887' (Wikipedia 'Bucksport, California')); Elk River Mill and Lumber Company (Noah Falk, mill and company town of Falk 1884, ~400 residents; mill closed 1937; lumber out via Bucksport); Pacific Lumber Co. (operated the Bucksport & Elk River line until 15 Jan 1953)"
     ]
    ],
    "sources": [
@@ -4394,11 +4394,11 @@
     ],
     [
      "Rail",
-     "Eureka & Klamath River RR (Vance, inc. 1893: Samoa-Essex, ferry link to Eureka); Hammond's OREGON & EUREKA RR (formed via 1903 agreement with Southern Pacific, 36 miles; extended 1906 to Little River Redwood Co. mill at Crannell; merged into NWP 8 Jan 1907, extended to Trinidad 22 Jun 1907-1 Jul 1911 service; NWP ended Trinidad service 1 Mar 1933 and sold the northern stub back to Hammond); Hammond logging lines north to Little River and BIG LAGOON until the 1945 trestle-destroying wildfire; Samoa shops/roundhouse survive (Timber Heritage Assoc.)"
+     "Eureka & Klamath River RR (Vance, inc. 1893: Samoa-Essex, ferry link to Eureka); Hammond's Oregon & Eureka RR (formed via 1903 agreement with Southern Pacific, 36 miles; extended 1906 to Little River Redwood Co. mill at Crannell; merged into NWP 8 Jan 1907, extended to Trinidad 22 Jun 1907-1 Jul 1911 service; NWP ended Trinidad service 1 Mar 1933 and sold the northern stub back to Hammond); Hammond logging lines north to Little River and Big Lagoon until the 1945 trestle-destroying wildfire; Samoa shops/roundhouse survive (Timber Heritage Assoc.)"
     ],
     [
      "Operators",
-     "Samoa Land and Improvement Co. (sold frontage 1892); Vance Lumber Co. (John Vance's heirs; Samoa mill first lumber 1894, 60-70,000 bf/day; Eureka mill had burned 1892); A.B. HAMMOND - bought John Vance Mill & Lumber Co. + Eureka & Klamath River RR for $1,000,000 on 1 Sept 1900; Hammond Lumber Co. (modern new mill, WWI emergency shipyard: 7 wooden steamships 1917-19; company town; sold to Georgia-Pacific 1956 (Louisiana-Pacific took Samoa in the 1972-73 split)); Little River Redwood Co. at Crannell (merged with Hammond 1931 - not verified in this pass)"
+     "Samoa Land and Improvement Co. (sold frontage 1892); Vance Lumber Co. (John Vance's heirs; Samoa mill first lumber 1894, 60-70,000 bf/day; Eureka mill had burned 1892); A.B. Hammond - bought John Vance Mill & Lumber Co. + Eureka & Klamath River RR for $1,000,000 on 1 Sept 1900; Hammond Lumber Co. (modern new mill, WWI emergency shipyard: 7 wooden steamships 1917-19; company town; sold to Georgia-Pacific 1956 (Louisiana-Pacific took Samoa in the 1972-73 split)); Little River Redwood Co. at Crannell (merged with Hammond 1931 - not verified)"
     ]
    ],
    "sources": [
@@ -4485,7 +4485,7 @@
     ],
     [
      "Operators",
-     "Union Wharf and Plank Walk Company (1854); Arcata Transportation Co. (steam from 1875); Arcata & Mad River Railroad (inc. 22 Jul 1881); F. Korbel & Bros. / HUMBOLDT LUMBER MILL CO. at North Fork/Korbel (Korbels bought the railroad 1883; sold to Northern Redwood Lumber Co. 1903); Dolly Varden and other Mad River mills"
+     "Union Wharf and Plank Walk Company (1854); Arcata Transportation Co. (steam from 1875); Arcata & Mad River Railroad (inc. 22 Jul 1881); F. Korbel & Bros. / Humboldt Lumber Mill Co. at North Fork/Korbel (Korbels bought the railroad 1883; sold to Northern Redwood Lumber Co. 1903); Dolly Varden and other Mad River mills"
     ]
    ],
    "sources": [
@@ -4566,7 +4566,7 @@
     ],
     [
      "Operators",
-     "1850s town merchants and early mills (supply trade); Trinidad mill interests behind 'Hooper's Wharf' - the Hooper connection (Charles A./John A. Hooper family, also behind Excelsior Redwood) is inferred from the wharf name, not verified; California Redwood Company (Scottish syndicate) involvement at Trinidad reported in regional histories - unverified in this pass; Hammond Lumber Co. (owned all Trinidad waterfront until Earl Hallmark's Dec 1944 purchase - Mad River Union)"
+     "1850s town merchants and early mills (supply trade); Trinidad mill interests behind 'Hooper's Wharf' - the Hooper connection (Charles A./John A. Hooper family, also behind Excelsior Redwood) is inferred from the wharf name, not verified; California Redwood Company (Scottish syndicate) involvement at Trinidad reported in regional histories - unverified; Hammond Lumber Co. (owned all Trinidad waterfront until Earl Hallmark's Dec 1944 purchase - Mad River Union)"
     ]
    ],
    "sources": [
@@ -4699,11 +4699,11 @@
     ],
     [
      "Rail",
-     "Hobbs-Pomeroy spur Elk Valley Mill→wharf (first RR in Del Norte, 1870s); CRESCENT CITY & SMITH RIVER RAILROAD, common carrier, built 1890-1894, 12 miles from the Smith River logging camps to the two mills with spur to the wharf (gauge not verified); Del Norte & Southern RR from 1908 over Howland Hill (7% and 9% switchback grades) into Mill Creek, extended for WWI Sitka spruce, with three inclined railways 1,800-3,600 ft in the 1920s"
+     "Hobbs-Pomeroy spur Elk Valley Mill→wharf (first RR in Del Norte, 1870s); Crescent City & Smith River Railroad, common carrier, built 1890-1894, 12 miles from the Smith River logging camps to the two mills with spur to the wharf (gauge not verified); Del Norte & Southern RR from 1908 over Howland Hill (7% and 9% switchback grades) into Mill Creek, extended for WWI Sitka spruce, with three inclined railways 1,800-3,600 ft in the 1920s"
     ],
     [
      "Operators",
-     "Crescent City Mill & Transportation Co. (community corporation 1869; Lake Earl Mill, 32,000 ft/day 1881, spruce; dam 1880; mill-to-wharf railroad); → J. Wenger & Co. (Lake Earl Mill; burned 1890, rebuilt 1894, 50,000 ft/day; steamers Albion and Scotia; absorbed by Hobbs Wall May 1903; Lake Earl mill closed 1912); HOBBS, WALL & CO.: Hobbs, Gilmore & Co. of SF → Hobbs, Pomeroy & Co. inc. 1871 (Elk Creek mill + box factory, 45-50,000 ft/day 1880); renamed Hobbs, Wall & Co. after David Pomeroy drowned 1879 in the foundering of the Mary D. Pomeroy (lumber-laden for SF); Elk Valley Mill 6M→8.5M ft/yr 1880-93; 'termed the main business artery of the county' (quoted in Bearss); ceased operations Feb-Apr 1939; Hume, Westbrook & Bomhoff (Smith River mouth mill 1882-83); Van Pelt brothers (small Pebble Beach mill, 1860s-70s)"
+     "Crescent City Mill & Transportation Co. (community corporation 1869; Lake Earl Mill, 32,000 ft/day 1881, spruce; dam 1880; mill-to-wharf railroad); → J. Wenger & Co. (Lake Earl Mill; burned 1890, rebuilt 1894, 50,000 ft/day; steamers Albion and Scotia; absorbed by Hobbs Wall May 1903; Lake Earl mill closed 1912); Hobbs, Wall & Co.: Hobbs, Gilmore & Co. of SF → Hobbs, Pomeroy & Co. inc. 1871 (Elk Creek mill + box factory, 45-50,000 ft/day 1880); renamed Hobbs, Wall & Co. after David Pomeroy drowned 1879 in the foundering of the Mary D. Pomeroy (lumber-laden for SF); Elk Valley Mill 6M→8.5M ft/yr 1880-93; 'termed the main business artery of the county' (quoted in Bearss); ceased operations Feb-Apr 1939; Hume, Westbrook & Bomhoff (Smith River mouth mill 1882-83); Van Pelt brothers (small Pebble Beach mill, 1860s-70s)"
     ]
    ],
    "sources": [
@@ -4776,7 +4776,7 @@
    "facts": [
     [
      "Loading",
-     "lumber shipped OUT THE SMITH RIVER channel - 'as the channel was constantly shifting this plagued the operators' (Bearss); after 1894 lumber could instead move by the Crescent City & Smith River RR to Crescent City wharf"
+     "lumber shipped out the Smith River channel - 'as the channel was constantly shifting this plagued the operators' (Bearss); after 1894 lumber could instead move by the Crescent City & Smith River RR to Crescent City wharf"
     ],
     [
      "Wharf/pier",
@@ -4833,7 +4833,7 @@
    "facts": [
     [
      "Loading",
-     "LIGHTER system: the Lighter Wharf (1850s) inside Bolinas Lagoon loaded lumber onto lighters towed through the lagoon channel to ships in deeper Bolinas Bay (CHL No. 221 'Site of the Lighter Wharf at Bolinas'). Davidson 1889: lagoon entrance only ~100 yds wide with ONE FOOT on the bar at low water - 'small produce schooners... must enter and leave at high water as they load on the west side just inside the entrance'"
+     "Lighter system: the Lighter Wharf (1850s) inside Bolinas Lagoon loaded lumber onto lighters towed through the lagoon channel to ships in deeper Bolinas Bay (CHL No. 221 'Site of the Lighter Wharf at Bolinas'). Davidson 1889: lagoon entrance only ~100 yds wide with one foot on the bar at low water - 'small produce schooners... must enter and leave at high water as they load on the west side just inside the entrance'"
     ],
     [
      "Wharf/pier",
@@ -5153,7 +5153,7 @@
      "url": "https://santacruztrails.org/blog/gazos-creek-a-historic-road-in-need-of-timely-care/"
     },
     {
-     "citation": "Frank M. Stanger, Sawmills in the Redwoods: Logging on the San Francisco Peninsula, 1849-1967 (San Mateo County Historical Assn., 1967) - KEY SOURCE, print only, not directly consulted",
+     "citation": "Frank M. Stanger, Sawmills in the Redwoods: Logging on the San Francisco Peninsula, 1849-1967 (San Mateo County Historical Assn., 1967) - key source, print only, not directly consulted",
      "ca_record": null,
      "ia_leaf_url": null
     }
@@ -5162,7 +5162,7 @@
     "first": 1860,
     "last": 1890
    },
-   "notes": "Chute/wharf construction dates from park and local-history pages (secondary, lightly footnoted); Davidson 1889 is the reliable anchor for the operating method. Stanger 1967 is the key deep source and was not directly accessible online. Coordinate source: GNIS 230645 (Pigeon Point cape); Wikipedia Pigeon Point Lighthouse 37.18175,-122.39392 corroborates Audit: the 1860 boom-and-cable and early-1870s wharf/chute dates await Stanger page cites; the Gazos flume detail is unverified. The Gazos operator was Pacific Lumber & MILL Co. - unrelated to Scotia's Pacific Lumber Co.",
+   "notes": "Chute/wharf construction dates from park and local-history pages (secondary, lightly footnoted); Davidson 1889 is the reliable anchor for the operating method. Stanger 1967 is the key deep source and was not directly accessible online. Coordinate source: GNIS 230645 (Pigeon Point cape); Wikipedia Pigeon Point Lighthouse 37.18175,-122.39392 corroborates Audit: the 1860 boom-and-cable and early-1870s wharf/chute dates await Stanger page cites; the Gazos flume detail is unverified. The Gazos operator was Pacific Lumber & Mill Co. - unrelated to Scotia's Pacific Lumber Co.",
    "photo": {
     "url": "../assets/photos/lumber-ports/pigeon-point-gazos-creek-traffic.jpg",
     "credit": "HABS CA-1997-18, Library of Congress — photocopy of ca. 1921 photograph by Arthur Spaulding Co., Pigeon Point Light Station, general view from north · ca. 1921",
@@ -5233,7 +5233,7 @@
     "first": 1872,
     "last": 1885
    },
-   "notes": "Popular-history sourcing only; June Morrall's site pairs it with 'lumbering legends' (Grabtown was a mill hamlet above Tunitas), so minor lumber use is plausible but UNVERIFIED. Coordinate source: GNIS 236624 (Tunitas Creek, primary point = mouth); Wikipedia 'Tunitas Creek' + halfmoonbaymemories.com/pescaderomemories.com; placed from the written description",
+   "notes": "Popular-history sourcing only; June Morrall's site pairs it with 'lumbering legends' (Grabtown was a mill hamlet above Tunitas), so minor lumber use is plausible but unverified. Coordinate source: GNIS 236624 (Tunitas Creek, primary point = mouth); Wikipedia 'Tunitas Creek' + halfmoonbaymemories.com/pescaderomemories.com; placed from the written description",
    "photo": {
     "url": "../assets/photos/lumber-ports/gordons-chute-tunitas-creek.jpg",
     "credit": "\"Gordon's Chute at Tunitas Creek,\" lithograph from Moore & DePue, The Illustrated History of San Mateo County, 1878 · 1878",
@@ -5306,7 +5306,7 @@
      "url": "https://archive.org/details/historyofsantac00mart"
     },
     {
-     "citation": "[S] Derek R. Whaley's santacruztrains.com Davenport/coastal-shipping articles · use its CITED sources per the semi-scholarly rule, not the page itself",
+     "citation": "[S] Derek R. Whaley's santacruztrains.com Davenport/coastal-shipping articles · used for the sources it cites, not as a source itself",
      "ca_record": null,
      "ia_leaf_url": null,
      "url": "https://www.santacruztrains.com/2025/01/curiosities-coastal-shipping.html"
@@ -5358,7 +5358,7 @@
     ],
     [
      "Operators",
-     "Elihu Anthony & Edward S. Penfield (1849 chute→Cowell's Wharf); David Gharky (1857); Henry Cowell Lime & Cement Co. (lime; abandoned Cowell's Wharf by 1909 after 1907 storm); Santa Cruz & Felton RR (1875, narrow gauge); SOUTH PACIFIC COAST RR (3-ft narrow gauge, through service SF-Santa Cruz May 1880 - the rail replacement for coastwise shipping; leased to SP 1887); California Powder Works (powder shipments); San Lorenzo Valley flume & lumber interests; LOMA PRIETA LUMBER CO. (1883-1923, Aptos Creek: mill to 140,000 bf/day, standard-gauge Loma Prieta Branch off the SP at Aptos, opened 13 Nov 1883 - entirely RAIL-shipped, 2M-bf storage yard at Pajaro; the type case of Santa Cruz lumber that never touched salt water)"
+     "Elihu Anthony & Edward S. Penfield (1849 chute→Cowell's Wharf); David Gharky (1857); Henry Cowell Lime & Cement Co. (lime; abandoned Cowell's Wharf by 1909 after 1907 storm); Santa Cruz & Felton RR (1875, narrow gauge); South Pacific Coast RR (3-ft narrow gauge, through service SF-Santa Cruz May 1880 - the rail replacement for coastwise shipping; leased to SP 1887); California Powder Works (powder shipments); San Lorenzo Valley flume & lumber interests; Loma Prieta Lumber Co. (1883-1923, Aptos Creek: mill to 140,000 bf/day, standard-gauge Loma Prieta Branch off the SP at Aptos, opened 13 Nov 1883 - entirely rail-shipped, 2M-bf storage yard at Pajaro; the type case of Santa Cruz lumber that never touched salt water)"
     ]
    ],
    "sources": [
@@ -5497,7 +5497,7 @@
     "display": "shore whaling 1852-1893; general landing; Hearst's 1,000-ft wharf 1878; pier rebuilt 1957",
     "confidence": "circa"
    },
-   "summary": "Verification result the task requested: San Simeon's chute-and-wharf trade was quicksilver, dairy, hides, wool, and cattle OUT, lumber IN (notably for Hearst Castle construction). It belongs on the map as a non-lumber chute/wharf port or should be excluded from a lumber-specific layer.",
+   "summary": "Verification result the task requested: San Simeon's chute-and-wharf trade was quicksilver, dairy, hides, wool, and cattle out, lumber in (notably for Hearst Castle construction). It belongs on the map as a non-lumber chute/wharf port or should be excluded from a lumber-specific layer.",
    "cargo": [
     "farm produce",
     "redwood lumber"
@@ -5653,7 +5653,7 @@
    "facts": [
     [
      "Loading",
-     "DISCHARGE side: lumber schooners and steam schooners unloaded at dealers' finger piers on Channel Street ('deep finger-piers that extended from the back doors of Berry Street wood-finishing businesses out to meet the incoming lumber schooners'; 'the south side of Channel Street, from Fourth to Third, was an open wharf for lumber' - FoundSF/SF Story); big schooners like the 4-masted Okanogan discharged at Pope & Talbot's yard at Third & Berry with its Channel St. wharf; northern waterfront: Steuart St. dealer row - the 1887 SF directory lists NINETY-NINE lumber businesses, incl. Higgins & Collins at Pier 10 Steuart (redwood commission merchants), L.E. White at 15 Steuart (ties and posts), Iversen & Jensen at 18 Market (Corran 1887, via Bear Harbor NR)"
+     "Discharge side: lumber schooners and steam schooners unloaded at dealers' finger piers on Channel Street ('deep finger-piers that extended from the back doors of Berry Street wood-finishing businesses out to meet the incoming lumber schooners'; 'the south side of Channel Street, from Fourth to Third, was an open wharf for lumber' - FoundSF/SF Story); big schooners like the 4-masted Okanogan discharged at Pope & Talbot's yard at Third & Berry with its Channel St. wharf; northern waterfront: Steuart St. dealer row - the 1887 SF directory lists ninety-nine lumber businesses, incl. Higgins & Collins at Pier 10 Steuart (redwood commission merchants), L.E. White at 15 Steuart (ties and posts), Iversen & Jensen at 18 Market (Corran 1887, via Bear Harbor NR)"
     ],
     [
      "Wharf/pier",
@@ -5665,7 +5665,7 @@
     ],
     [
      "Operators",
-     "Higgins & Collins (Pier 10 Steuart; principal Bear Harbor receiver; Elisha Higgins + George H. Collins, partnership by 1870, 'one of the powerful San Francisco lumber companies of the time' (Bear Harbor NR); owned doghole schooners incl. Gussie Klose); L.E. White Lumber Co. (15 Steuart; ties and fence posts); Pope & Talbot (Third & Berry yard; Puget Sound fir fleet); E.K. Wood Lumber Co. (wholesale yard at foot of Spear St. 1888; inc. 1895; managing owner of C.A. Thayer; Hoquiam fir to its SF/Oakland yards); Charles Nelson Co., Charles R. McCormick, Hobbs Wall (own SF yards) - standard trade names, not individually verified in this pass; tanneries and box factories as end-users (Hobbs, Gilmore & Co. box works fed from Crescent City)"
+     "Higgins & Collins (Pier 10 Steuart; principal Bear Harbor receiver; Elisha Higgins + George H. Collins, partnership by 1870, 'one of the powerful San Francisco lumber companies of the time' (Bear Harbor NR); owned doghole schooners incl. Gussie Klose); L.E. White Lumber Co. (15 Steuart; ties and fence posts); Pope & Talbot (Third & Berry yard; Puget Sound fir fleet); E.K. Wood Lumber Co. (wholesale yard at foot of Spear St. 1888; inc. 1895; managing owner of C.A. Thayer; Hoquiam fir to its SF/Oakland yards); Charles Nelson Co., Charles R. McCormick, Hobbs Wall (own SF yards) - standard trade names, not individually verified; tanneries and box factories as end-users (Hobbs, Gilmore & Co. box works fed from Crescent City)"
     ]
    ],
    "sources": [
@@ -5758,7 +5758,7 @@
     ],
     [
      "Operators",
-     "E.K. Wood Lumber Co. (Edwin & Marian Wood moved to Oakland 1891; inc. 1895; docks in Oakland and San Pedro, yards in Oakland, LA, San Rafael, San Anselmo, Fresno, SF; fed by its Hoquiam, WA fir mill and vessels incl. C.A. Thayer and steam schooner Lassen, 1917); other estuary dealers (unenumerated in this pass)"
+     "E.K. Wood Lumber Co. (Edwin & Marian Wood moved to Oakland 1891; inc. 1895; docks in Oakland and San Pedro, yards in Oakland, LA, San Rafael, San Anselmo, Fresno, SF; fed by its Hoquiam, WA fir mill and vessels incl. C.A. Thayer and steam schooner Lassen, 1917); other estuary dealers (not enumerated)"
     ]
    ],
    "sources": [
