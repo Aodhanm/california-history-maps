@@ -85,6 +85,8 @@ chart = re.findall(r'class="pn-cn" href="maps/([a-z0-9-]+)\.html"[^>]*>[^<]*</a>
 for href, ca, cited in chart:
     if href in shares and (int(ca), int(cited)) != shares[href]:
         err(f'project.html chart: {href} says {ca}/{cited}, the data gives {shares[href][0]}/{shares[href][1]}')
+if {h for h, _, _ in chart} != set(shares): err('project.html chart rows and the home cards with a share differ: ' + ', '.join(sorted({h for h, _, _ in chart} ^ set(shares))))
+if len(chart) != len(shares): err(f'project.html chart has {len(chart)} rows; the home page has {len(shares)} cards with a share')
 print(f'home figures: {len(cards)} maps, {len(core_ids)} cited evidence pins, {engagements} engagements; '
       f'{len(shares)} card shares and {len(chart)} chart rows checked')
 sys.exit(1 if fail else 0)

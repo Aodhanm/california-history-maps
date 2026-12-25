@@ -406,7 +406,7 @@
     return n;
   }
 
-  var MEXICAN_LAYERS = { echeandia: 1, figueroa: 1, interim: 1, alvarado: 1, micheltorena: 1, pico: 1, unattributed: 1 };
+  var MEXICAN_LAYERS = { arguello: 1, echeandia: 1, victoria: 1, figueroa: 1, interim: 1, alvarado: 1, micheltorena: 1, pico: 1, unattributed: 1 };
   function featureFill(era, f, layerColor) {
     if (era.colorModes && era._mode !== 'governor' && f.type === 'rancho') {
       if (f.layer === 'spanish') return '#5b7f92';
