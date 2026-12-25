@@ -132,4 +132,23 @@
       out.textContent = v ? n + ' of ' + works.length + ' sources' : '';
     });
   }
+
+  /* ------------------------------------------------------------ a first visit that lands on an anchor: the web fonts arrive
+     after the browser has jumped, the text above reflows, and the target slides out of view. Jump again once the fonts
+     are in, unless the reader has already moved the page. Inner pages only; the home page places its own anchors. */
+  if (document.body.classList.contains('inner') && location.hash.length > 1 && document.fonts && document.fonts.ready) {
+    var readerMoved = false;
+    var noteMove = function () { readerMoved = true; };
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (t) {
+      window.addEventListener(t, noteMove, { passive: true, once: true });
+    });
+    document.fonts.ready.then(function () {
+      requestAnimationFrame(function () {
+        if (readerMoved) return;
+        var target = null;
+        try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) {}
+        if (target) target.scrollIntoView({ behavior: 'instant', block: 'start' });
+      });
+    });
+  }
 })();
