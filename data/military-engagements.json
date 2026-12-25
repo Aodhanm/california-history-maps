@@ -13,7 +13,7 @@
  ],
  "zoom": 6,
  "cite_key": "military",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "layers": [
   {
    "id": "phase1",
@@ -2790,7 +2790,7 @@
    ],
    "native_groups": [],
    "tags": [],
-   "notes": "This feature is now fully documented from C-A; six linked manuscripts covering provocation, order of battle, campaign report and outcome. Two corrections to the feature text. (1) Place: the summary said 'Interior Santa Barbara.' That was wrong. Moraga marched east from Mission San Gabriel into the Mojave Desert on 22 November 1819 and turned back roughly seventy or eighty leagues out; the Santa Bárbara connection is only that the troops came from that presidio and returned to it. The pin has since been moved east of San Gabriel. (2) Return point: ca17-d299 says Fabregat and Moraga returned to Santa Bárbara on 14 December; Bancroft II:337, following Fray Nuez's diary, says Moraga reached San Gabriel on 14 December. Same date, different place; not reconciled here. Bancroft also supplies the causation the feature gestures at; in his words, 'the Amajavas had revenged themselves for their treatment' at San Buenaventura by raiding the gentile rancherías, which is why Moraga found the interior peoples already devastated. Not linked, but noted as available: ca13-d305 (Moraga forwarding the San Gabriel and San Fernando escorts' intelligence, 12 Oct. 1819) and ca13-d368 (Moraga, 8 Jan. 1820, urging that the attempt be renewed in May when the horses are fat).",
+   "notes": "This feature is now fully documented from C-A; seven linked manuscripts covering provocation, order of battle, campaign report and outcome. Two corrections to the feature text. (1) Place: the summary said 'Interior Santa Barbara.' That was wrong. Moraga marched east from Mission San Gabriel into the Mojave Desert on 22 November 1819 and turned back roughly seventy or eighty leagues out; the Santa Bárbara connection is only that the troops came from that presidio and returned to it. The pin has since been moved east of San Gabriel. (2) Return point: ca17-d299 says Fabregat and Moraga returned to Santa Bárbara on 14 December; Bancroft II:337, following Fray Nuez's diary, says Moraga reached San Gabriel on 14 December. Same date, different place; not reconciled here. Bancroft also supplies the causation the feature gestures at; in his words, 'the Amajavas had revenged themselves for their treatment' at San Buenaventura by raiding the gentile rancherías, which is why Moraga found the interior peoples already devastated. Not linked, but noted as available: ca13-d305 (Moraga forwarding the San Gabriel and San Fernando escorts' intelligence, 12 Oct. 1819) and ca13-d368 (Moraga, 8 Jan. 1820, urging that the attempt be renewed in May when the horses are fat).",
    "symbol": "flame"
   },
   {
@@ -6812,7 +6812,7 @@
    "coord_precision": "area",
    "type": "battle",
    "layer": "phase2",
-   "summary": "Gentiles from the other side killed six Indians and two women of the mission rancherias, and Borica sent Sergeant Macario Castro with ten cuera soldiers, eight Christian Indians and twenty-four aggrieved gentiles. The column caught the malefactors and killed their captain, whose name the leaf gives as Tatillosti; two women were recovered and two prisoners taken. Bancroft, who names the band the Osos, counts the mission dead as eight rancheria Indians, and adds that another chief and a soldier were wounded and that two gentiles were brought in to be educated as interpreters. A mixed Spanish and Native punitive force in which the Native allies were the majority.",
+   "summary": "Gentiles from the other side killed six Indians and two women of the mission rancherias, and Borica sent Sergeant Macario Castro with ten cuera soldiers, eight Christian Indians and twenty-four aggrieved gentiles. The column caught the malefactors and killed their captain, whose name the leaf gives as Tatilloste (Bancroft prints Tatillosti); two women were recovered and two prisoners taken. Bancroft, who names the band the Osos, counts the mission dead as eight rancheria Indians, and adds that another chief and a soldier were wounded and that two gentiles were brought in to be educated as interpreters. A mixed Spanish and Native punitive force in which the Native allies were the majority.",
    "result": "Punitive column killed the enemy captain",
    "quote": null,
    "sources": [

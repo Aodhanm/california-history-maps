@@ -13,7 +13,7 @@
  ],
  "zoom": 6,
  "cite_key": "establishments",
- "last_updated": "2026-12-23",
+ "last_updated": "2026-12-25",
  "layers": [
   {
    "id": "missions",
@@ -498,7 +498,7 @@
    "coord_precision": "exact",
    "type": "mission",
    "layer": "missions",
-   "summary": "Sited at 'San Benito' per Lasuén's 1796 reconnaissance synthesis (C-A 50); the 1798 Talholostl battle was fought nearby.",
+   "summary": "Sited at 'San Benito' per Lasuén's 1796 reconnaissance synthesis (C-A 50); the 1798 Tatillosti battle was fought nearby.",
    "result": "",
    "quote": null,
    "sources": [

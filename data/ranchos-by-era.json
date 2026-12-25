@@ -80,7 +80,7 @@
  "zoom": 6,
  "hover_labels": true,
  "legend_note": "534 of 813 claims mapped, 529 of them with a reconstructed boundary and 5 by point; the rest are indexed by land case. Boundaries: ECAI/UCSD survey reconstruction. Records: Hoffman 1862 + Bancroft. Not for legal or boundary determination.",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "features": [
   {
    "id": "rancho-san-gabriel",
@@ -1188,7 +1188,7 @@
      "url": "https://digicoll.lib.berkeley.edu/record/269002"
     }
    ],
-   "notes": "⚠⚠ Two corrections. The map called a prefect 'Gov.' and gave his initial as E; Hoffman (commission 747, S.D. 383) reads 'Jose R. Estrada, Prefect'. More seriously, the map published the whole land case as Confirmed: Hoffman records that the Commission REJECTED the 800-vara grant of 1838 and confirmed only the Jimeno grant of 1842.",
+   "notes": "⚠⚠ Two corrections. The map called a prefect 'Gov.' and gave his initial as E; Hoffman (commission 747, S.D. 383) reads 'Jose R. Estrada, Prefect'. More seriously, the map published the whole land case as Confirmed: Hoffman records that the Commission rejected the 800-vara grant of 1838 and confirmed only the Jimeno grant of 1842.",
    "tags": [],
    "polygon": [
     [

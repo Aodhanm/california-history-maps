@@ -110,14 +110,14 @@
    ]
   },
   {
-   "name": "Talholostl",
-   "blurb": "Captain killed in the 1798 punitive battle near San Juan Bautista. The reading of his name in the manuscript is uncertain.",
+   "name": "Tatillosti",
+   "blurb": "Captain killed in the 1798 punitive battle near San Juan Bautista. Tatillosti is Bancroft's spelling (History of California I, 558–59); Savage's copy of Borica's report writes Tatilloste.",
    "pins": [
     {
      "map": "military-engagements",
      "map_title": "Military Engagements in Spanish and Mexican California",
      "id": "reg-120-punitive-battle-near-san-juan-bautista-death-of",
-     "name": "Punitive battle near San Juan Bautista · death of captain 'Talholostl'[?]"
+     "name": "Punitive battle near San Juan Bautista and the death of Tatillosti"
     }
    ]
   },
