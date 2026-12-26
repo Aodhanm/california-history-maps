@@ -1,0 +1,1979 @@
+{
+ "rule": "Each feature citation is split into the works it names. A segment that is positively identified as a description of, or gloss on, a document cited beside an archival reference is counted with that citation, never one that reads as a work in its own right; method notes are not counted as citations. Both lists are in excluded-pieces.json.",
+ "notes": [
+  {
+   "text": "the passages quoted in this popup, cited per passage to report year and page",
+   "count": 43,
+   "datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "text": "label positions approximate, no boundaries implied",
+   "count": 35,
+   "datasets": [
+    "native-california"
+   ]
+  },
+  {
+   "text": "Course interpretive, after the exhibit panel",
+   "count": 22,
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "text": "year grain",
+   "count": 21,
+   "datasets": [
+    "secularization-missions"
+   ]
+  },
+  {
+   "text": "locations approximate. Selected, not exhaustive: the missions ran many more ranchos",
+   "count": 18,
+   "datasets": [
+    "missionization-establishments",
+    "missions-establishments"
+   ]
+  },
+  {
+   "text": "Spanish royal presidios",
+   "count": 12,
+   "datasets": [
+    "ranchos-by-era",
+    "ranchos-experimental",
+    "ranchos-experimental-nahc"
+   ]
+  },
+  {
+   "text": "follow the link to the catalog record",
+   "count": 8,
+   "datasets": [
+    "population-californias"
+   ]
+  },
+  {
+   "text": "Rows cited document-by-document in the dated series",
+   "count": 7,
+   "datasets": [
+    "missionization-extras",
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "After the exhibit panel",
+   "count": 6,
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "text": "description only",
+   "count": 4,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "after the Mission Dolores exhibit panel",
+   "count": 4,
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "text": "Longboat survey arm, interpretive",
+   "count": 4,
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "text": "[No Archives of California manuscript found for this engagement.]",
+   "count": 3,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Same editions",
+   "count": 3,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Predates the provincial archive",
+   "count": 3,
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "text": "published sources only (see the stop)",
+   "count": 3,
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "text": "the English above is a translation of the Spanish Savage copied",
+   "count": 2,
+   "datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "SF Presidio had limited boat access. See boat-problem article",
+   "count": 2,
+   "datasets": [
+    "bodega-ross-corridor",
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "Exact route not specified in diary abstract",
+   "count": 2,
+   "datasets": [
+    "bodega-ross-corridor",
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "Route reconstruction based on geography",
+   "count": 2,
+   "datasets": [
+    "bodega-ross-corridor",
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "16 May was an error here",
+   "count": 2,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "pages unverified",
+   "count": 2,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Rejected claim",
+   "count": 2,
+   "datasets": [
+    "ranchos-by-era",
+    "ranchos-experimental"
+   ]
+  },
+  {
+   "text": "boundary fitted to surveyed neighbors + shoreline, approximate",
+   "count": 2,
+   "datasets": [
+    "ranchos-by-era",
+    "ranchos-experimental"
+   ]
+  },
+  {
+   "text": "landing-site identification debated",
+   "count": 2,
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "text": "bodega-failure-1793",
+   "count": 1,
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "ca12-russian-california-documents",
+   "count": 1,
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "not directly viewed",
+   "count": 1,
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "cite via Wayback snapshot",
+   "count": 1,
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "[No Archives of California manuscript found for this encounter.]",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No Archives of California manuscript attests the fight at Chino",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No Archives of California manuscript attests the battle of Dominguez Rancho",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No Archives of California manuscript attests the battle of Natividad",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No Archives of California manuscript attests the battle of San Pascual",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No Archives of California manuscript attests the Pauma massacre",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No Archives of California manuscript attests the battle of Santa Clara",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No Archives of California manuscript attests the passage of the Río San Gabriel",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No Archives of California manuscript attests the battle of La Mesa",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No diary survives for this expedition",
+   "count": 1,
+   "datasets": [
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "no act text",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "unverified against PARES",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "cite only historiographically",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "no digitization found",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "pages not established",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "repository not stated in his article",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Rows cited document-by-document in the dated series (C-A 12, 20, 53, 56)",
+   "count": 1,
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "After the Mission Dolores exhibit panel",
+   "count": 1,
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  }
+ ],
+ "glosses": [
+  {
+   "text": "leaf re-read at full resolution",
+   "count": 2,
+   "datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Gov. Felipe de Neve to the Comandante General (per Velázquez), narrative of the Yuma massacre, 1781",
+   "count": 2,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Comandante General Teodoro de Croix to Gov. Felipe de Neve, Arizpe, 2 Oct. 1781",
+   "count": 2,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gob. Solá to Tte. Gabriel Moraga, San Carlos, 24 Sept. 1819",
+   "count": 2,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "contested claim",
+   "count": 2,
+   "datasets": [
+    "ranchos-by-era",
+    "ranchos-experimental"
+   ]
+  },
+  {
+   "text": "Sal's report of the Saturnina affair, 10 Sep 1792: 'pasó luego al Cantil Blanco donde tenía los 2 cañones' (read at the leaf, scans n68-n69)",
+   "count": 1,
+   "datasets": [
+    "bay-coastal-defense"
+   ]
+  },
+  {
+   "text": "the four volumes cited are not separately paginated there",
+   "count": 1,
+   "datasets": [
+    "bay-coastal-defense"
+   ]
+  },
+  {
+   "text": "Sarría to Solá, Mission San Carlos, 11 Nov 1816",
+   "count": 1,
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "his request for the return of a deserted Kodiak sailor of the Chirikoff",
+   "count": 1,
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "Argüello, San Francisco, 30 May 1811: the otter-fishing canoes still working inside the port, up to 50 seen together, and ~130 counted between Puntas de Boneta and San Antonio",
+   "count": 1,
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "the same hunt a year earlier: ~20 canoes heading into the San José esteros, and gentiles reporting a large ship at Bodega",
+   "count": 1,
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "Vallejo, informe reservado, 5 May 1833",
+   "count": 1,
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "Vallejo, informe reservado, Ross section",
+   "count": 1,
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "Luis Argüello to Arrillaga, San Francisco, 7 Sept 1812",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "leaf read",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "the stamp 313 and the hand 116 are both on n310",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "he asks for 1,400 to 1,500 lbs of gunpowder, and reports that some of his crew 'intend to desert & claim the protection of the Spanish Authorities under plea of being Roman Catholics'",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "placed here with the other province-wide intelligence reports about the Bay",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "stamp 443 and hand 247 are both on n442",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "then Santa Barbara, and at Monterey sold Gov. Sola $700 of manta for the four presidios",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "leaf verified",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "title and scale line re-read at full resolution. AGI MP-MEXICO,582 carries the same form of the title",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Calleja to the Gov. of California, 9 Jul 1813",
+   "count": 1,
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Tte. José Francisco de Ortega to Tte.-Col. Juan Bautista de Anza, San Diego, 30 Nov. 1775, 'Expediente de investigación' on the burning of Mission San Diego and the death of Fr. Luis Jayme (certified copy by Capt. Fernando de Rivera y Moncada)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Comandante Fernando de Rivera y Moncada and Sgt. Mariano Carrillo, expediente on an Indian conspiracy which uncovered the confessions to the Nov. 1775 revolt, San Diego, 10 Aug.–4 Sept. 1776",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Capt. Fernando de Rivera y Moncada, interrogation of the imprisoned leaders of the San Diego revolt, San Diego, 31 May–18 June 1776",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tte. José Francisco de Ortega, interrogation of 'el indio Carlos', capitán of the mission ranchería and principal ringleader of the 5 Nov. 1775 revolt, declarations of 11, 13 and 15 Apr. 1776",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Cabo [Guillermo] Carrillo to Sgt. Francisco de Aguiar, report of the 'punitive expedition' to the ranchería de Alocuachomi, 20 June 1777",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Auto of Sgt. Francisco de Aguiar ordering the attack, Misión y escolta de San Juan Capistrano, 19 June 1777",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tte. José Francisco de Ortega, sumaria taken by Sgt. Francisco de Aguiar on the disorders in the San Juan Capistrano and San Gabriel escorts, 11 July 1777 (sumaria opened 26 May)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tte. José Francisco de Ortega, diligencias on the death of Cabo José Antonio Briones (the leaf's heading; the catalogue's 'Garci [Brito] Murillo' is wrong), with inventory of his goods, relaying Sgt. Carrillo's report of the assault on the despatch party, San Diego, 17 Aug. 1777",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tte. José Francisco de Ortega, instructions to Sgt. Mariano Carrillo for a punitive campaign against the gentiles who killed Cabo Briones",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Carrillo's operations report rendered 9 Oct. 1777",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Felipe de Neve to the Comandante General, 15 Apr. 1778",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Felipe de Neve to the Comandante General, 16 Oct. 1778",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Comte. Tte. José Francisco de Ortega, expediente on the Pamó conspiracy, the surprise of the ranchería (31 Mar. 1778) and the sentence of the four captains, San Diego, 6 Apr. 1778",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tte. José Francisco de Ortega to Gov. Felipe de Neve, report that the four Pamó ringleaders have been shot, San Diego, 12 Apr. 1778",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Comte. Felipe de Goycoechea to Gov. Pedro Fages, Santa Bárbara, 2 Sept. 1790, narrative of the ambush of Sgt. Olivera's patrol at the ranchería de Tinoqui",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Felipe de Goycoechea, habilitado, 'Ajuste formalisado al Sold.o Gab.l Espinosa, que murió en veinte y nueve de Agosto de 1790', Santa Bárbara, 30 Aug. 1790",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Felipe de Goycoechea, habilitado, 'Ajuste formalisado al Sold.o Hilario Carlon, q.e murió en veinte y nueve de Agosto de 1790', Santa Bárbara, 29 Aug. 1790",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Comte. Felipe de Goycoechea to Gov. Pedro Fages, Santa Bárbara, 19 Oct. 1790, on the failure of the pursuit",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tte. José Francisco de Ortega to Tte.-Col. Juan Bautista de Anza, informe on the San Diego revolt, San Diego, 30 Nov. 1775, ranchería roster at scan leaf n5",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Comandante Fernando de Rivera y Moncada and Sgt. Mariano Carrillo, expediente of Aug.–Sept. 1776 recording the confessions of the 1775 ringleaders and the ten rancherías invited into the plot",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tte. José Francisco de Ortega, interrogation of 'el indio Carlos', capitán of the mission ranchería and principal ringleader, 11, 13 and 15 Apr. 1776",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Hoja de servicios of Sargento Mariano de la Luz Verdugo, aged 42, Monterey, 31 Dec. 1786",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Hoja de servicios of Sargento Mariano de la Luz Verdugo, 31 Dec. 1781 (signed Diego Gonzáles)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Pedro Fages to the Comandante General, San Gabriel, 30 Dec. 1785 (4 docs), with the continuation of 5 Jan. 1786",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Pedro Fages to Tte. José de Zúñiga, 22 Nov. 1785, ordering the Indian justicias of San Gabriel deposed, the ringleaders arrested and 15–20 lashes given to the rebellious",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Pedro Fages to the Comandante General, Santa Bárbara / Monterey, 1786, on Sgt. Ignacio Olivera having punished two San Gabriel rebels without authority",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Deposition of José Reyes Pacheco, soldier of the Presidio del Altar, survivor from San Pedro y San Pablo de Bicuñer (the leaf gives no age; the catalogue's 22 is the next deponent's), taken at Sonoitac (Sonoyta), 31 Oct. 1781",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Deposition of Pedro Solares, soldier, survivor from La Purísima Concepción, taken at Sonoitac (Sonoyta), 31 Oct. 1781",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Deposition of Miguel Antonio Romero, soldier of the Presidio de San Carlos de Buenavista, survivor from San Pedro y San Pablo, taken at Sonoitac, 31 Oct. 1781",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Deposition of Matías de Castro, settler (poblador) of La Purísima Concepción, aged 46, taken at Sonoitac, 31 Oct. 1781",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Deposition of Juan José Mirandes, carpenter and settler of San Pedro y San Pablo, aged 33, taken at Sonoitac, 31 Oct. 1781",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Deposition of José Ygnacio de Bengochea, Jalchedún Indian raised at the Presidio del Altar, aged 20, survivor from San Pedro y San Pablo, taken at Sonoitac, 31 Oct. 1781",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Deposition of José Urrea, salaried Indian interpreter raised by Bernardo de Urrea, survivor from San Pedro y San Pablo, taken at Sonoitac, 31 Oct. 1781, with Neve's order forwarding the testimony to Croix",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Felipe de Neve to the Comandante General, 'Antecedentes de una mortandad'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the causes of the Yuma revolt, San Gabriel, 18 Nov. 1781",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Alférez Cayetano Limón's expedition to the Colorado, report to the Governor, San Gabriel, Sept. 1781 (the leaf heading reads 'Sbre'; catalogued as Dec.; it records no ransom of captives, which was Fages's)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Deposition of Pedro Solares, soldier, survivor from La Purísima Concepción, Sonoitac (Sonoyta), 31 Oct. 1781",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Comandante General Teodoro de Croix to Gov. Felipe de Neve, order for the estate settlement of the deceased Capt. Fernando de Rivera y Moncada, Arizpe, 7 Apr. 1782",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Felipe de Neve to the Viceroy / Comandante General, Loreto–Monterey, 16 May 1781, dispatching Sgt. Juan José Robles and 12 soldiers to the Colorado to meet Capt. Fernando de Rivera",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Felipe de Neve to Nicolás Soler, from the Misión de la Concepción on the Colorado, 27 Sept. 1782, settling a debt owed by Rivera",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov.-elect Pedro Fages to Gov. Felipe de Neve, San Gabriel, 23 Apr. 1782, 'Expedición al río Colorado'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Felipe de Neve, 'Expedición contra los Yumas', account of the 1782 punitive campaign, 16 Oct. 1782",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Felipe de Neve, Junta de Guerra y Real Hacienda orders for the Yuma campaign, Aug.–Oct. 1782",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Sola to Jose de la Guerra, San Carlos, 2 June 1819, 'Muertes por indios del Colorado': Colorado-River Indians killed Rufino Leyva, Mariano Cota and a neophyte at San Buenaventura on 30 May 1819 (per Fr. Jose Senan)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Lt. Luis Perez Fernandez (San Francisco) to Gov. Diego de Borica, 8 March 1795: the killing of seven Christian Indians - recently baptized Sacalanes who had fled Mission San Francisco - by Contra Costa gentiles",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Lt. Luis Perez Fernandez (San Francisco) to Gov. Borica, 29 May 1795: second account - a party of fourteen (two Indian alcaldes with old and new Christians) sent unarmed to fetch the fugitive Sacalanes met a large armed gentile force and all died but one",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Cpl. Marcos Briones (San Luis Obispo) to Comandante Sal, 8 January 1797, 'Muerte a un Indio cristiano': the killing of the neophyte Toribio by an old gentile and his two sons, who suspected him of having bewitched (enyerbado) his daughter, dead at the mission",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "day 16, the Cuchillon rancherias and one more killed",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Bartolo Pacheco to Sgt. Pedro Amador, Santa Clara, 15 March 1801, 'Relacion de lo acontecido a la partida en persecucion del indio Gijigues': the corporal and five soldiers sent for the gentile capitanejo Gijigues",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "it has not been done",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the order authorising the expedition",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the proposal. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "disposition of the captives",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the arrest",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "cover note",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "order to Sgt. Macario Castro to go after nine runaway neophytes with trustworthy Indians chosen by the friars. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gob. Pablo Vicente de Solá to Sgt. Juan de Ortega, Monterey, 1 Nov. 1815",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Pablo Vicente de Solá to P. Fr. [Luis] Antonio Martínez, Monterey, 17 June 1816, 'Instruido de cuanto le acaeció en la Expedicion'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Jun 8 entry on the same leaf names him in full as 'P. Fr. Luis Antº Martinez'. ⚠ The catalogue dates this record 11 June 1816 against the 17 June given here",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the cited page, 334, falls inside the record's span of 333-335, so the entry probably covers more than one oficio. Unresolved",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Luis Argüello to the Gov. of Alta California, San Francisco, 21 June 1816",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Luis Argüello to Gob. Solá, San Francisco, 30 June 1816",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gob. Solá to de la Guerra (in México), Monterey, 6 Jan. 1820",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the 1819 expeditions had poor results, but Sgt. Sánchez's was 'muy brillante'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gabriel Moraga to Gob. Solá, in the field, 16 Dec. 1819",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "his own report of the expedition against the Amajava: set out with 50 men and 10 vecinos eastward, reached Mongarayait/Agallaga (the last pasture, 27 horses lost), carried water in vessels and went on inland",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gob. Solá to Tte. Narciso Fabregat, Monterey, 21 Dec. 1819",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Mojave expedition failed to reach the Amajaba ranchería 'por la absoluta imposibilidad en que se hallan esos caminos, pastos, y agua para la caballada'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gob. Solá to Tte. Gabriel Moraga, Monterey, 3 Nov. 1819",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the final order for the Amajaba campaign: 50 men (35 cavalry from both presidios plus 15 Mazatlán infantry under Fabregat), the armament brought by Tte. Francisco Mª Ruiz, 4 artillerymen and a cannon with grape and ball",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Solá's borrador register of outgoing orders, 1815–1822 (Monterey)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Solá orders Moraga's 1819 punitive campaign to the Mojave (Amajabat/Mongallune) ranchería, 35 cavalry and 15 Mazatlán infantry under Tte. Narciso Fabregat, 'para conocer á los gentiles la bravura de las armas del Rey'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "diligencias on the death of P. Fr. Andres Quintana",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "death of Padre Quintana reported",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "order to view the body",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "causa criminal, interrogation of the neophyte Alberto on the murder of Fr. Quintana",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "sentence of the Quintana murderers, 10 Mar. 1816",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the condemned Santa Cruz neophytes shipped in the goleta Lidia",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the sentences",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "sentences in the Quintana causa",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Sola to the Viceroy, 5 Apr. 1816",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "receipt of the five convicted Indians",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "instructions forming the campaign, including the San Francisco party under Sgt. Sanchez",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "accuses the comandante of taking a bribe from the American captain. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the viceregal response to the affair",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "forwards the San Diego comandante's parte on the Lelia Bird",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "asks return of 223 confiscated otter skins",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "gentiles wound a Christian Indian woman at Mission Santa Catalina",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "three mounted guards posted",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Indians who killed the soldiers known to be roaming the sierra",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "four lances received. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "inventories of the effects of the deceased soldiers Juan Camacho and Jose Peiquera. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "an English vessel in the mouth of San Francisco, others anchored at Bodega with their guns landed",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Alta California presidios undefended, as the English themselves have noticed",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Sal to Arrillaga, San Francisco, 16 Mar. 1793. Leaf-verified across n261-n263, which corrected four published readings: sixteen days of surveillance, not ten (the ten days are the crew's own claim about their passage to Monterey)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "more than two months of English presence on the Native report, not six",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "a daylight watch, not a Sunday one",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "whether it also carries the Bodega orders is left open. The C-A record itself is unaffected",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Bodega land expedition",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "overland route 'grande rodeo y tierra incognita'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Sutil, Mexicana, Saturnina and Activo at Monterey from the northern explorations under Galiano, Valdes and de la Cuadra",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the frigate Santa Gertrudis from Nootka anchored at Monterey under Capitan de Navio Juan Francisco de la Cuadra. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "state of the Californian coast defences. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "official report of the revolt",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "scattered Purísima and Santa Inés Indians near Mission San Luis, one of San Luis itself named Berano",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "rewards for the action",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "report of the first expedition against Estanislao. ⚠ Leaf-verified at n15: the copyist's heading reads '1829. Mayo 10 S. José'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "order for the expedition",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "xx. 280",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "and viii. 46 (21 August 1839, a 75-man party returned to San José from the pursuit of eleven runaways, two killed)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "alférez Rafael Pinto marches with 15 soldiers to Mission San José",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "viii. 368, 373, 375, 382, 394-95",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "alférez Lázaro Piña with many rancherías and gentiles under their chiefs attacked them, killed many and shot those taken",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "xiv. 18",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "xxxiii. 56-57",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the raiders had already gone and the dark prevented tracking. ⚠ Leaf-verified at n526: «la partida se compone de 75 hombres provistos de 49 fusiles, 9 pares pistolas, 19 lanzas, 22 espadas y sables y 445 cartuchos todo en buen estado». The catalogue abstract reads 13 men, 4 muskets and 7 pairs of pistols",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the leaf reads 75, 49 and 9",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "que salió á escape por que del rancho de las animas se pasó á los Ang.s la gente que lo acompañaba». Offered 50 men, he answers that they will be like the muchachos he took from Los Ángeles, «no saben el manejo de las armas». ⚠ The catalogue abstract gives the flight to tired horses",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the leaf gives it to his escort leaving for Los Ángeles",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "on the 25th it overtook the thieves at the paraje 'agua de Ramón' about 100 leagues out",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the rearguard, surprised just before sunset at 'agua de Ramón', 'se componía de 20 hombres todos rifleros' and fled headlong, abandoning gear and about 500 cattle dead of hunger and thirst",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "not pursued further for the bad state of the horses and want of provisions",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Comandante de la Frontera reported the invasion without stating its causes, which Padre Caballero and the comandante are to report",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "causa vs. artillery Cabo Jose Joaquin Pina for the San Francisco salute, Pacheco to Alf. Ramirez, 24 Mar 1830",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "declarations and confessions, Echeandia with fiscals Pacheco and Pliego, Santa Barbara / Monterey, Feb 1830 (events Nov 1829)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "defector register, Agustin V. Zamorano, Santa Barbara, 14 Jan 1830",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "first report on the revolt",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the inhabitants killed the lieutenant and four men, mortally wounded three, and captured the rest of a thirteen-man raiding party. Sola orders church silver and valuables withdrawn from the coast",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "missions San Jose and Todos Santos sacked",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the attack on Mission San Jose del Cabo, 1 Feb, with about twelve prisoners taken by the defenders",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "with a Loreto draft of 21 July on the resulting criminal case",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Argüello, Monterey, 1 May 1825, headed 'Capitulacion'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Argüello to José Martínez, comandante of the Navío 'Asia', Monterey, 3 May 1825",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Argüello to Martínez, Monterey, 20 May 1825, headed 'Armamento'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Argüello to the Governor of the Plaza de Acapulco, Monterey, 21 May 1825",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Argüello to the Ministro de Guerra y Marina, Monterey, 21 May 1825",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Argüello to the Ministro de Guerra y Marina, Monterey, 2 May 1825",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Lucas Alamán, Ministro de Relaciones, to José Figueroa, Gefe Político nombrado de la Alta California, México, 17 May 1832",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Mariano G. Vallejo and Santiago Argüello to the President of the Asamblea, Los Angeles, 17 Feb 1832",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Pío Pico (Presidente de la Asamblea) and Agustín Olvera (srío) to the Juez 1º, Los Ángeles, 12 Feb 1845",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "John A. Sutter to Hügge, Salinas, 12 Jan 1845 (in German)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Contract between Pío Pico and John Paty, Los Angeles, 1 Mar 1845",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Luis Antonio Argüello (Monterey) to Santiago Argüello, 30 Jun 1824",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "José Ignacio Bernal(?) (San José) to the Comandante, 3 Nov 1826",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Ignacio Martínez (San Francisco) to Gov. José María Echeandía, 31 May 1827",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. José María Echeandía (San Diego) to the Ministro de Guerra, 22 May 1829",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Juan Crispín Pérez (San Gabriel) to the Alcalde de 1ª Instancia, 14 May 1840",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "aid to the two vecino pursuit parties under Ignacio Palomares",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "stragglers from the routed party",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Ignacio Palomares (San Bernardino) to the Juez de Paz, 19 May 1840",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Juan Bautista Leandri to the Prefecto, 20 May 1840",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Juan Bautista Leandri to the Prefecto interino del 2º Distrito, 19 May 1840",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Juan Bautista Leandri, May 1840 (3 docs, incl. the campaign report of 30 May)",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Felipe Lugo to the Prefecto, 9 Jun 1840",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "José Castro to Gov. Juan B. Alvarado, San Buenaventura",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "José Castro to Alvarado, San Buenaventura, May 1838",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "J. C. Frémont, Governor of California, to Juan Bautista Moreno (the leaf's heading: 'Pardon to Juan Bta. Moreno'; earlier cited as Alvarado), Los Angeles, 26 February 1847: full pardon 'in the intention of contributing to the tranquillity of the territory by the return of its citizens to their families and homes… for any acts committed during the present hostilities against the Govt of the U.S.', with free passage and entire security of property and person",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Arrillaga to the Viceroy, 26 June 1799 (the leaf's heading; catalogued as 16 June): four frigates anchored in the surgidero of Loreto, the capital itself",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "they left behind the captured balandra",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "intelligence that the ships carry 22–24 cannon and 60–116 crew and that 'no dejan buque sin darle caza'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Revolución under 'Juan Pivoré' expected",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Arrillaga to the Viceroy, Loreto, 27 June 1799, relaying Capt. Bernardo Suárez Infanzón's account: ransom of the balandra seized on 21 May, paid in sugar, chocolate and one church bell",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "losses about $8,000",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the English held her from the 10th to the 16th",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Arrillaga to the Viceroy, 30 June 1799: 'la situación de la Península es muy triste, rodeada de buques ingleses, cuyos número no bajan de 4, y sin ningunos elementos de defensa'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the entire southern garrison is 8 soldiers, 1 cabo and 1 sargento",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "proposes a 50-man militia at 4 reales a day",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Arrillaga to the Viceroy, Aug./Sept. 1799: the English fleet of four frigates departs",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "four Englishmen apprehended at Cabo San Lucas, the commander ordering three of them hanged",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "a Spanish brig on the Acapulco–San Blas run captured in the same campaign. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Viceroy to Arrillaga, Sept./Oct. 1799: orders that no refuge be given to English ships and that disembarkation be prevented",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the 50-man militia approved and armed with 26 muskets",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "by 18 October, 67 men including 4 cabos and 3 sargentos under Sgt. Javier Aguilar",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "skirmish at Los Naranjos in which Capitán Bahajes is wounded",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the capitanejos submit",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Miguel Pedrorena (Jamul) to the Government, 1 July 1845: 'Sobre expedición contra indios ladrones'",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "captains Juan María González and José Bahajes",
+   "count": 1,
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the 1794 retablo/altar approval",
+   "count": 1,
+   "datasets": [
+    "missionization-establishments"
+   ]
+  },
+  {
+   "text": "the 1810 confession refusal and the vecinos' representation",
+   "count": 1,
+   "datasets": [
+    "missionization-establishments"
+   ]
+  },
+  {
+   "text": "the 1779 founding blueprint for the Presidio del Canal de Santa Bárbara",
+   "count": 1,
+   "datasets": [
+    "missionization-establishments"
+   ]
+  },
+  {
+   "text": "the 1779 founding blueprint (presidio, missions, and the pueblo)",
+   "count": 1,
+   "datasets": [
+    "missionization-extras"
+   ]
+  },
+  {
+   "text": "the 1778 plan for pueblos on the Guadalupe and Porciúncula",
+   "count": 1,
+   "datasets": [
+    "missionization-extras"
+   ]
+  },
+  {
+   "text": "Arrillaga to the Viceroy, Monterey, 28 June 1810",
+   "count": 1,
+   "datasets": [
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "Luis Argüello to Arrillaga, San Francisco, 31 Jan 1813, 'Visita á los rusos'",
+   "count": 1,
+   "datasets": [
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "padrón of the neophyte Indians of Mission San Carlos, by Serra, 22 December 1781",
+   "count": 1,
+   "datasets": [
+    "native-california"
+   ]
+  },
+  {
+   "text": "order for the Amajaba campaign, Monterey, 1819",
+   "count": 1,
+   "datasets": [
+    "native-california"
+   ]
+  },
+  {
+   "text": "the 1790 interior-Chumash ambush of a Santa Bárbara patrol",
+   "count": 1,
+   "datasets": [
+    "native-california"
+   ]
+  },
+  {
+   "text": "headed 'Indios', Monterey, 1823",
+   "count": 1,
+   "datasets": [
+    "native-california"
+   ]
+  },
+  {
+   "text": "Padrón de los habitantes de la Villa de Branciforte, Dec 1803",
+   "count": 1,
+   "datasets": [
+    "population-californias"
+   ]
+  },
+  {
+   "text": "the founding session acta with the 1822 census",
+   "count": 1,
+   "datasets": [
+    "population-californias"
+   ]
+  },
+  {
+   "text": "notes pp. 297-318. Full English translation of all the actas de posesión and the relación",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "notes 62-63 p. 308. Full acta in English translation",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "note 73 p. 308. Full acta in English translation",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "note 24 (Punta Tosco identification). Full acta in English translation",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "note 138 p. 311. Full acta in English translation",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "bibliographical note p. 319",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "notes pp. 329-335",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Appendix No. VIII, facsimile of the relación, pp. 450-463",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Appendix No. XI, facsimile of the Declaración of Cermeño, pp. 505-532",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "bibliographical note p. 368. Translation plus photographic facsimile of the Declaración",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "source notes pp. 375-377",
+   "count": 1,
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "SF presidio condition report, Jun 1794",
+   "count": 1,
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "leaf-verified",
+   "count": 1,
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "the catalogue enters it as Monterey, April 1797",
+   "count": 1,
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "province-wide artillery inventory, Monterey, 5 September 1818",
+   "count": 1,
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "the New Helvetia records named in the dated series",
+   "count": 1,
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "Gov. to Viceroy, 8 May 1804",
+   "count": 1,
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "Muster analysis, Sept 1833",
+   "count": 1,
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "the decree it carries is of 1839",
+   "count": 1,
+   "datasets": [
+    "secularization-missions"
+   ]
+  },
+  {
+   "text": "Santa Bárbara general inventory, closing totals",
+   "count": 1,
+   "datasets": [
+    "secularization-missions"
+   ]
+  }
+ ]
+}

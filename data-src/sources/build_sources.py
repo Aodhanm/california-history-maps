@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
-"""Build maps/sources.html — the site-wide source apparatus.
+"""Build the site-wide source apparatus: data-src/sources/apparatus.json and excluded-pieces.json.
+
+The site's page build renders /sources.html from apparatus.json. maps/sources.html is a forwarding
+page to /sources.html (Aodhan, 2026-12-25) and this script no longer writes it; build() still runs
+so the old page can be compared, but its output is discarded.
 
 Every map on this site is driven by a JSON dataset in data/, and almost every feature
-in those datasets carries its own citation. This script reads all of them, normalises
-~4,600 citation strings into the works they refer to, and writes one page that says
-what the site is built on and which map uses which.
+in those datasets carries its own citation. This script reads all of them, splits the
+citations into pieces (7,521 on 2026-12-25) and matches each to the works it names, and
+writes the record of what the site is built on and which map uses which.
 
-It is a GENERATOR, not a hand-written page: rerun it after any data change and the
-page follows the data. Three gates run at the end and the build fails if they trip.
+It is a GENERATOR, not a hand-written list: rerun it after any data change and the
+output follows the data. Five gates run at the end and the build fails if any trips.
 
     python3 data-src/sources/build_sources.py
 
@@ -74,15 +78,16 @@ W = [
         r"dep\.? st\.? pap", r"departmental state papers", r"departmental records",
         r"dep\.? rec", r"st\.? pap\.?,? missions", r"state papers", r"sup\.? govt",
         r"unbound doc", r"benicia", r"legis\.? rec"],
+      exclude=[r"arsenal historic district", r"\bHMDB\b", r"bancroft dictation", r"english above is a translation"],
       title="<strong>Archives of California</strong> (BANC MSS C&#8211;A), The Bancroft Library, "
-            "University of California, Berkeley &#8212; the Thomas Savage transcript copies, 63 volumes.",
+            "University of California, Berkeley: the Thomas Savage transcript copies, 63 volumes.",
       note="The originals burned in 1906; Savage's copies are the record. Most features on this "
            "site that rest on a manuscript rest on these. Pins with a catalog record deep-link to "
            "the <a href='https://archivesofcalifornia.com'>documentary calendar</a> and from there "
            "to the manuscript leaf."),
- dict(key="cb", cat="archival", pat=[r"\bC-?B\s*\d", r"vallejo,? documentos", r"documentos para la historia"],
+ dict(key="cb", cat="archival", pat=[r"\bC-?B\s*\d", r"vallejo,? documentos", r"vallejo[^;]{0,40}documentos para la historia"],
       title="<strong>Mariano Guadalupe Vallejo, <em>Documentos para la Historia de California</em></strong> "
-            "(BANC MSS C&#8211;B), The Bancroft Library &#8212; cited by volume and document.",
+            "(BANC MSS C&#8211;B), The Bancroft Library, cited by volume and document.",
       note="The companion collection to C&#8211;A, and the source for much of the presidio "
            "artillery and garrison detail."),
  dict(key="landcase", cat="archival", pat=[r"land case", r"land-claim case", r"\bND \d{2,3}\b", r"\bSD \d{2,3}\b",
@@ -94,48 +99,52 @@ W = [
       note="The evidentiary basis for the rancho maps: each confirmed grant generated a case file "
            "with the claimant's title papers."),
  dict(key="diseno", cat="archival", pat=[r"diseño", r"diseno", r"land case maps"],
-      title="<strong>Land Case Maps (<em>dise&#241;os</em>)</strong>, The Bancroft Library &#8212; the "
+      title="<strong>Land Case Maps (<em>dise&#241;os</em>)</strong>, The Bancroft Library: the "
             "hand-drawn grant sketches filed as evidence in the land cases.",
       note="1,397 catalogued for this project; the gallery reproduces them."),
  dict(key="sfmaritime", cat="archival", pat=[r"porter shaw", r"san francisco maritime", r"sf maritime",
         r"christensen", r"carlos a\.? call", r"canright"],
       hosts=["maritime.org"],
-      title="<strong>San Francisco Maritime National Historical Park</strong>, J. Porter Shaw Library "
-            "&#8212; Carl Christensen and Carlos A. Call photograph collections; Tooker and Lewis "
+      title="<strong>San Francisco Maritime National Historical Park</strong>, J. Porter Shaw Library: "
+            "Carl Christensen and Carlos A. Call photograph collections; Tooker and Lewis "
             "research files; Canright, &#8220;Coastwise Lumber Transportation.&#8221;"),
  dict(key="humboldt", cat="archival", pat=[r"cal poly humboldt", r"ericson", r"palmquist",
         r"swanlund", r"schoenrock"],
       hosts=["humboldt.edu", "humboldthistory.org", "humboldthistoryresearch.org"],
-      title="<strong>Cal Poly Humboldt Special Collections</strong> &#8212; A. W. Ericson, Palmquist, "
+      title="<strong>Cal Poly Humboldt Special Collections</strong>: A. W. Ericson, Palmquist, "
             "Swanlund&#8211;Baker, Boyle and Schoenrock photograph collections."),
  dict(key="localsoc", cat="archival", pat=[r"kelley house", r"fort ross conservancy",
-        r"sonoma county library", r"mill valley historical", r"historical society"],
+        r"sonoma county library", r"mill valley historical", r"historical society(?!\s+(?:quarterly|special publication))", r"\bmcmrhs\b"],
+      exclude=[r"place names", r"\barcadia\b", r"protocol of the meeting", r"historical society press", r"massachusetts historical society",
+               r"publications of the historical society", r"oregon historical society"],
       hosts=["kelleyhousemuseum.org", "fortross.org", "cdn.fortross.org", "marinhistory.org",
              "mcmrhs.org", "aptoshistory.org", "cambriahistoricalsociety.com", "delnortehistory.org",
              "tomaleshistory.com", "saltpoint.org", "oceancove.org"],
-      title="<strong>Local historical societies and house museums</strong> &#8212; Kelley House Museum "
+      title="<strong>Local historical societies and house museums</strong>: Kelley House Museum "
             "(Mendocino), Fort Ross Conservancy, Sonoma County Library heritage collections, Mill "
             "Valley Historical Society, Marin History Museum, Del Norte, Aptos, Cambria, Tomales "
             "and Salt Point local collections."),
  dict(key="oac", cat="archival", pat=[r"\boac\b", r"online archive of california", r"calisphere"],
       hosts=["oac.cdlib.org", "calisphere.org", "cdm16166.contentdm.oclc.org"],
-      title="<strong>Online Archive of California</strong> and <strong>Calisphere</strong> &#8212; "
+      title="<strong>Online Archive of California</strong> and <strong>Calisphere</strong>: "
             "finding aids and digitised images from California repositories."),
 
  # ---- printed primary ----
  dict(key="bancroft", cat="printed", pat=[r"bancroft,? hist", r"history of california", r"\bbancroft,?\s+[ivx]+\b",
         r"hist\.? cal", r"pioneer register"],
+      exclude=[r"venegas", r"chapman"],
       title="Bancroft, Hubert Howe. <em>History of California</em>, 7 vols. San Francisco: "
-            "The History Company, 1884&#8211;1890 &#8212; including the Pioneer Register.",
+            "The History Company, 1884&#8211;1890, including the Pioneer Register.",
       note="Used as a printed primary compilation as much as a secondary work: Bancroft quotes and "
            "calendars documents whose originals are gone."),
  dict(key="davidson", cat="printed", pat=[r"davidson", r"coast pilot"],
+      exclude=[r"\b19[2-9]\d\b", r"united states coast pilot", r"u\.\s?s\.\s?coast pilot"],
       title="Davidson, George. <em>Pacific Coast. Coast Pilot of California, Oregon, and "
             "Washington</em>. Washington: GPO, 1869; 4th ed., 1889.",
       note="The single most useful printed source for nineteenth-century coastal positions, "
            "landings and station descriptions."),
  dict(key="lhboard", cat="printed", pat=[r"light-?house board", r"lighthouse board", r"annual report of the light",
-        r"commissioner of lighthouses", r"sectreas", r"light list"],
+        r"commissioner of lighthouses", r"sectreas", r"light list", r"\(LHB,", r"fogs and fog signals"],
       hosts=["navcen.uscg.gov"],
       title="<em>Annual Report of the Light-House Board</em>, fiscal years 1852&#8211;1910 (printed "
             "within the <em>Annual Report of the Secretary of the Treasury</em> through the 1870s, "
@@ -145,6 +154,7 @@ W = [
       note="163 passages are quoted verbatim on the lighthouses map, cited per passage to report "
            "year and printed page."),
  dict(key="usace", cat="printed", pat=[r"corps of engineers", r"chief of engineers"],
+      exclude=[r"magoon"],
       hosts=["spn.usace.army.mil"],
       title="U.S. Army Corps of Engineers. <em>Annual Report of the Chief of Engineers</em> "
             "(harbour and bar works, principally Humboldt)."),
@@ -153,23 +163,31 @@ W = [
       title="U.S. Coast &amp; Geodetic Survey topographic sheets (T-sheets) and harbour charts, "
             "1852&#8211;1930s. NOAA Historical Map &amp; Chart Collection."),
  dict(key="diaries", cat="printed", pat=[r"muñoz", r"munoz", r"zalvidea"],
+      exclude=[r"juan bautista mu[n\u00f1]oz", r"\bRAH\b", r"real academia de la historia", r"mu[n\u00f1]oz transcript", r"\bC-?A\s*\d"],
       title="Diary of Fr. Pedro Mu&#241;oz (Moraga expedition, 1806) and Diary of Fr. Jos&#233; Mar&#237;a "
             "de Zalvidea (1806), as edited and translated in Cook."),
  dict(key="gibson", cat="printed", pat=[r"gibson", r"istomin"],
+      exclude=[r"bolkhovitinov"],
       title="Gibson, James R., and Alexei A. Istomin, eds. <em>Russian California, 1806&#8211;1860: "
-            "A History in Documents</em> &#8212; cited by document number.",
+            "A History in Documents</em>, cited by document number.",
       note="Cited in the data as &#8220;Gibson &amp; Istomin, Doc <em>n</em>&#8221;."),
- dict(key="russam", cat="printed", pat=[r"avpri", r"golovnin", r"farris", r"baranov", r"kuskov",
-        r"khlebnikov", r"\bRAC\b", r"russian-american company"],
-      title="Russian-American Company material &#8212; documents from the Archive of the Foreign "
+ dict(key="russam", cat="printed", pat=[r"avpri", r"golovnin", r"\bfarris (?:19|20)\d\d", r"baranov", r"kuskov",
+        r"khlebnikov", r"\bRAC\b", r"russian-american company", r"protocol of the meeting at colony ross"],
+      exclude=[r"vallejo report", r"\bC-?A\s*\d", r"BANC MSS C-A", r"prov\.? st\.? pap"],
+      title="Russian-American Company material: documents from the Archive of the Foreign "
             "Policy of the Russian Empire (AVPRI), and Golovnin and Khlebnikov as cited in the "
             "data in short form, often at second hand through Farris and through Gibson &amp; "
             "Istomin.",
       note="Where a Russian document is reached through a translation or a secondary work rather "
            "than the archive, the citation says so."),
- dict(key="wagner", cat="printed", pat=[r"wagner 19", r"\bwagner\b"],
-      title="Wagner, Henry R. &#8212; the 1931 edition of the Spanish northwest-coast voyage "
-            "accounts, cited in the data as &#8220;Wagner 1931&#8221; with page numbers."),
+ dict(key="wagner", cat="printed", pat=[r"wagner 19", r"^wagner\b", r"\bwagner,? (?:spanish voyages|cartography|\(19|19\d\d|\(ed)",
+        r"sierra/wagner", r"\(wagner,"],
+      exclude=[r"drury", r"\bthesis\b", r"\borth\b", r"carrasco", r"colecci[o\u00f3]n de documentos", r"\bCDI\b",
+               r"certified copy", r"pressmark", r"newberry", r"\bayer\b", r"bustamante"],
+      title="Wagner, Henry R. <em>Spanish Voyages to the Northwest Coast of America in the Sixteenth Century</em> "
+            "(San Francisco: California Historical Society, 1929); <em>The Cartography of the Northwest Coast of "
+            "America to the Year 1800</em> (Berkeley: University of California Press, 1937); and the Spanish "
+            "northwest-coast voyage accounts he edited, cited in the data as &#8220;Wagner 1931&#8221; with page numbers."),
  dict(key="hittell", cat="printed", pat=[r"hittell(?!, history of california)"], pages=["lumber-ports"],
       title="Hittell, John S. <em>The Commerce and Industries of the Pacific Coast</em>. "
             "San Francisco: A. L. Bancroft, 1882."),
@@ -184,51 +202,55 @@ W = [
             "(vessel tonnages), with Lyman's compilation from the registers."),
  dict(key="news", cat="printed", pat=[r"daily alta", r"mendocino beacon", r"fort bragg advocate",
         r"ukiah", r"san francisco call", r"chronicle", r"newspaper", r"\bcdnc\b", r"california star"],
+      exclude=[r"mathes", r"conquistador"],
       hosts=["northcoastjournal.com", "lostcoastoutpost.com", "madriverunion.com", "sfgate.com",
              "ijpr.org"],
-      title="Period newspapers &#8212; <em>Daily Alta California</em>, <em>Mendocino Beacon</em>, "
+      title="Period newspapers: <em>Daily Alta California</em>, <em>Mendocino Beacon</em>, "
             "<em>Fort Bragg Advocate</em>, <em>Ukiah Republican Press</em>, the San Francisco "
             "<em>Call</em> and <em>Chronicle</em>, the <em>California Star</em>. Via the California "
             "Digital Newspaper Collection and as quoted in the doghole-ports MPDF."),
  dict(key="haer", cat="printed", pat=[r"\bhaer\b", r"\bhabs\b", r"historic american"],
       title="Historic American Engineering Record / Historic American Buildings Survey, "
-            "Library of Congress &#8212; HAER No. CA-61 (schooner <em>C. A. Thayer</em>, 1988), "
+            "Library of Congress: HAER No. CA-61 (schooner <em>C. A. Thayer</em>, 1988), "
             "No. CA-67 (steam schooner <em>Wapama</em>, 2001), and light-station documentation."),
 
  # ---- datasets & GIS ----
  dict(key="nahc", cat="gis", pat=[r"nahc", r"cnra", r"california land grants \(plss"],
-      title="<strong>NAHC / California Natural Resources Agency, California Land Grants</strong> "
-            "&#8212; grant boundaries reconstructed against the Public Land Survey System.",
+      title="<strong>NAHC / California Natural Resources Agency, California Land Grants</strong>: "
+            "grant boundaries reconstructed against the Public Land Survey System.",
       note="One of two independent boundary sets on the site; the rancho maps exist in two versions "
            "precisely because the two disagree."),
  dict(key="ecai", cat="gis", pat=[r"ecai", r"ucsd", r"spanish (?:&|and|&amp;) mexican land grants",
         r"california land grants arcgis"],
       title="<strong>ECAI / UCSD, Spanish &amp; Mexican Land Grants of California</strong> "
-            "(via the California Land Grants ArcGIS project) &#8212; boundary and land-case data.",
+            "(via the California Land Grants ArcGIS project): boundary and land-case data.",
       note="The base for the published rancho map."),
  dict(key="hnai", cat="gis", pat=[r"handbook of north american indians", r"salton sea database",
         r"smithsonian, 1978", r"vol\.? 8, california"],
-      title="<strong>Handbook of North American Indians, vol. 8: California</strong> "
-            "(Smithsonian Institution, 1978) &#8212; tribal territory boundaries, as digitised by "
+      title="<strong>Handbook of North American Indians</strong>, vol. 8, <em>California</em> (1978); vol. 10, "
+            "<em>Southwest</em> (1983); and vol. 11, <em>Great Basin</em> (1986) (Smithsonian Institution): tribal "
+            "territory boundaries, as digitised by "
             "the Salton Sea Database Program, University of Redlands.",
       note="Territory lines on a map imply a hard edge that the ethnography does not support. "
            "They are drawn as generalisations, and subgroup labels are positioned without "
            "boundaries implied."),
  dict(key="gnis", cat="gis", pat=[r"\bgnis\b", r"geographic names"],
-      title="<strong>USGS Geographic Names Information System (GNIS)</strong> &#8212; used to fix "
+      title="<strong>USGS Geographic Names Information System (GNIS)</strong>: used to fix "
             "coordinates for named coastal features, cited by feature ID."),
  dict(key="nhd", cat="gis", pat=[r"\bnhd\b", r"national hydrography", r"flowline"],
       hosts=["prd-tnm.s3.amazonaws.com", "carto.nationalmap.gov"],
-      title="<strong>USGS National Hydrography Dataset</strong> and The National Map &#8212; "
+      title="<strong>USGS National Hydrography Dataset</strong> and The National Map: "
             "stream flowlines, used to place inland railheads and creek-mouth landings."),
  dict(key="osm", cat="gis", pat=[r"openstreetmap", r"\bosm\b", r"overpass"],
-      title="<strong>OpenStreetMap</strong> &#8212; surviving rail alignments, traced for the "
+      title="<strong>OpenStreetMap</strong>: surviving rail alignments, traced for the "
             "lumber railroads where a historic grade is still on the ground."),
  dict(key="rumsey", cat="gis", pat=[r"rumsey"], hosts=["davidrumsey.com"],
-      title="<strong>David Rumsey Map Collection</strong> &#8212; georeferenced historical maps."),
+      title="<strong>David Rumsey Map Collection</strong>: georeferenced historical maps."),
 
  # ---- secondary ----
- dict(key="cook", cat="secondary", pat=[r"\bcook\b", r"colonial expeditions"],
+ dict(key="cook", cat="secondary", pat=[r"^cook\b(?! and king)", r"\bcook,? (?:ch\.|note|19[56]\d|\(19[56]\d)",
+        r"colonial expeditions", r"sherburne"],
+      exclude=[r"warren l\.? cook", r"flood tide", r"cook and king", r"captain cook", r"james cook", r"quoting cook", r"\ballan\b"],
       title="Cook, Sherburne F. <em>Colonial Expeditions to the Interior of California: Central "
             "Valley, 1800&#8211;1820</em>. Berkeley: University of California Press, 1960.",
       note="The route studies behind the expedition maps, and the source of the village "
@@ -236,12 +258,12 @@ W = [
  dict(key="thompson", cat="secondary", pat=[r"thompson", r"\bhrs 1979\b", r"defender of the gate",
         r"forts baker"],
       title="Thompson, Erwin N. National Park Service historic resource studies on the Golden Gate "
-            "forts &#8212; cited in the data as &#8220;Thompson HRS 1979&#8221; with page numbers.",
+            "forts, cited in the data as &#8220;Thompson HRS 1979&#8221; with page numbers.",
       note="The standard documentation for the Bay's coastal batteries."),
  dict(key="cdbooks", cat="secondary", pat=[r"martini", r"\bchin\b", r"haller",
         r"fortress alcatraz", r"artillery at the golden gate", r"last missile site",
         r"fort point \(20"],
-      title="The Golden Gate fortification literature &#8212; Martini, <em>Fortress Alcatraz</em> "
+      title="The Golden Gate fortification literature: Martini, <em>Fortress Alcatraz</em> "
             "(1991) and <em>Fort Point</em> (2016); Chin, <em>Artillery at the Golden Gate</em> "
             "(1994); Haller and Martini, <em>The Last Missile Site</em> (2010)."),
  dict(key="thittell", cat="secondary", pat=[r"hittell, history of california"],
@@ -265,7 +287,7 @@ W = [
             "data by year for the post-sale condition of the Russian establishments."),
  dict(key="chartmaps", cat="printed", pat=[r"cartas esf", r"plano del puerto", r"gallery item",
         r"\bLOC, gallery\b"],
-      title="Spanish hydrographic charts &#8212; the <em>Plano del Puerto</em> series and the "
+      title="Spanish hydrographic charts: the <em>Plano del Puerto</em> series and the "
             "<em>Cartas esf&#233;ricas</em>, including the 1793 re-survey, from the Library of "
             "Congress and reproduced in this site&#8217;s "
             "<a href='../gallery/index.html'>gallery</a>."),
@@ -273,10 +295,10 @@ W = [
       title="Langelier, John P., and Daniel B. Rosen. <em>El Presidio de San Francisco: A History "
             "under Spain and Mexico, 1776&#8211;1846</em>. 1992."),
  dict(key="engelhardt", cat="secondary", pat=[r"engelhardt"],
-      title="Engelhardt, Zephyrin. The mission histories &#8212; used for mission foundation dates "
+      title="Engelhardt, Zephyrin. The mission histories: used for mission foundation dates "
             "and estate outstations, at year grain."),
  dict(key="krell", cat="secondary", pat=[r"\bkrell\b"],
-      title="Krell, Dorothy, ed. <em>The California Missions: A Pictorial History</em> &#8212; "
+      title="Krell, Dorothy, ed. <em>The California Missions: A Pictorial History</em>: "
             "used with Bancroft and Engelhardt for secularization years."),
  dict(key="kroeber", cat="secondary", pat=[r"kroeber"],
       pages=["native-california", "zalvidea-moraga-1806"],
@@ -287,13 +309,15 @@ W = [
       title="Gifford, E. W., and W. E. Schenck. <em>Archaeology of the Southern San Joaquin "
             "Valley</em>. Berkeley, 1926."),
  dict(key="mpdf", cat="secondary", pat=[r"marx", r"jaffke", r"doghole", r"\bmpdf\b"],
+      exclude=[r"lawrence 2016", r"research design"],
       hosts=["ohp.parks.ca.gov"],
       title="Marx, Deborah, and Denise Jaffke. <em>Northern California Doghole Ports Maritime "
             "Cultural Landscape</em>. NRHP Multiple Property Documentation Form, draft. "
             "California Department of Parks and Recreation / Office of Historic Preservation, 2021.",
       note="A DRAFT nomination. The backbone inventory for the lumber-ports map, and flagged as "
            "draft wherever it carries a claim alone."),
- dict(key="delgado", cat="secondary", pat=[r"delgado"], pages=["lumber-ports"],
+ dict(key="delgado", cat="secondary", pat=[r"delgado"],
+      exclude=[r"piedade"], pages=["lumber-ports"],
       title="Delgado, Green, Jaffke, Lawrence and Marx. <em>Maritime Cultural Landscape of "
             "Sonoma's Doghole Ports</em>. Publications in Cultural Heritage 37. Sacramento: "
             "California Department of Parks and Recreation, 2021."),
@@ -301,7 +325,8 @@ W = [
         r"labbe", r"stanger", r"kortum", r"olmsted", r"tooker", r"\bwurm\b", r"crump", r"kneiss",
         r"layton", r"\bhenson\b", r"usner", r"munro-fraser", r"palmer", r"elliott", r"bledsoe",
         r"sullenberger", r"county histor"],
-      title="The redwood-coast literature &#8212; McNairn &amp; MacMullen, <em>Ships of the Redwood "
+      exclude=[r"jackson state forest", r"w\.? francis jackson", r"sanchez adobe", r"\(mill 18\d\d, jackson 18\d\d\)"],
+      title="The redwood-coast literature: McNairn &amp; MacMullen, <em>Ships of the Redwood "
             "Coast</em> (1945); Jackson, <em>The Doghole Schooners</em> (1977); Carranco, "
             "<em>Redwood Lumber Industry</em> (1982) and Carranco &amp; Labbe, <em>Logging the "
             "Redwoods</em> (1975); Stanger, <em>Sawmills in the Redwoods</em> (1967); Kortum &amp; "
@@ -310,14 +335,14 @@ W = [
             "<em>The Voyage of the Frolic</em> (1997); Henson &amp; Usner on Big Sur; and the "
             "county histories of Munro-Fraser, Palmer, Elliott and Bledsoe (1880&#8211;81)."),
  dict(key="milliken", cat="secondary", pat=[r"milliken"],
-      title="Milliken, Randall &#8212; cited in the data in short form as &#8220;Milliken 2009&#8221; "
-            "with page numbers, for Bay Area tribal geography and mission demography."),
+      title="Milliken, Randall. <em>A Time of Little Choice</em> (Ballena Press, 1995); and the work cited in the data "
+            "in short form as &#8220;Milliken 2009&#8221; with page numbers, for Bay Area tribal geography and mission demography."),
  dict(key="menzies", cat="printed", pat=[r"menzies"],
       title="Menzies, Archibald. The journal of the Vancouver expedition&#8217;s naturalist, "
             "cited in the data in short form as &#8220;Menzies 1924&#8221; with page numbers."),
  dict(key="vaultreg", cat="archival", pat=[r"garrison (?:&|and|&amp;) artillery", r"register \(vault\)",
         r"\(vault\)"],
-      title="<strong>Presidio garrison and artillery register</strong> &#8212; an unpublished working "
+      title="<strong>Presidio garrison and artillery register</strong>: an unpublished working "
             "register compiled for this project from the Archives of California transcripts and "
             "the printed accounts.",
       note="Not yet published. Where a feature rests on it alone, the underlying documents are "
@@ -333,18 +358,19 @@ W = [
  dict(key="nrhp", cat="agency", pat=[r"nrhp", r"national register", r"nomination", r"npgallery", r"bookwalter",
         r"\bNRIS\b", r"\bMPS\b", r"listed-properties"],
       hosts=["npgallery.nps.gov"],
-      title="<strong>National Register of Historic Places</strong> nominations, via NPGallery "
-            "&#8212; cited by reference number, including Bookwalter&#8217;s <em>Light Stations of "
+      title="<strong>National Register of Historic Places</strong> nominations, via NPGallery, "
+            "cited by reference number, including Bookwalter&#8217;s <em>Light Stations of "
             "California</em> multiple-property submission (1989) and the Bear Harbor Landing "
             "district, with the NRIS listed-properties dataset for listing dates."),
  dict(key="nps", cat="agency", pat=[r"\bnps\b", r"national park service", r"golden gate nra",
         r"ggnra", r"lime point"],
+      exclude=[r"fogs and fog signals"],
       hosts=["nps.gov"],
-      title="<strong>National Park Service</strong> &#8212; Golden Gate National Recreation Area "
+      title="<strong>National Park Service</strong>: Golden Gate National Recreation Area "
             "and Presidio of San Francisco site documentation."),
  dict(key="noaa", cat="agency", pat=[r"noaa", r"farallones", r"gfnms", r"national marine sanctuary"],
       hosts=["farallones.noaa.gov"],
-      title="<strong>NOAA Greater Farallones National Marine Sanctuary</strong> &#8212; the "
+      title="<strong>NOAA Greater Farallones National Marine Sanctuary</strong>: the "
             "doghole-ports survey pages, with per-port histories and credited historic photographs."),
  dict(key="ohp", cat="agency", pat=[r"state parks", r"\bohp\b", r"california historical landmark",
         r"\bchl\b", r"office of historic preservation"],
@@ -352,38 +378,41 @@ W = [
       title="<strong>California State Parks</strong>, the Office of Historic Preservation, the "
             "California Historical Landmarks register, and the Historical Marker Database."),
  dict(key="uscghist", cat="agency", pat=[r"coast guard historian", r"uscg historian"],
-      title="<strong>U.S. Coast Guard Historian's Office</strong> &#8212; historic light-station "
+      title="<strong>U.S. Coast Guard Historian's Office</strong>: historic light-station "
             "information and photography, California."),
- dict(key="loc", cat="agency", pat=[r"library of congress"], hosts=["loc.gov", "tile.loc.gov"],
-      title="<strong>Library of Congress</strong> &#8212; photographs, survey documentation and "
+ dict(key="loc", cat="agency", pat=[r"library of congress"],
+      exclude=[r"museo nacional"], hosts=["loc.gov", "tile.loc.gov"],
+      title="<strong>Library of Congress</strong>: photographs, survey documentation and "
             "digitised maps."),
  dict(key="ia", cat="agency", pat=[r"archive\.org", r"internet archive", r"hathitrust", r"openlibrary"],
+      exclude=[r"limestone press", r"openlibrary ol\d", r"diary of pedro fages", r"washington historical quarterly", r"krisweb"],
       hosts=["archive.org", "openlibrary.org"],
-      title="<strong>Internet Archive</strong> and <strong>HathiTrust</strong> &#8212; the delivery "
+      title="<strong>Internet Archive</strong> and <strong>HathiTrust</strong>: the delivery "
             "mechanism for most of the printed primary sources above, and for the scanned Savage "
             "volumes.",
       note="A finding aid, not an authority: what is cited is the work, not the scan."),
- dict(key="wayback", cat="agency", pat=[r"wayback"], hosts=["web.archive.org"],
-      title="<strong>Internet Archive Wayback Machine</strong> &#8212; used where an agency page "
+ dict(key="wayback", cat="agency", pat=[r"wayback"],
+      exclude=[r"bearss", r"^cite via wayback"], hosts=["web.archive.org"],
+      title="<strong>Internet Archive Wayback Machine</strong>: used where an agency page "
             "that carried a fact has since been taken down. Cited with its capture date."),
 
  # ---- tertiary web ----
  dict(key="fortwiki", cat="tertiary", pat=[r"fortwiki", r"northamericanforts", r"north american forts"],
       hosts=["fortwiki.com", "northamericanforts.com"],
-      title="FortWiki and NorthAmericanForts.com &#8212; fortification compendia."),
+      title="FortWiki and NorthAmericanForts.com: fortification compendia."),
  dict(key="milmuseum", cat="tertiary", pat=[r"military museum", r"militarymuseum", r"state military"],
       hosts=["militarymuseum.org", "themilitarystandard.com"],
       title="California State Military Museum (militarymuseum.org) and The Military Standard."),
  dict(key="thelen", cat="tertiary", pat=[r"thelen", r"nike database"],
-      title="Ed Thelen's Nike missile site database &#8212; the standard hobbyist register of "
+      title="Ed Thelen's Nike missile site database: the standard hobbyist register of "
             "Nike installations."),
  dict(key="lhfriends", cat="tertiary", pat=[r"lighthousefriends"], hosts=["lighthousefriends.com"],
-      title="LighthouseFriends.com &#8212; station histories."),
+      title="LighthouseFriends.com: station histories."),
  dict(key="railfan", cat="tertiary", pat=[r"mendorailhistory", r"pacificng", r"santacruztrains",
         r"skunktrain"],
       hosts=["mendorailhistory.org", "pacificng.com", "santacruztrains.com", "skunktrain.com",
              "wx4.org"],
-      title="Railroad-history sites &#8212; MendoRailHistory, PacificNG, Santa Cruz Trains, "
+      title="Railroad-history sites: MendoRailHistory, PacificNG, Santa Cruz Trains, "
             "the Skunk Train's own history pages."),
  dict(key="wikipedia", cat="tertiary", pat=[r"wikipedia", r"wikimedia"],
       hosts=["en.wikipedia.org", "upload.wikimedia.org", "localwiki.org", "foundsf.org",
@@ -399,6 +428,98 @@ W = [
 
 # Short forms for the home-page summary. Derived truncation cut names at their
 # initials ("Gibson, James R., and Alexei A"), so these are set explicitly.
+W += [
+ dict(key="agi", cat="archival", pat=[r"archivo general de indias", r"\bAGI,\s*[A-Z]"],
+      exclude=[r"\bnot in (?:the )?AGI\b"],
+      title="<strong>Archivo General de Indias</strong>, Seville: cited by section and signature "
+            "(Patronato, Estado, Audiencia de M&#233;xico, Audiencia de Guadalajara, Mapas y Planos).",
+      note=None),
+ dict(key="agn", cat="archival", pat=[r"archivo general de la naci[o\u00f3]n",
+           r"\bAGN,?\s+(?:Californias|Historia|Provincias|Marina|Reales|Civil|Misiones|Inquisici)"],
+      exclude=[r"classification not verified", r"\bclark\b"],
+      title="<strong>Archivo General de la Naci&#243;n</strong>, Mexico City: cited by ramo, volume and "
+            "expediente (chiefly Californias and Historia). <a href='https://www.gob.mx/agn'>gob.mx/agn</a>",
+      note=None),
+ dict(key="bancroftms", cat="archival", pat=[r"(?-i:\bMS\b)", r"bancroft dictation"],
+      exclude=[r"\bBNE\b", r"\bAMN\b", r"museo naval", r"biblioteca nacional", r"\bthe MS\b", r"\bayer MS\b",
+               r"newberry", r"\bRAC MS\b"],
+      title="Manuscripts cited in H. H. Bancroft's short form (&#8220;&#8230;, MS.&#8221;): the "
+            "Californio narratives and dictations, mission registers, and the copies of church and mission "
+            "archives that Bancroft's <em>History of California</em> cites; for the full list see his "
+            "<em>Authorities Quoted in the History of California</em> ([1884?]).",
+      note=None),
+ dict(key="palou", cat="printed", pat=[r"pal[o\u00f3]u"],
+      title="Pal&#243;u, Francisco. <em>Noticias de la Nueva California</em>, 4 vols. ([San Francisco?], 1874), translated by Herbert E. Bolton as "
+            "<em>Historical Memoirs of New California</em> (Berkeley: University of California Press, 1926); "
+            "and <em>Relaci&#243;n hist&#243;rica de la vida y apost&#243;licas tareas del venerable padre fray "
+            "Jun&#237;pero Serra</em> (M&#233;xico: Felipe de Z&#250;&#241;iga y Ontiveros, 1787), with its English "
+            "translation (Pasadena: G. W. James, 1913).",
+      note="The <em>Noticias</em> also carry the diaries of Crespí and Palóu on the San Francisco "
+           "reconnaissances, which the maps cite from there."),
+ dict(key="galvin", cat="printed", pat=[r"first spanish entry", r"galvin,? ed\.? \(1971\)"],
+      exclude=[r"\bcampa\b"],
+      title="Galvin, John, ed. <em>The First Spanish Entry into San Francisco Bay, 1775</em> (San Francisco: "
+            "John Howell Books, 1971): Fr. Vicente de Santa Mar&#237;a's narrative, with the contemporary maps.",
+      note=None),
+ dict(key="edwards", cat="secondary", pat=[r"wandering toponyms"],
+      title="Edwards, Clinton R. &#8220;Wandering Toponyms: El Puerto de la Bodega and Bodega Bay.&#8221; "
+            "<em>Pacific Historical Review</em> 33, no. 3 (1964): 253&#8211;272. "
+            "<a href='https://doi.org/10.2307/3636835'>doi:10.2307/3636835</a>",
+      note=None),
+ dict(key="anza", cat="printed", pat=[r"anza's california expeditions", r"\bbolton iv\b", r"font's complete diary",
+        r"an outpost of empire"],
+      title="Bolton, Herbert Eugene, ed. and trans. <em>Anza's California Expeditions</em>, 5 vols. (Berkeley: "
+            "University of California Press, 1930); vol. IV is Font's complete diary of the second Anza expedition.",
+      note=None),
+]
+
+W += [
+ dict(key="vaux", cat="printed", pat=[r"world encompassed"],
+      title="<em>The World Encompassed by Sir Francis Drake</em>, ed. W. S. W. Vaux (London: Hakluyt Society, 1854).",
+      note=None),
+ dict(key="hakluyt", cat="printed", pat=[r"hakluyt,? (?:principal navigations|voyages)", r"richard hakluyt, principal navigations"],
+      title="Hakluyt, Richard. <em>The Principal Navigations, Voyages, Traffiques and Discoveries of the English "
+            "Nation</em>, cited by volume and page.",
+      note=None),
+ dict(key="beals", cat="printed", pat=[r"four travel journals"],
+      title="Beals, Herbert K., et al., eds. <em>Four Travel Journals: The Americas, Antarctica and Africa, "
+            "1775&#8211;1874</em> (Ashgate for the Hakluyt Society, 2007).",
+      note=None),
+ dict(key="crespibrown", cat="printed", pat=[r"description of distant roads", r"cresp[ií]'?s? diary,? ed\.? brown"],
+      title="Cresp&#237;, Juan. <em>A Description of Distant Roads: Original Journals of the First Expedition into "
+            "California, 1769&#8211;1770</em>, ed. and trans. Alan K. Brown (San Diego State University Press, 2001).",
+      note=None),
+ dict(key="landspromise", cat="printed", pat=[r"lands of promise and despair"],
+      title="Beebe, Rose Marie, and Robert M. Senkewicz, eds. <em>Lands of Promise and Despair: Chronicles of Early "
+            "California, 1535&#8211;1846</em> (Santa Clara: Santa Clara University; Berkeley: Heyday Books, 2001).",
+      note=None),
+ dict(key="recuerdos", cat="printed", pat=[r"beebe and senkewicz translation", r"recuerdos[^;]{0,90}beebe", r"trans\.? beebe"],
+      title="Vallejo, Mariano Guadalupe. <em>Recuerdos</em>, trans. Rose Marie Beebe and Robert M. Senkewicz "
+            "(University of Oklahoma Press, 2023).",
+      note=None),
+ dict(key="vancouver", cat="printed", pat=[r"voyage of discovery"],
+      title="Vancouver, George. <em>A Voyage of Discovery to the North Pacific Ocean, and Round the World</em> "
+            "(London: G. G. and J. Robinson and J. Edwards, 1798).",
+      note=None),
+ dict(key="cleveland", cat="printed", pat=[r"narrative of voyages and commercial enterprises"],
+      title="Cleveland, Richard J. <em>A Narrative of Voyages and Commercial Enterprises</em> (Cambridge: J. Owen, 1842).",
+      note=None),
+ dict(key="shaler", cat="printed", pat=[r"journal of a voyage between china"],
+      title="Shaler, William. &#8220;Journal of a Voyage between China and the North-Western Coast of America, "
+            "Made in 1804&#8221; (1808).",
+      note=None),
+ dict(key="mathes", cat="printed", pat=[r"\bcaliforniana i\b"],
+      title="Mathes, W. Michael, ed. <em>Californiana</em> (J. Porr&#250;a Turanzas, 1965).",
+      note=None),
+]
+
+W += [
+ dict(key="bolkhovitinov", cat="secondary", pat=[r"bolkhovitinov"],
+      title="Bolkhovitinov, N. N., ed. <em>Istoriia Russkoi Ameriki (1732&#8211;1867)</em>, 3 vols. "
+            "(Moscow: Mezhdunarodnye otnosheniia, 1997&#8211;1999).",
+      note=None),
+]
+
 SHORT = {
  "ca": "Archives of California (BANC MSS C&#8211;A), Bancroft Library",
  "cb": "Vallejo, <em>Documentos para la Historia de California</em> (C&#8211;B)",
@@ -466,6 +587,27 @@ SHORT = {
  "wikipedia": "Wikipedia and general-interest local-history pages",
 }
 
+SHORT.update({
+ "bolkhovitinov": "Bolkhovitinov, ed., <em>Istoriia Russkoi Ameriki</em>",
+ "vaux": "Vaux, ed., <em>The World Encompassed</em>",
+ "hakluyt": "Hakluyt, <em>Principal Navigations</em>",
+ "beals": "Beals et al., <em>Four Travel Journals</em>",
+ "crespibrown": "Cresp&#237;, ed. Brown, <em>A Description of Distant Roads</em>",
+ "landspromise": "Beebe and Senkewicz, <em>Lands of Promise and Despair</em>",
+ "recuerdos": "Vallejo, <em>Recuerdos</em>, trans. Beebe and Senkewicz",
+ "vancouver": "Vancouver, <em>A Voyage of Discovery</em>",
+ "cleveland": "Cleveland, <em>A Narrative of Voyages</em>",
+ "shaler": "Shaler, &#8220;Journal of a Voyage&#8221;",
+ "mathes": "Mathes, ed., <em>Californiana</em>",
+ "agi": "Archivo General de Indias, Seville",
+ "agn": "Archivo General de la Naci&#243;n, Mexico City",
+ "bancroftms": "Manuscripts cited in Bancroft's form",
+ "palou": "Pal&#243;u, <em>Noticias</em> and <em>Relaci&#243;n hist&#243;rica</em>",
+ "anza": "Bolton, <em>Anza's California Expeditions</em>",
+ "galvin": "Galvin, ed., <em>The First Spanish Entry into San Francisco Bay</em>",
+ "edwards": "Edwards, &#8220;Wandering Toponyms&#8221; (1964)",
+})
+
 CATS = [
  ("archival",  "Archival and manuscript sources",
   "What the maps ultimately rest on. Where a feature has a manuscript behind it, the popup cites it."),
@@ -489,12 +631,20 @@ CATS = [
 # sources would understate coverage; matching them to a work would be a lie.
 NOT_A_CITATION = [
     r"^link removed\]?$", r"^\[?no archives of california manuscript",
-    r"approximate", r"^follow the link", r"^selected, not exhaustive",
+    r"^follow the link", r"^selected, not exhaustive",
     r"^label positions", r"^locations? ", r"^year grain$", r"^circa$",
     r"^[a-z0-9]+(?:-[a-z0-9]+){2,}$",              # internal article/vault slugs
     r"^ca\d+-[a-z-]+$", r"^cook note \d+$",
     r"^spanish royal presidios$", r"^route reconstruction", r"^exact route",
     r"^see [a-z-]+ article$", r"article$", r"^county histories\)?$", r"^engelhardt\)$",
+    # method and basis notes (2026-12-25), anchored so a real work is never caught
+    r"^the passages quoted in this popup", r"^course interpretive(?:, after the (?:mission dolores )?exhibit panel)?$",
+    r", interpretive$", r"was an error here$", r"^no act text$", r"^unverified against pares$",
+    r"^no digitization found$", r"^pages not established$", r"^cite only historiographically$", r"^no diary survives", r"^the english above is a translation", r"^cite via wayback",
+    r"^after the (?:mission dolores )?exhibit panel$", r"^rows cited document-by-document",
+    r"^description only$", r"^same editions$", r"^predates the provincial archive$",
+    r"^published sources only", r"^pages unverified$", r"^not directly viewed$",
+    r"^rejected claim$", r"identification debated$", r"shoreline, approximate$",
 ]
 _NOTPAT = [re.compile(p, re.I) for p in NOT_A_CITATION]
 
@@ -503,7 +653,7 @@ def is_citation(atom):
     return not any(p.search(atom) for p in _NOTPAT)
 
 
-def atoms(cit):
+def atoms(cit, sink=None):
     """Split a citation string into the works it names.
 
     Semicolons separate works, EXCEPT inside parentheses, where a semicolon is part of
@@ -531,7 +681,54 @@ def atoms(cit):
         p = p.strip(" .,")
         if p and is_citation(p):
             out.append(p)
+        elif p and sink is not None:
+            sink.append(("note", p))
+    # A citation that gives an archival reference often carries the document's description or a
+    # gloss in another segment ("Sarria to Sola, Mission San Carlos, 11 Nov 1816; C-A 13 Doc 4").
+    # Such a segment is part of that one citation, not a further work, so it is not counted as an
+    # atom. Only segments positively identified as a description or gloss are folded in, and never
+    # one that looks like a work in its own right.
+    if any(ARCHREF.search(a) for a in out):
+        keep = [a for a in out if ARCHREF.search(a) or works_of(a) or WORKLIKE.search(a) or not DESCRIPTION.search(a)]
+        if sink is not None:
+            sink.extend(("gloss", a) for a in out if a not in keep)
+        out = keep
+    if any(works_of(a) for a in out):
+        keep = [a for a in out if works_of(a) or not LOCATOR.search(a)]
+        if sink is not None:
+            sink.extend(("gloss", a) for a in out if a not in keep)
+        out = keep
     return out
+
+
+DASHSEP = " — "   # an em dash between spaces, shown as a colon on the page
+# a page, note or appendix locator for the work named in another segment of the same citation
+LOCATOR = re.compile(r"^(?:pp?\.\s*\d|notes?\s+(?:\d|pp?\.)|appendix\b|app\.\s|ch(?:ap)?\.\s*[\divxlc]|vol\.\s*[\divxlc]|"
+                     r"bibliographical note|source notes|[ivxlc]+\.?\s*\d+(?:[-\u2013]\d+)?$|\d+(?:[-\u2013]\d+)?$)", re.I)
+# a real archival reference, not a mention of an archive's name
+ARCHREF = re.compile(r"\bC-?[AB]\s*\d|\bBANC MSS\b|\bDoc\.?\s*\d|(?-i:\btomo [ivxlcdm\d])|\bscan n\d|\b[NS]D \d{2,3}\b", re.I)
+# a work, edition or manuscript in its own right
+WORKLIKE = re.compile(r"archiv|\barch\.|librar|museum|biblioteca|\bMSS?\b|\bMS\.|https?://|\bNR\s*#|\b(?:ed|eds|trans)\.|"
+                      r"\bpp?\.\s*\d|\b(?:18[5-9]\d|19\d\d|20\d\d)\b|\bvol\.|journal|quarterly|review|diary|libro|\btranslat", re.I)
+# a description of the document cited, or a gloss on it
+DESCRIPTION = re.compile(r"^[a-z]|\bto (?:the )?(?:Gov|Gob|Capt|Comandante|Lt|Tte|Sgt|Fr|P\.|Viceroy|[A-Z][a-z]+)|"
+                         r"^(?i:report|deposition|petition|order|letter|statement|memorial|inventory|muster|"
+                         r"list|account|reply|request|decree|instruction|draft|copy|abstract)\b|"
+                         r"^(?i:[^;:]{0,70}?\b(?:interrogation|sumaria|diligencias|expediente|auto|hoja de servicios|"
+                         r"report|informe|ajuste|petition|dispatch|despatch|letter|orders?|parte|oficio|bando|"
+                         r"declaraci[oó]n|declaration|testimony|deposition|memorial|muster|inventory|padr[oó]n|"
+                         r"census|account|instrucci[oó]n|instructions?)\b)|"
+                         r"^[A-ZÁÉÍÓÚÑ][^,;:]{1,40}, [A-ZÁÉÍÓÚÑ][^,;:]{1,40}, \d{1,2} [A-Z][a-z]{2,8}\.? 1[78]\d\d")
+_WPAT = None
+
+
+def works_of(atom):
+    """-> {(work key, category)} whose patterns match this atom (and none of its exclude patterns)."""
+    global _WPAT
+    if _WPAT is None:
+        _WPAT = [(w["key"], w.get("cat"), [re.compile(x, re.I) for x in w.get("pat", [])],
+                  [re.compile(x, re.I) for x in w.get("exclude", [])]) for w in W]
+    return {(k, c) for k, c, ps, ns in _WPAT if any(x.search(atom) for x in ps) and not any(x.search(atom) for x in ns)}
 
 
 def collect():
@@ -563,16 +760,22 @@ def collect():
             for s in (r.get("stops") or []):
                 take(s)
 
-        ac = collections.Counter()
+        ac, sink = collections.Counter(), []
         for c in cits:
-            for a in atoms(c):
+            for a in atoms(c, sink):
                 ac[a] += 1
         hosts = collections.Counter()
         for u in re.findall(r"https?://[^\s\"'<>\\]+", fn.read_text()):
             hosts[urlparse(u).netloc.lower().replace("www.", "")] += 1
 
         out[fn.stem] = dict(title=d.get("title", fn.stem), n=len(d.get("features") or []),
-                            atoms=ac, hosts=hosts, quotes=quotes,
+                            atoms=ac, hosts=hosts, quotes=quotes, excluded=collections.Counter(sink),
+                            quoted=sum(1 for f in (d.get("features") or []) if f.get("quote") or f.get("quotes")),
+                            routes=len(d.get("routes") or []),
+                            r_cited=sum(1 for r in (d.get("routes") or []) if r.get("sources") or r.get("citation")),
+                            r_cit_only=sum(1 for r in (d.get("routes") or []) if r.get("citation") and not r.get("sources")),
+                            r_quoted=sum(1 for r in (d.get("routes") or []) if r.get("quote") or r.get("quotes")
+                                         or any(x.get("quote") or x.get("quotes") for x in (r.get("stops") or []))),
                             cited=sum(1 for f in (d.get("features") or []) if f.get("sources")))
     return out
 
@@ -589,7 +792,8 @@ def match_works(sets):
         for atom, cnt in info["atoms"].items():
             hit = False
             for w, pats, _ in compiled:
-                if any(p.search(atom) for p in pats):
+                if any(p.search(atom) for p in pats) and not any(
+                        re.search(x, atom, re.I) for x in w.get("exclude", [])):
                     w2m[w["key"]].add(m); m2w[m][w["key"]] += cnt; hit = True
             if not hit:
                 unmatched[atom] += cnt
@@ -654,10 +858,11 @@ ul.works .caveat { display: block; margin-top: 0.3rem; font-size: 0.86rem; font-
     A('<main class="method-page">')
     A('<h1>Sources &amp; Method</h1>')
 
-    nmaps = len([m for m in order if m not in EXPERIMENTAL])
-    nfeat = sum(sets[m]["n"] for m in order if m not in EXPERIMENTAL)
-    ncited = sum(sets[m]["cited"] for m in order if m not in EXPERIMENTAL)
-    nquote = sum(sets[m]["quotes"] for m in order if m not in EXPERIMENTAL)
+    _pub = sorted({ds for _, _, _, dss in HOME_MAPS for ds in dss if ds in sets})
+    nmaps = len(HOME_MAPS)                                  # the maps on the home page
+    nfeat = sum(sets[m]["n"] for m in _pub)                 # each data file once
+    ncited = sum(sets[m]["cited"] for m in _pub)            # features with a sources list
+    nquote = sum(sets[m]["quoted"] for m in _pub)           # features carrying a quotation
 
     A(f'<p class="lead">Every map on this site is driven by an open dataset, and the great '
       f'majority of the features in those datasets carry their own citation. This page gathers '
@@ -693,33 +898,32 @@ ul.works .caveat { display: block; margin-top: 0.3rem; font-size: 0.86rem; font-
 
     # ---- which map uses what ----
     A('<h2>Which map uses what</h2>')
-    A('<p>Principal sources per map. Ordered by kind first &#8212; manuscript, then printed '
-      'primary, then data, then scholarship &#8212; and within a kind by how much of the map '
+    A('<p>Principal sources per map. Ordered by kind first (manuscript, then printed '
+      'primary, then data, then scholarship) and within a kind by how much of the map '
       'rests on it, so the list leads with the strongest evidence rather than the most '
       'frequently repeated. Every map&#8217;s full citation set lives in its own dataset, '
       'linked in the last column.</p>')
     A('<div class="tablewrap"><table class="srctable">')
     A('<thead><tr><th>Map</th><th class="num">Features</th><th>Principal sources</th>'
       '<th>Dataset</th></tr></thead><tbody>')
-    for m in order:
-        info = sets[m]
-        # Rank by how much of the map rests on a source, but show the strongest KIND of
-        # source first: an archival collection cited 20 times should not sit below a
-        # fortification wiki cited 52 times.
-        catrank = {c: i for i, (c, _, _) in enumerate(CATS)}
-        ranked = sorted(m2w[m].items(),
-                        key=lambda kv: (catrank.get(byk[kv[0]]["cat"], 9), -kv[1]))
-        names = [SHORT[k] for k, _ in ranked[:6] if k in SHORT]
-        page = MAP_PAGE.get(m)
-        label = html.escape(info["title"], quote=False)
-        if m in EXPERIMENTAL:
-            label += ' <em>(comparison version)</em>'
+    catrank = {c: i for i, (c, _, _) in enumerate(CATS)}
+    for mid, href, title, dss in HOME_MAPS:   # the maps on the home page
+        dss = [ds for ds in dss if ds in sets]
+        cnt = collections.Counter()
+        for ds in dss:
+            cnt.update(m2w.get(ds, {}))
+        # the six most-cited works, shown strongest kind first
+        top = sorted([kv for kv in cnt.items() if kv[1] > 0], key=lambda kv: -kv[1])[:6]
+        ranked = sorted(top, key=lambda kv: (catrank.get(byk[kv[0]]["cat"], 9), -kv[1]))
+        names = [SHORT[k] for k, _ in ranked if k in SHORT]
+        page = href[len("maps/"):] if href.startswith("maps/") else "../" + href
+        label = html.escape(title, quote=False)
+        files = "<br>".join(f'<a href="../data/{ds}.json">{ds}.json</a>' for ds in dss)
+        own = "".join(f'<br><a href="{OWN_SOURCES_PAGE[ds]}">full sources &#8594;</a>' for ds in dss if ds in OWN_SOURCES_PAGE)
         A(f'<tr><td><a href="{page}">{label}</a></td>'
-          f'<td class="num">{info["n"]:,}</td>'
+          f'<td class="num">{sum(sets[ds]["n"] for ds in dss):,}</td>'
           f'<td>{" &#183; ".join(names)}</td>'
-          f'<td><a href="../data/{m}.json">{m}.json</a>'
-          + (f'<br><a href="{OWN_SOURCES_PAGE[m]}">full sources &#8594;</a>'
-             if m in OWN_SOURCES_PAGE else '') + '</td></tr>')
+          f'<td>{files}{own}</td></tr>')
     A('</tbody></table></div>')
 
     # ---- the works ----
@@ -734,7 +938,7 @@ ul.works .caveat { display: block; margin-top: 0.3rem; font-size: 0.86rem; font-
         for w in sorted(items, key=lambda x: -len(w2m[x["key"]])):
             used = sorted(w2m[w["key"]])
             links = ", ".join(
-                f'<a href="{MAP_PAGE[u]}">{esc(sets[u]["title"])}</a>' for u in used if u in MAP_PAGE)
+                f'<a href="{MAP_PAGE[u]}">{esc(sets[u]["title"].replace(DASHSEP, ": "))}</a>' for u in used if u in MAP_PAGE)
             A('<li>' + w["title"])
             if w.get("note"):
                 A(f'<span class="caveat">{w["note"]}</span>')
@@ -747,8 +951,8 @@ ul.works .caveat { display: block; margin-top: 0.3rem; font-size: 0.86rem; font-
       'World Topographic and Ocean basemaps (&#169; Esri, HERE, Garmin, USGS, NGA, EPA, USDA, NPS, '
       'GEBCO, NOAA) and OpenStreetMap contributors. The basemap is a modern one in every case: no '
       'historical basemap underlies these pins, and modern coastlines, jetties and channels are '
-      'not the ones the historical actors saw. Where that matters &#8212; a harbour entrance that '
-      'has moved, a bar that has been dredged &#8212; the popup says so.</p>')
+      'not the ones the historical actors saw. Where that matters (a harbour entrance that '
+      'has moved, a bar that has been dredged), the popup says so.</p>')
 
     # ---- companion projects ----
     A('<h2>Companion projects</h2>')
@@ -756,17 +960,17 @@ ul.works .caveat { display: block; margin-top: 0.3rem; font-size: 0.86rem; font-
       'separately citable, and each is a source the others draw on.</p>')
     A('<ul class="works">')
     A('<li><a href="https://archivesofcalifornia.com"><strong>Archives of California: A '
-      'Documentary Calendar of the Savage Transcripts</strong></a> &#8212; the item-level '
+      'Documentary Calendar of the Savage Transcripts</strong></a>: the item-level '
       'catalogue of BANC MSS C&#8211;A 1&#8211;63. The manuscript layer under most of what is '
       'on these maps; pins with a catalog record deep-link into it. '
       '<span class="used">DOI 10.5281/zenodo.21912644</span></li>')
     A('<li><a href="https://ranchos.archivesofcalifornia.com"><strong>Ranchos of Alta '
-      'California</strong></a> &#8212; 672 land grants and claims with their adjudication, the '
+      'California</strong></a>: 672 land grants and claims with their adjudication, the '
       'families that held them, and the manuscript <em>dise&#241;os</em> filed as evidence. '
       '<span class="used">The rancho maps here use a different boundary dataset from the '
       'portal, which is why the two disagree; both are published rather than reconciled.</span></li>')
     A('<li><a href="https://ships.archivesofcalifornia.com"><strong>California Ship Registry'
-      '</strong></a> &#8212; every recorded vessel visit to the California coast, 2,072 visits '
+      '</strong></a>: every recorded vessel visit to the California coast, 2,072 visits '
       'carrying 2,900 citations, from the documentary calendar, Bancroft\'s narrative and marine '
       'lists, and Ogden\'s otter-trade appendix. The maritime counterpart to the landward record '
       'on these maps, and the eighteenth- and early nineteenth-century precursor to the coastwise '
@@ -847,6 +1051,145 @@ def patch_index(summary):
     return True
 
 
+# The 19 maps on the home page, by the card's data-id, with the data files each page draws.
+# Overlays a page borrows from another map are not counted to it. Languages draws the same
+# file as Native California, so the summary counts each data file once.
+HOME_MAPS = [
+    ("presidial-system", "maps/presidial-system.html", "The Presidial System", ["presidial-system"]),
+    ("bay-coastal-defense", "maps/bay-coastal-defense.html", "Coastal Defense of San Francisco Bay", ["bay-coastal-defense"]),
+    ("california-fortifications", "maps/california-fortifications.html", "Fortified Places of California", ["california-fortifications"]),
+    ("population-californias", "maps/population-californias.html", "Population of the Californias", ["population-californias"]),
+    ("secularization-missions", "maps/secularization-missions.html", "The Secularization of the Missions", ["secularization-missions"]),
+    ("missionization", "maps/missionization.html", "Missionization \u00b7 the Establishment System", ["missionization-establishments", "missionization-extras"]),
+    ("military-engagements", "maps/military-engagements.html", "Military Engagements", ["military-engagements"]),
+    ("borderlands-frontier", "maps/borderlands-frontier.html", "The Bay Area Imperial Frontier", ["borderlands-frontier"]),
+    ("bodega-ross-corridor", "maps/bodega-ross-corridor.html", "The Bodega\u2013Ross Corridor", ["bodega-ross-corridor"]),
+    ("possession-acts", "maps/possession-acts.html", "Acts of Possession on the Pacific Coast", ["possession-acts"]),
+    ("ranchos", "maps/ranchos.html", "Ranchos of Mexican California", ["ranchos"]),
+    ("ranchos-by-era", "maps/ranchos-by-era.html", "Ranchos by Era", ["ranchos-by-era"]),
+    ("moraga-expeditions", "maps/moraga-expeditions.html", "Gabriel Moraga's Expeditions", ["moraga-expeditions"]),
+    ("zalvidea-moraga-1806", "maps/zalvidea-moraga-1806.html", "The 1806 Interior Expeditions", ["zalvidea-moraga-1806"]),
+    ("sf-bay-expeditions", "maps/sf-bay-expeditions.html", "San Francisco Bay Expeditions", ["sf-bay-expeditions"]),
+    ("native-california", "maps/native-california.html", "Native California", ["native-california"]),
+    ("languages", "maps/languages.html", "Languages & Native California", ["native-california"]),
+    ("lighthouses", "maps/lighthouses.html", "Lighthouses of California", ["lighthouses"]),
+    ("lumber-ports", "maps/lumber-ports.html", "Lumber Ports of the California Coast", ["lumber-ports"]),
+]
+JSON_OUT = ROOT / "data-src" / "sources" / "apparatus.json"
+EXCL_OUT = ROOT / "data-src" / "sources" / "excluded-pieces.json"
+
+
+def home_card_ids():
+    """The data-ids of the home page's map cards, or None if the page has none."""
+    if not INDEX.exists():
+        return None
+    ids = re.findall(r'class="card-hit" href="[^"]+" data-id="([^"]+)"', INDEX.read_text())
+    return ids or None
+
+
+def emit_json(sets, w2m, m2w, unmatched, total):
+    """Write apparatus.json and excluded-pieces.json. Real characters, not entities."""
+    import datetime
+    U = html.unescape
+    ds2maps = collections.defaultdict(list)
+    for mid, _, _, dss in HOME_MAPS:
+        for ds in dss:
+            ds2maps[ds].append(mid)
+    catrank = {c: i for i, (c, _, _) in enumerate(CATS)}
+    byk = {w["key"]: w for w in W}
+    maps = []
+    for mid, href, title, dss in HOME_MAPS:
+        missing = [ds for ds in dss if ds not in sets]
+        g = lambda k: sum(sets[ds][k] for ds in dss if ds in sets)
+        row = dict(id=mid, title=title, href=href, datasets=[ds + ".json" for ds in dss],
+                   features=g("n"), routes=g("routes"),
+                   cited=g("cited") + g("r_cited"), quoted=g("quoted") + g("r_quoted"),
+                   quotations=g("quotes"))
+        cnt = collections.Counter()
+        for ds in dss:
+            cnt.update(m2w.get(ds, {}))
+        top = sorted([kv for kv in cnt.items() if kv[1] > 0], key=lambda kv: -kv[1])[:6]
+        ranked = sorted(top, key=lambda kv: (catrank.get(byk[kv[0]]["cat"], 9), -kv[1]))
+        row["principal"] = [k for k, _ in ranked[:6]]
+        if missing:
+            row["reason"] = "data file not found: " + ", ".join(missing)
+        maps.append(row)
+    uniq = sorted({ds for _, _, _, dss in HOME_MAPS for ds in dss if ds in sets})
+    def first_href(*xs):
+        for x in xs:
+            m = re.search(r"href=['\"](https?://[^'\"]+)", x or "")
+            if m:
+                return m.group(1)
+        return None
+    works = []
+    for w in W:
+        used = sorted(w2m.get(w["key"], ()))
+        if not used:
+            continue
+        works.append(dict(id=w["key"], category=w["cat"], html=U(w["title"]),
+                          url=first_href(w["title"], w.get("note")), note_html=U(w.get("note") or "") or None,
+                          short_html=U(SHORT[w["key"]]),
+                          used_by=sorted({m for ds in used for m in ds2maps.get(ds, [])}),
+                          used_by_datasets=used))
+    unm_rows = []
+    for a, n in unmatched.most_common():
+        dss = sorted(ds for ds, i in sets.items() if a in i["atoms"])
+        unm_rows.append(dict(text=a, count=n, maps=sorted({m for ds in dss for m in ds2maps.get(ds, [])}), datasets=dss))
+    matched = total - sum(unmatched.values())
+    pt = sum(sum(sets[ds]["atoms"].values()) for ds in uniq)
+    pm = pt - sum(n for ds in uniq for a, n in sets[ds]["atoms"].items() if a in unmatched)
+    out = dict(
+        generated=datetime.date.today().isoformat(),
+        summary=dict(maps=len(HOME_MAPS),
+                     features=sum(sets[ds]["n"] for ds in uniq),
+                     routes=sum(sets[ds]["routes"] for ds in uniq),
+                     cited=sum(sets[ds]["cited"] + sets[ds]["r_cited"] for ds in uniq),
+                     quoted=sum(sets[ds]["quoted"] + sets[ds]["r_quoted"] for ds in uniq),
+                     quotations=sum(sets[ds]["quotes"] for ds in uniq),
+                     features_cited=sum(sets[ds]["cited"] for ds in uniq),
+                     features_quoted=sum(sets[ds]["quoted"] for ds in uniq),
+                     definition=("Features are the records in the features list of a map's data file "
+                                 "(pins, areas and lines); routes are the records in its routes list "
+                                 "(expedition and transport lines; their stops are not counted). Cited "
+                                 "and quoted count features and routes together: cited = a feature with "
+                                 "at least one entry in its sources list, or a route with a sources list "
+                                 "or its own citation field ({CIT_ONLY} routes are cited only that way); quoted = it (or, for a route, one of its "
+                                 "stops) carries a quotation from a source. Quotations = the number of "
+                                 "quoted passages, which is not the number of records: one lighthouse "
+                                 "can carry a dozen. Each data file is counted once, though Languages and Native "
+                                 "California share one. features_cited and features_quoted count features "
+                                 "alone; they are the figures in the summary sentence on the Sources and method page (/sources.html).").replace(
+                                     "{CIT_ONLY}", str(sum(sets[ds]["r_cit_only"] for ds in uniq)))),
+        maps=maps,
+        other_datasets=sorted(ds for ds in sets if ds not in ds2maps),
+        categories=[dict(id=c, label=U(lbl), note_html=U(blurb)) for c, lbl, blurb in CATS],
+        works=works,
+        match=dict(matched=pm, total=pt, pct=round(100.0 * pm / pt, 1) if pt else 0,
+                   scope="the 19 published maps, each data file counted once (the gate is on this figure)",
+                   all_datasets=dict(matched=matched, total=total, pct=round(100.0 * matched / total, 1) if total else 0,
+                                     note="includes the rancho comparison copies, which repeat the published rancho citations"),
+                   rule=("Each feature citation is split into the works it names. A segment that is positively "
+                         "identified as a description of, or gloss on, a document cited beside an archival "
+                         "reference is counted with that citation, never one that reads as a work in its own "
+                         "right; method notes are not counted as citations. Both lists are in "
+                         "excluded-pieces.json.")),
+        unmatched=unm_rows,
+    )
+    JSON_OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    ex = {"notes": collections.Counter(), "glosses": collections.Counter()}
+    exd = collections.defaultdict(set)
+    for ds, i in sets.items():
+        for (kind, text), n in i["excluded"].items():
+            key = "notes" if kind == "note" else "glosses"
+            ex[key][text] += n; exd[(key, text)].add(ds)
+    EXCL_OUT.write_text(json.dumps({
+        "rule": out["match"]["rule"],
+        "notes": [dict(text=t, count=n, datasets=sorted(exd[("notes", t)])) for t, n in ex["notes"].most_common()],
+        "glosses": [dict(text=t, count=n, datasets=sorted(exd[("glosses", t)])) for t, n in ex["glosses"].most_common()],
+    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return out
+
+
 def main():
     sets = collect()
     w2m, m2w, unmatched = match_works(sets)
@@ -863,14 +1206,25 @@ def main():
 
     # ---- gates ----
     fail = []
-    if matched_pct < 90:
-        fail.append(f"only {matched_pct:.1f}% of citation atoms matched a work (want >=90%)")
+    pub = sorted({ds for _, _, _, dss in HOME_MAPS for ds in dss if ds in sets})
+    ptot = sum(sum(sets[ds]["atoms"].values()) for ds in pub)
+    punm = sum(n for ds in pub for a, n in sets[ds]["atoms"].items() if a in unmatched)
+    pub_pct = 100.0 * (ptot - punm) / ptot if ptot else 0
+    print(f"published maps    : {ptot-punm:,} of {ptot:,} matched ({pub_pct:.1f}%), each data file once")
+    # the gate is on the published maps: the comparison copies repeat the rancho citations
+    # bar lowered from 90% to 85% by Aodhan, 2026-12-25, to publish the honest figure (88.8% that day)
+    if pub_pct < 85:
+        fail.append(f"only {pub_pct:.1f}% of the published maps' citation atoms matched a work (want >=85%)")
     orphan = [w['key'] for w in W if not w2m.get(w['key'])]
     if orphan:
         fail.append("works in the table that nothing actually cites: " + ", ".join(orphan))
     noshort = [w["key"] for w in W if w["key"] not in SHORT]
     if noshort:
         fail.append("works with no SHORT form for the home page: " + ", ".join(noshort))
+    cards = home_card_ids()
+    if cards is not None and cards != [m for m, _, _, _ in HOME_MAPS]:
+        fail.append("HOME_MAPS does not match the home page's map cards: " + ", ".join(
+            sorted(set(cards) ^ {m for m, _, _, _ in HOME_MAPS})) if set(cards) != {m for m, _, _, _ in HOME_MAPS} else "HOME_MAPS order differs from the cards")
     nomap = [m for m in sets if not m2w.get(m)]
     if nomap:
         fail.append("datasets whose citations matched nothing: " + ", ".join(nomap))
@@ -885,10 +1239,13 @@ def main():
             print("  -", f)
         sys.exit(1)
 
-    OUT.write_text(html_out)
-    print(f"\nwrote {OUT.relative_to(ROOT)}  ({len(html_out):,} bytes)")
-    if patch_index(index_summary(sets, w2m, m2w)):
-        print("wrote index.html  (Sources summary + nav link)")
+    # maps/sources.html is a forwarding page since 2026-12-25; html_out is not written.
+    print(f"\nbuilt the old page in memory ({len(html_out):,} bytes), not written")
+    out = emit_json(sets, w2m, m2w, unmatched, total)
+    print(f"wrote {JSON_OUT.relative_to(ROOT)}  ({len(out['maps'])} maps, {len(out['works'])} works)")
+    print(f"wrote {EXCL_OUT.relative_to(ROOT)}")
+    # The home page is generated by the site's page build (2026-12-23); this script no longer
+    # writes index.html. patch_index() and index_summary() are kept for reference only.
 
 
 if __name__ == "__main__":

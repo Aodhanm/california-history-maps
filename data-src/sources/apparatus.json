@@ -1,0 +1,7729 @@
+{
+ "generated": "2026-12-25",
+ "summary": {
+  "maps": 19,
+  "features": 2046,
+  "routes": 43,
+  "cited": 1942,
+  "quoted": 75,
+  "quotations": 199,
+  "features_cited": 1899,
+  "features_quoted": 71,
+  "definition": "Features are the records in the features list of a map's data file (pins, areas and lines); routes are the records in its routes list (expedition and transport lines; their stops are not counted). Cited and quoted count features and routes together: cited = a feature with at least one entry in its sources list, or a route with a sources list or its own citation field (29 routes are cited only that way); quoted = it (or, for a route, one of its stops) carries a quotation from a source. Quotations = the number of quoted passages, which is not the number of records: one lighthouse can carry a dozen. Each data file is counted once, though Languages and Native California share one. features_cited and features_quoted count features alone; they are the figures in the summary sentence on the Sources and method page (/sources.html)."
+ },
+ "maps": [
+  {
+   "id": "presidial-system",
+   "title": "The Presidial System",
+   "href": "maps/presidial-system.html",
+   "datasets": [
+    "presidial-system.json"
+   ],
+   "features": 24,
+   "routes": 0,
+   "cited": 24,
+   "quoted": 1,
+   "quotations": 1,
+   "principal": [
+    "ca",
+    "vaultreg"
+   ]
+  },
+  {
+   "id": "bay-coastal-defense",
+   "title": "Coastal Defense of San Francisco Bay",
+   "href": "maps/bay-coastal-defense.html",
+   "datasets": [
+    "bay-coastal-defense.json"
+   ],
+   "features": 103,
+   "routes": 0,
+   "cited": 103,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "bancroft",
+    "thompson",
+    "nps",
+    "fortwiki",
+    "milmuseum",
+    "thelen"
+   ]
+  },
+  {
+   "id": "california-fortifications",
+   "title": "Fortified Places of California",
+   "href": "maps/california-fortifications.html",
+   "datasets": [
+    "california-fortifications.json"
+   ],
+   "features": 54,
+   "routes": 0,
+   "cited": 54,
+   "quoted": 12,
+   "quotations": 13,
+   "principal": [
+    "ca",
+    "bancroft",
+    "countyhist",
+    "lumberbooks",
+    "nps",
+    "milmuseum"
+   ]
+  },
+  {
+   "id": "population-californias",
+   "title": "Population of the Californias",
+   "href": "maps/population-californias.html",
+   "datasets": [
+    "population-californias.json"
+   ],
+   "features": 41,
+   "routes": 0,
+   "cited": 41,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "ca"
+   ]
+  },
+  {
+   "id": "secularization-missions",
+   "title": "The Secularization of the Missions",
+   "href": "maps/secularization-missions.html",
+   "datasets": [
+    "secularization-missions.json"
+   ],
+   "features": 52,
+   "routes": 0,
+   "cited": 52,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "ca",
+    "bancroft",
+    "krell",
+    "nps",
+    "ohp"
+   ]
+  },
+  {
+   "id": "missionization",
+   "title": "Missionization · the Establishment System",
+   "href": "maps/missionization.html",
+   "datasets": [
+    "missionization-establishments.json",
+    "missionization-extras.json"
+   ],
+   "features": 62,
+   "routes": 0,
+   "cited": 62,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "ca",
+    "vaultreg",
+    "bancroft",
+    "gibson",
+    "engelhardt",
+    "lumberbooks"
+   ]
+  },
+  {
+   "id": "military-engagements",
+   "title": "Military Engagements",
+   "href": "maps/military-engagements.html",
+   "datasets": [
+    "military-engagements.json"
+   ],
+   "features": 198,
+   "routes": 0,
+   "cited": 157,
+   "quoted": 7,
+   "quotations": 8,
+   "principal": [
+    "ca",
+    "bancroftms",
+    "cb",
+    "bancroft",
+    "landspromise",
+    "cook"
+   ]
+  },
+  {
+   "id": "borderlands-frontier",
+   "title": "The Bay Area Imperial Frontier",
+   "href": "maps/borderlands-frontier.html",
+   "datasets": [
+    "borderlands-frontier.json"
+   ],
+   "features": 120,
+   "routes": 0,
+   "cited": 84,
+   "quoted": 3,
+   "quotations": 3,
+   "principal": [
+    "ca",
+    "bancroft",
+    "russam",
+    "wagner",
+    "menzies",
+    "gibson"
+   ]
+  },
+  {
+   "id": "bodega-ross-corridor",
+   "title": "The Bodega–Ross Corridor",
+   "href": "maps/bodega-ross-corridor.html",
+   "datasets": [
+    "bodega-ross-corridor.json"
+   ],
+   "features": 48,
+   "routes": 3,
+   "cited": 44,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "ca",
+    "russam",
+    "wagner",
+    "bancroft",
+    "gibson",
+    "langelier"
+   ]
+  },
+  {
+   "id": "possession-acts",
+   "title": "Acts of Possession on the Pacific Coast",
+   "href": "maps/possession-acts.html",
+   "datasets": [
+    "possession-acts.json"
+   ],
+   "features": 68,
+   "routes": 0,
+   "cited": 68,
+   "quoted": 5,
+   "quotations": 5,
+   "principal": [
+    "agi",
+    "agn",
+    "wagner",
+    "bancroft",
+    "palou",
+    "engelhardt"
+   ]
+  },
+  {
+   "id": "ranchos",
+   "title": "Ranchos of Mexican California",
+   "href": "maps/ranchos.html",
+   "datasets": [
+    "ranchos.json"
+   ],
+   "features": 401,
+   "routes": 0,
+   "cited": 401,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "landcase",
+    "diseno",
+    "hoffman",
+    "nahc"
+   ]
+  },
+  {
+   "id": "ranchos-by-era",
+   "title": "Ranchos by Era",
+   "href": "maps/ranchos-by-era.html",
+   "datasets": [
+    "ranchos-by-era.json"
+   ],
+   "features": 533,
+   "routes": 0,
+   "cited": 533,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "landcase",
+    "hoffman",
+    "ecai",
+    "ohp"
+   ]
+  },
+  {
+   "id": "moraga-expeditions",
+   "title": "Gabriel Moraga's Expeditions",
+   "href": "maps/moraga-expeditions.html",
+   "datasets": [
+    "moraga-expeditions.json"
+   ],
+   "features": 40,
+   "routes": 8,
+   "cited": 8,
+   "quoted": 4,
+   "quotations": 6,
+   "principal": [
+    "ca",
+    "bancroftms",
+    "bancroft",
+    "recuerdos",
+    "cook",
+    "langelier"
+   ]
+  },
+  {
+   "id": "zalvidea-moraga-1806",
+   "title": "The 1806 Interior Expeditions",
+   "href": "maps/zalvidea-moraga-1806.html",
+   "datasets": [
+    "zalvidea-moraga-1806.json"
+   ],
+   "features": 49,
+   "routes": 3,
+   "cited": 29,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "diaries",
+    "cook",
+    "kroeber",
+    "gifford"
+   ]
+  },
+  {
+   "id": "sf-bay-expeditions",
+   "title": "San Francisco Bay Expeditions",
+   "href": "maps/sf-bay-expeditions.html",
+   "datasets": [
+    "sf-bay-expeditions.json"
+   ],
+   "features": 0,
+   "routes": 14,
+   "cited": 14,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "ca",
+    "bancroft",
+    "palou",
+    "anza",
+    "galvin",
+    "crespibrown"
+   ]
+  },
+  {
+   "id": "native-california",
+   "title": "Native California",
+   "href": "maps/native-california.html",
+   "datasets": [
+    "native-california.json"
+   ],
+   "features": 113,
+   "routes": 0,
+   "cited": 113,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "ca",
+    "hnai"
+   ]
+  },
+  {
+   "id": "languages",
+   "title": "Languages & Native California",
+   "href": "maps/languages.html",
+   "datasets": [
+    "native-california.json"
+   ],
+   "features": 113,
+   "routes": 0,
+   "cited": 113,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "ca",
+    "hnai"
+   ]
+  },
+  {
+   "id": "lighthouses",
+   "title": "Lighthouses of California",
+   "href": "maps/lighthouses.html",
+   "datasets": [
+    "lighthouses.json"
+   ],
+   "features": 48,
+   "routes": 0,
+   "cited": 48,
+   "quoted": 43,
+   "quotations": 163,
+   "principal": [
+    "lhboard",
+    "davidson",
+    "tsheet",
+    "uscghist",
+    "wayback",
+    "nrhp"
+   ]
+  },
+  {
+   "id": "lumber-ports",
+   "title": "Lumber Ports of the California Coast",
+   "href": "maps/lumber-ports.html",
+   "datasets": [
+    "lumber-ports.json"
+   ],
+   "features": 92,
+   "routes": 15,
+   "cited": 107,
+   "quoted": 0,
+   "quotations": 0,
+   "principal": [
+    "localsoc",
+    "davidson",
+    "mpdf",
+    "lumberbooks",
+    "nrhp",
+    "wikipedia"
+   ]
+  }
+ ],
+ "other_datasets": [
+  "missions-establishments",
+  "ranchos-experimental",
+  "ranchos-experimental-nahc"
+ ],
+ "categories": [
+  {
+   "id": "archival",
+   "label": "Archival and manuscript sources",
+   "note_html": "What the maps ultimately rest on. Where a feature has a manuscript behind it, the popup cites it."
+  },
+  {
+   "id": "printed",
+   "label": "Printed primary sources",
+   "note_html": "Published contemporaneously with the events, or printing documents whose originals are gone."
+  },
+  {
+   "id": "gis",
+   "label": "Datasets, boundaries and geographic data",
+   "note_html": "Where the lines and the coordinates come from. These carry their own uncertainties, stated below."
+  },
+  {
+   "id": "secondary",
+   "label": "Secondary scholarship and reference works",
+   "note_html": "Used for context, for dating at year grain, and for the interpretive claims the maps make."
+  },
+  {
+   "id": "agency",
+   "label": "Government agencies, registers and digital repositories",
+   "note_html": "Agency documentation, the National Register, and the platforms that deliver the scans."
+  },
+  {
+   "id": "tertiary",
+   "label": "Tertiary web sources",
+   "note_html": "Compendia and enthusiast sites. These are useful for leads and for orientation, and they are <strong>not treated as authorities</strong>. Where one of these is the only support for a claim, the popup says so."
+  }
+ ],
+ "works": [
+  {
+   "id": "ca",
+   "category": "archival",
+   "html": "<strong>Archives of California</strong> (BANC MSS C–A), The Bancroft Library, University of California, Berkeley: the Thomas Savage transcript copies, 63 volumes.",
+   "url": "https://archivesofcalifornia.com",
+   "note_html": "The originals burned in 1906; Savage's copies are the record. Most features on this site that rest on a manuscript rest on these. Pins with a catalog record deep-link to the <a href='https://archivesofcalifornia.com'>documentary calendar</a> and from there to the manuscript leaf.",
+   "short_html": "Archives of California (BANC MSS C–A), Bancroft Library",
+   "used_by": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "california-fortifications",
+    "languages",
+    "military-engagements",
+    "missionization",
+    "moraga-expeditions",
+    "native-california",
+    "population-californias",
+    "possession-acts",
+    "presidial-system",
+    "secularization-missions",
+    "sf-bay-expeditions"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "california-fortifications",
+    "military-engagements",
+    "missionization-establishments",
+    "missionization-extras",
+    "missions-establishments",
+    "moraga-expeditions",
+    "native-california",
+    "population-californias",
+    "possession-acts",
+    "presidial-system",
+    "secularization-missions",
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "id": "cb",
+   "category": "archival",
+   "html": "<strong>Mariano Guadalupe Vallejo, <em>Documentos para la Historia de California</em></strong> (BANC MSS C–B), The Bancroft Library, cited by volume and document.",
+   "url": null,
+   "note_html": "The companion collection to C–A, and the source for much of the presidio artillery and garrison detail.",
+   "short_html": "Vallejo, <em>Documentos para la Historia de California</em> (C–B)",
+   "used_by": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "california-fortifications",
+    "military-engagements"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "california-fortifications",
+    "military-engagements"
+   ]
+  },
+  {
+   "id": "landcase",
+   "category": "archival",
+   "html": "<strong>United States District Court land case files for California</strong>, The Bancroft Library (Northern and Southern District series, cited as ND / SD by case number). Digitised at digicoll.lib.berkeley.edu.",
+   "url": null,
+   "note_html": "The evidentiary basis for the rancho maps: each confirmed grant generated a case file with the claimant's title papers.",
+   "short_html": "U.S. District Court land case files, Bancroft Library",
+   "used_by": [
+    "lumber-ports",
+    "ranchos",
+    "ranchos-by-era"
+   ],
+   "used_by_datasets": [
+    "lumber-ports",
+    "ranchos",
+    "ranchos-by-era",
+    "ranchos-experimental",
+    "ranchos-experimental-nahc"
+   ]
+  },
+  {
+   "id": "diseno",
+   "category": "archival",
+   "html": "<strong>Land Case Maps (<em>diseños</em>)</strong>, The Bancroft Library: the hand-drawn grant sketches filed as evidence in the land cases.",
+   "url": null,
+   "note_html": "1,397 catalogued for this project; the gallery reproduces them.",
+   "short_html": "Land Case Maps (<em>diseños</em>), Bancroft Library",
+   "used_by": [
+    "ranchos"
+   ],
+   "used_by_datasets": [
+    "ranchos",
+    "ranchos-experimental-nahc"
+   ]
+  },
+  {
+   "id": "sfmaritime",
+   "category": "archival",
+   "html": "<strong>San Francisco Maritime National Historical Park</strong>, J. Porter Shaw Library: Carl Christensen and Carlos A. Call photograph collections; Tooker and Lewis research files; Canright, “Coastwise Lumber Transportation.”",
+   "url": null,
+   "note_html": null,
+   "short_html": "SF Maritime NHP, J. Porter Shaw Library",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "humboldt",
+   "category": "archival",
+   "html": "<strong>Cal Poly Humboldt Special Collections</strong>: A. W. Ericson, Palmquist, Swanlund–Baker, Boyle and Schoenrock photograph collections.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Cal Poly Humboldt Special Collections",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "localsoc",
+   "category": "archival",
+   "html": "<strong>Local historical societies and house museums</strong>: Kelley House Museum (Mendocino), Fort Ross Conservancy, Sonoma County Library heritage collections, Mill Valley Historical Society, Marin History Museum, Del Norte, Aptos, Cambria, Tomales and Salt Point local collections.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Local historical societies and house museums",
+   "used_by": [
+    "bay-coastal-defense",
+    "borderlands-frontier",
+    "lumber-ports",
+    "possession-acts",
+    "sf-bay-expeditions"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "borderlands-frontier",
+    "lumber-ports",
+    "possession-acts",
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "id": "oac",
+   "category": "archival",
+   "html": "<strong>Online Archive of California</strong> and <strong>Calisphere</strong>: finding aids and digitised images from California repositories.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Online Archive of California and Calisphere",
+   "used_by": [
+    "lumber-ports",
+    "ranchos"
+   ],
+   "used_by_datasets": [
+    "lumber-ports",
+    "ranchos",
+    "ranchos-experimental-nahc"
+   ]
+  },
+  {
+   "id": "bancroft",
+   "category": "printed",
+   "html": "Bancroft, Hubert Howe. <em>History of California</em>, 7 vols. San Francisco: The History Company, 1884–1890, including the Pioneer Register.",
+   "url": null,
+   "note_html": "Used as a printed primary compilation as much as a secondary work: Bancroft quotes and calendars documents whose originals are gone.",
+   "short_html": "Bancroft, <em>History of California</em>, 7 vols. (1884–90)",
+   "used_by": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "california-fortifications",
+    "lumber-ports",
+    "military-engagements",
+    "missionization",
+    "moraga-expeditions",
+    "possession-acts",
+    "secularization-missions",
+    "sf-bay-expeditions"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "california-fortifications",
+    "lumber-ports",
+    "military-engagements",
+    "missionization-establishments",
+    "missionization-extras",
+    "missions-establishments",
+    "moraga-expeditions",
+    "possession-acts",
+    "secularization-missions",
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "id": "davidson",
+   "category": "printed",
+   "html": "Davidson, George. <em>Pacific Coast. Coast Pilot of California, Oregon, and Washington</em>. Washington: GPO, 1869; 4th ed., 1889.",
+   "url": null,
+   "note_html": "The single most useful printed source for nineteenth-century coastal positions, landings and station descriptions.",
+   "short_html": "Davidson, <em>Coast Pilot</em> (1869; 4th ed. 1889)",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "lhboard",
+   "category": "printed",
+   "html": "<em>Annual Report of the Light-House Board</em>, fiscal years 1852–1910 (printed within the <em>Annual Report of the Secretary of the Treasury</em> through the 1870s, thereafter separately and within the Department of Commerce and Labor reports); <em>Annual Report of the Commissioner of Lighthouses</em>, 1911 onward; U.S. Coast Guard <em>Light List</em>, Volume VI.",
+   "url": null,
+   "note_html": "163 passages are quoted verbatim on the lighthouses map, cited per passage to report year and printed page.",
+   "short_html": "<em>Annual Report of the Light-House Board</em> and the <em>Light List</em>",
+   "used_by": [
+    "lighthouses"
+   ],
+   "used_by_datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "id": "usace",
+   "category": "printed",
+   "html": "U.S. Army Corps of Engineers. <em>Annual Report of the Chief of Engineers</em> (harbour and bar works, principally Humboldt).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Army Corps, <em>Annual Report of the Chief of Engineers</em>",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "tsheet",
+   "category": "printed",
+   "html": "U.S. Coast & Geodetic Survey topographic sheets (T-sheets) and harbour charts, 1852–1930s. NOAA Historical Map & Chart Collection.",
+   "url": null,
+   "note_html": null,
+   "short_html": "USC&GS T-sheets and harbour charts",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "diaries",
+   "category": "printed",
+   "html": "Diary of Fr. Pedro Muñoz (Moraga expedition, 1806) and Diary of Fr. José María de Zalvidea (1806), as edited and translated in Cook.",
+   "url": null,
+   "note_html": null,
+   "short_html": "The Muñoz and Zalvidea diaries (1806)",
+   "used_by": [
+    "borderlands-frontier",
+    "military-engagements",
+    "zalvidea-moraga-1806"
+   ],
+   "used_by_datasets": [
+    "borderlands-frontier",
+    "military-engagements",
+    "zalvidea-moraga-1806"
+   ]
+  },
+  {
+   "id": "gibson",
+   "category": "printed",
+   "html": "Gibson, James R., and Alexei A. Istomin, eds. <em>Russian California, 1806–1860: A History in Documents</em>, cited by document number.",
+   "url": null,
+   "note_html": "Cited in the data as “Gibson & Istomin, Doc <em>n</em>”.",
+   "short_html": "Gibson & Istomin, <em>Russian California, 1806–1860</em>",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "missionization"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "missionization-establishments",
+    "missions-establishments"
+   ]
+  },
+  {
+   "id": "russam",
+   "category": "printed",
+   "html": "Russian-American Company material: documents from the Archive of the Foreign Policy of the Russian Empire (AVPRI), and Golovnin and Khlebnikov as cited in the data in short form, often at second hand through Farris and through Gibson & Istomin.",
+   "url": null,
+   "note_html": "Where a Russian document is reached through a translation or a secondary work rather than the archive, the citation says so.",
+   "short_html": "Russian-American Company material (AVPRI, Golovnin, Khlebnikov)",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "wagner",
+   "category": "printed",
+   "html": "Wagner, Henry R. <em>Spanish Voyages to the Northwest Coast of America in the Sixteenth Century</em> (San Francisco: California Historical Society, 1929); <em>The Cartography of the Northwest Coast of America to the Year 1800</em> (Berkeley: University of California Press, 1937); and the Spanish northwest-coast voyage accounts he edited, cited in the data as “Wagner 1931” with page numbers.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Wagner (1931), Spanish northwest-coast voyages",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "possession-acts",
+    "sf-bay-expeditions"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "possession-acts",
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "id": "hittell",
+   "category": "printed",
+   "html": "Hittell, John S. <em>The Commerce and Industries of the Pacific Coast</em>. San Francisco: A. L. Bancroft, 1882.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Hittell, <em>Commerce and Industries of the Pacific Coast</em> (1882)",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "jepson",
+   "category": "printed",
+   "html": "Jepson, Willis L. <em>California Tanbark Oak</em>. USDA Forest Service Bulletin 75. Washington: GPO, 1911.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Jepson, <em>California Tanbark Oak</em> (1911)",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "hoffman",
+   "category": "printed",
+   "html": "Hoffman, Ogden. <em>Reports of Land Cases Determined in the United States District Court for the Northern District of California</em>. San Francisco, 1862.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Hoffman, <em>Reports of Land Cases</em> (1862)",
+   "used_by": [
+    "lumber-ports",
+    "ranchos",
+    "ranchos-by-era"
+   ],
+   "used_by_datasets": [
+    "lumber-ports",
+    "ranchos",
+    "ranchos-by-era",
+    "ranchos-experimental",
+    "ranchos-experimental-nahc"
+   ]
+  },
+  {
+   "id": "vessels",
+   "category": "printed",
+   "html": "<em>Annual List of Merchant Vessels of the United States</em>, 1877–1924 (vessel tonnages), with Lyman's compilation from the registers.",
+   "url": null,
+   "note_html": null,
+   "short_html": "<em>Annual List of Merchant Vessels</em> (1877–1924)",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "news",
+   "category": "printed",
+   "html": "Period newspapers: <em>Daily Alta California</em>, <em>Mendocino Beacon</em>, <em>Fort Bragg Advocate</em>, <em>Ukiah Republican Press</em>, the San Francisco <em>Call</em> and <em>Chronicle</em>, the <em>California Star</em>. Via the California Digital Newspaper Collection and as quoted in the doghole-ports MPDF.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Period newspapers (<em>Alta California</em>, <em>Mendocino Beacon</em>, and others)",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports",
+    "military-engagements"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports",
+    "military-engagements"
+   ]
+  },
+  {
+   "id": "haer",
+   "category": "printed",
+   "html": "Historic American Engineering Record / Historic American Buildings Survey, Library of Congress: HAER No. CA-61 (schooner <em>C. A. Thayer</em>, 1988), No. CA-67 (steam schooner <em>Wapama</em>, 2001), and light-station documentation.",
+   "url": null,
+   "note_html": null,
+   "short_html": "HAER / HABS documentation, Library of Congress",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "nahc",
+   "category": "gis",
+   "html": "<strong>NAHC / California Natural Resources Agency, California Land Grants</strong>: grant boundaries reconstructed against the Public Land Survey System.",
+   "url": null,
+   "note_html": "One of two independent boundary sets on the site; the rancho maps exist in two versions precisely because the two disagree.",
+   "short_html": "NAHC / CNRA California Land Grants (PLSS)",
+   "used_by": [
+    "ranchos"
+   ],
+   "used_by_datasets": [
+    "ranchos",
+    "ranchos-experimental-nahc"
+   ]
+  },
+  {
+   "id": "ecai",
+   "category": "gis",
+   "html": "<strong>ECAI / UCSD, Spanish & Mexican Land Grants of California</strong> (via the California Land Grants ArcGIS project): boundary and land-case data.",
+   "url": null,
+   "note_html": "The base for the published rancho map.",
+   "short_html": "ECAI / UCSD Spanish & Mexican Land Grants",
+   "used_by": [
+    "ranchos-by-era"
+   ],
+   "used_by_datasets": [
+    "ranchos-by-era",
+    "ranchos-experimental",
+    "ranchos-experimental-nahc"
+   ]
+  },
+  {
+   "id": "hnai",
+   "category": "gis",
+   "html": "<strong>Handbook of North American Indians</strong>, vol. 8, <em>California</em> (1978); vol. 10, <em>Southwest</em> (1983); and vol. 11, <em>Great Basin</em> (1986) (Smithsonian Institution): tribal territory boundaries, as digitised by the Salton Sea Database Program, University of Redlands.",
+   "url": null,
+   "note_html": "Territory lines on a map imply a hard edge that the ethnography does not support. They are drawn as generalisations, and subgroup labels are positioned without boundaries implied.",
+   "short_html": "<em>Handbook of North American Indians</em>, vol. 8 (1978)",
+   "used_by": [
+    "languages",
+    "native-california"
+   ],
+   "used_by_datasets": [
+    "native-california"
+   ]
+  },
+  {
+   "id": "gnis",
+   "category": "gis",
+   "html": "<strong>USGS Geographic Names Information System (GNIS)</strong>: used to fix coordinates for named coastal features, cited by feature ID.",
+   "url": null,
+   "note_html": null,
+   "short_html": "USGS GNIS",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "nhd",
+   "category": "gis",
+   "html": "<strong>USGS National Hydrography Dataset</strong> and The National Map: stream flowlines, used to place inland railheads and creek-mouth landings.",
+   "url": null,
+   "note_html": null,
+   "short_html": "USGS National Hydrography Dataset",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "osm",
+   "category": "gis",
+   "html": "<strong>OpenStreetMap</strong>: surviving rail alignments, traced for the lumber railroads where a historic grade is still on the ground.",
+   "url": null,
+   "note_html": null,
+   "short_html": "OpenStreetMap",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "rumsey",
+   "category": "gis",
+   "html": "<strong>David Rumsey Map Collection</strong>: georeferenced historical maps.",
+   "url": null,
+   "note_html": null,
+   "short_html": "David Rumsey Map Collection",
+   "used_by": [
+    "ranchos-by-era"
+   ],
+   "used_by_datasets": [
+    "ranchos-by-era",
+    "ranchos-experimental"
+   ]
+  },
+  {
+   "id": "cook",
+   "category": "secondary",
+   "html": "Cook, Sherburne F. <em>Colonial Expeditions to the Interior of California: Central Valley, 1800–1820</em>. Berkeley: University of California Press, 1960.",
+   "url": null,
+   "note_html": "The route studies behind the expedition maps, and the source of the village identifications, which Cook himself gave as approximate.",
+   "short_html": "Cook, <em>Colonial Expeditions</em> (1960)",
+   "used_by": [
+    "borderlands-frontier",
+    "military-engagements",
+    "moraga-expeditions",
+    "zalvidea-moraga-1806"
+   ],
+   "used_by_datasets": [
+    "borderlands-frontier",
+    "military-engagements",
+    "moraga-expeditions",
+    "zalvidea-moraga-1806"
+   ]
+  },
+  {
+   "id": "thompson",
+   "category": "secondary",
+   "html": "Thompson, Erwin N. National Park Service historic resource studies on the Golden Gate forts, cited in the data as “Thompson HRS 1979” with page numbers.",
+   "url": null,
+   "note_html": "The standard documentation for the Bay's coastal batteries.",
+   "short_html": "Thompson, NPS historic resource studies on the Golden Gate forts",
+   "used_by": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "cdbooks",
+   "category": "secondary",
+   "html": "The Golden Gate fortification literature: Martini, <em>Fortress Alcatraz</em> (1991) and <em>Fort Point</em> (2016); Chin, <em>Artillery at the Golden Gate</em> (1994); Haller and Martini, <em>The Last Missile Site</em> (2010).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Martini, Chin and Haller on the Golden Gate fortifications",
+   "used_by": [
+    "bay-coastal-defense"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense"
+   ]
+  },
+  {
+   "id": "thittell",
+   "category": "secondary",
+   "html": "Hittell, Theodore H. <em>History of California</em>. 4 vols. San Francisco, 1885–97.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Hittell, <em>History of California</em> (1885–97)",
+   "used_by": [
+    "california-fortifications"
+   ],
+   "used_by_datasets": [
+    "california-fortifications"
+   ]
+  },
+  {
+   "id": "countyhist",
+   "category": "secondary",
+   "html": "County and regional histories, 1881–1922: Angel, <em>History of San Luis Obispo County</em> (1883); Bledsoe, <em>Indian Wars of the Northwest</em> (1885); Chalfant, <em>The Story of Inyo</em> (1922); Fairfield, <em>Pioneer History of Lassen County</em> (1916); Menefee and Dodge, <em>History of Tulare and Kings Counties</em> (1913); Morgan, <em>History of Kern County</em> (1914); Palmer, <em>History of Napa and Lake Counties</em> (1881); Smythe, <em>History of San Diego</em> (1908); Storke, <em>A Memorial and Biographical History of the Counties of Santa Barbara, San Luis Obispo and Ventura</em> (1891); Vandor, <em>History of Fresno County</em> (1919); Wells, <em>History of Siskiyou County</em> (1881).",
+   "url": null,
+   "note_html": "Settler memory, mostly written decades after the events.",
+   "short_html": "County and regional histories, 1881–1922",
+   "used_by": [
+    "california-fortifications",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "california-fortifications",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "hutton",
+   "category": "archival",
+   "html": "William Rich Hutton, drawings of California, 1847–52, The Huntington Library.",
+   "url": null,
+   "note_html": null,
+   "short_html": "William Rich Hutton's drawings, 1847–52 (Huntington Library)",
+   "used_by": [
+    "california-fortifications"
+   ],
+   "used_by_datasets": [
+    "california-fortifications"
+   ]
+  },
+  {
+   "id": "mofras",
+   "category": "printed",
+   "html": "Duflot de Mofras, Eugène. The 1844 account of the Pacific coast, cited in the data by year for the post-sale condition of the Russian establishments.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Duflot de Mofras (1844)",
+   "used_by": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "california-fortifications",
+    "military-engagements"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "california-fortifications",
+    "military-engagements"
+   ]
+  },
+  {
+   "id": "chartmaps",
+   "category": "printed",
+   "html": "Spanish hydrographic charts: the <em>Plano del Puerto</em> series and the <em>Cartas esféricas</em>, including the 1793 re-survey, from the Library of Congress and reproduced in this site’s <a href='../gallery/index.html'>gallery</a>.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Spanish hydrographic charts (<em>Cartas esféricas</em>)",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "id": "langelier",
+   "category": "secondary",
+   "html": "Langelier, John P., and Daniel B. Rosen. <em>El Presidio de San Francisco: A History under Spain and Mexico, 1776–1846</em>. 1992.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Langelier & Rosen, <em>El Presidio de San Francisco</em> (1992)",
+   "used_by": [
+    "bodega-ross-corridor",
+    "moraga-expeditions"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "id": "engelhardt",
+   "category": "secondary",
+   "html": "Engelhardt, Zephyrin. The mission histories: used for mission foundation dates and estate outstations, at year grain.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Engelhardt, the mission histories",
+   "used_by": [
+    "missionization",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "missionization-establishments",
+    "missions-establishments",
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "krell",
+   "category": "secondary",
+   "html": "Krell, Dorothy, ed. <em>The California Missions: A Pictorial History</em>: used with Bancroft and Engelhardt for secularization years.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Krell, <em>The California Missions</em>",
+   "used_by": [
+    "secularization-missions"
+   ],
+   "used_by_datasets": [
+    "secularization-missions"
+   ]
+  },
+  {
+   "id": "kroeber",
+   "category": "secondary",
+   "html": "Kroeber, A. L. <em>Handbook of the Indians of California</em>. Bureau of American Ethnology Bulletin 78. Washington: GPO, 1925.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Kroeber, <em>Handbook of the Indians of California</em> (1925)",
+   "used_by": [
+    "languages",
+    "native-california",
+    "zalvidea-moraga-1806"
+   ],
+   "used_by_datasets": [
+    "native-california",
+    "zalvidea-moraga-1806"
+   ]
+  },
+  {
+   "id": "gifford",
+   "category": "secondary",
+   "html": "Gifford, E. W., and W. E. Schenck. <em>Archaeology of the Southern San Joaquin Valley</em>. Berkeley, 1926.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Gifford & Schenck, <em>Southern San Joaquin Valley</em> (1926)",
+   "used_by": [
+    "moraga-expeditions",
+    "zalvidea-moraga-1806"
+   ],
+   "used_by_datasets": [
+    "moraga-expeditions",
+    "zalvidea-moraga-1806"
+   ]
+  },
+  {
+   "id": "mpdf",
+   "category": "secondary",
+   "html": "Marx, Deborah, and Denise Jaffke. <em>Northern California Doghole Ports Maritime Cultural Landscape</em>. NRHP Multiple Property Documentation Form, draft. California Department of Parks and Recreation / Office of Historic Preservation, 2021.",
+   "url": null,
+   "note_html": "A DRAFT nomination. The backbone inventory for the lumber-ports map, and flagged as draft wherever it carries a claim alone.",
+   "short_html": "Marx & Jaffke, Northern California Doghole Ports MPDF (draft, 2021)",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "delgado",
+   "category": "secondary",
+   "html": "Delgado, Green, Jaffke, Lawrence and Marx. <em>Maritime Cultural Landscape of Sonoma's Doghole Ports</em>. Publications in Cultural Heritage 37. Sacramento: California Department of Parks and Recreation, 2021.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Delgado et al., <em>Sonoma's Doghole Ports</em> (2021)",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "lumberbooks",
+   "category": "secondary",
+   "html": "The redwood-coast literature: McNairn & MacMullen, <em>Ships of the Redwood Coast</em> (1945); Jackson, <em>The Doghole Schooners</em> (1977); Carranco, <em>Redwood Lumber Industry</em> (1982) and Carranco & Labbe, <em>Logging the Redwoods</em> (1975); Stanger, <em>Sawmills in the Redwoods</em> (1967); Kortum & Olmsted in <em>California Historical Quarterly</em> 50:1 (1971); Tooker in <em>Sea Letter</em> 6:1 (1968); Wurm, Crump and Kneiss on the logging railroads; Layton, <em>The Voyage of the Frolic</em> (1997); Henson & Usner on Big Sur; and the county histories of Munro-Fraser, Palmer, Elliott and Bledsoe (1880–81).",
+   "url": null,
+   "note_html": null,
+   "short_html": "The redwood-coast literature (McNairn, Jackson, Carranco and others)",
+   "used_by": [
+    "california-fortifications",
+    "lighthouses",
+    "lumber-ports",
+    "missionization"
+   ],
+   "used_by_datasets": [
+    "california-fortifications",
+    "lighthouses",
+    "lumber-ports",
+    "missionization-establishments",
+    "missions-establishments"
+   ]
+  },
+  {
+   "id": "milliken",
+   "category": "secondary",
+   "html": "Milliken, Randall. <em>A Time of Little Choice</em> (Ballena Press, 1995); and the work cited in the data in short form as “Milliken 2009” with page numbers, for Bay Area tribal geography and mission demography.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Milliken (2009)",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "missionization"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "missionization-extras"
+   ]
+  },
+  {
+   "id": "menzies",
+   "category": "printed",
+   "html": "Menzies, Archibald. The journal of the Vancouver expedition’s naturalist, cited in the data in short form as “Menzies 1924” with page numbers.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Menzies (1924)",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "id": "vaultreg",
+   "category": "archival",
+   "html": "<strong>Presidio garrison and artillery register</strong>: an unpublished working register compiled for this project from the Archives of California transcripts and the printed accounts.",
+   "url": null,
+   "note_html": "Not yet published. Where a feature rests on it alone, the underlying documents are cited in the register and can be supplied on request.",
+   "short_html": "Presidio garrison and artillery register (unpublished)",
+   "used_by": [
+    "missionization",
+    "presidial-system"
+   ],
+   "used_by_datasets": [
+    "missionization-extras",
+    "presidial-system"
+   ]
+  },
+  {
+   "id": "shanks",
+   "category": "secondary",
+   "html": "Shanks, Ralph, and Lisa Woo Shanks. <em>Guardians of the Golden Gate</em> and <em>Lighthouses and Lifeboats of the Redwood Coast</em>; U.S. Lighthouse Society, Lighthouse Research Catalog.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Shanks, <em>Guardians of the Golden Gate</em>; U.S. Lighthouse Society",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "nrhp",
+   "category": "agency",
+   "html": "<strong>National Register of Historic Places</strong> nominations, via NPGallery, cited by reference number, including Bookwalter’s <em>Light Stations of California</em> multiple-property submission (1989) and the Bear Harbor Landing district, with the NRIS listed-properties dataset for listing dates.",
+   "url": null,
+   "note_html": null,
+   "short_html": "National Register nominations (NPGallery)",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "nps",
+   "category": "agency",
+   "html": "<strong>National Park Service</strong>: Golden Gate National Recreation Area and Presidio of San Francisco site documentation.",
+   "url": null,
+   "note_html": null,
+   "short_html": "National Park Service",
+   "used_by": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "lighthouses",
+    "lumber-ports",
+    "possession-acts",
+    "secularization-missions"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "lighthouses",
+    "lumber-ports",
+    "possession-acts",
+    "secularization-missions"
+   ]
+  },
+  {
+   "id": "noaa",
+   "category": "agency",
+   "html": "<strong>NOAA Greater Farallones National Marine Sanctuary</strong>: the doghole-ports survey pages, with per-port histories and credited historic photographs.",
+   "url": null,
+   "note_html": null,
+   "short_html": "NOAA Greater Farallones NMS",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "ohp",
+   "category": "agency",
+   "html": "<strong>California State Parks</strong>, the Office of Historic Preservation, the California Historical Landmarks register, and the Historical Marker Database.",
+   "url": null,
+   "note_html": null,
+   "short_html": "California State Parks and the Office of Historic Preservation",
+   "used_by": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "lighthouses",
+    "lumber-ports",
+    "military-engagements",
+    "ranchos-by-era",
+    "secularization-missions"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "lighthouses",
+    "lumber-ports",
+    "military-engagements",
+    "ranchos-by-era",
+    "ranchos-experimental",
+    "secularization-missions"
+   ]
+  },
+  {
+   "id": "uscghist",
+   "category": "agency",
+   "html": "<strong>U.S. Coast Guard Historian's Office</strong>: historic light-station information and photography, California.",
+   "url": null,
+   "note_html": null,
+   "short_html": "U.S. Coast Guard Historian's Office",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "loc",
+   "category": "agency",
+   "html": "<strong>Library of Congress</strong>: photographs, survey documentation and digitised maps.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Library of Congress",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports",
+    "possession-acts",
+    "ranchos-by-era"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports",
+    "possession-acts",
+    "ranchos-by-era",
+    "ranchos-experimental"
+   ]
+  },
+  {
+   "id": "ia",
+   "category": "agency",
+   "html": "<strong>Internet Archive</strong> and <strong>HathiTrust</strong>: the delivery mechanism for most of the printed primary sources above, and for the scanned Savage volumes.",
+   "url": null,
+   "note_html": "A finding aid, not an authority: what is cited is the work, not the scan.",
+   "short_html": "Internet Archive and HathiTrust",
+   "used_by": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "california-fortifications",
+    "languages",
+    "lighthouses",
+    "lumber-ports",
+    "military-engagements",
+    "missionization",
+    "moraga-expeditions",
+    "native-california",
+    "possession-acts",
+    "presidial-system",
+    "ranchos",
+    "ranchos-by-era",
+    "secularization-missions"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "california-fortifications",
+    "lighthouses",
+    "lumber-ports",
+    "military-engagements",
+    "missionization-establishments",
+    "missions-establishments",
+    "moraga-expeditions",
+    "native-california",
+    "possession-acts",
+    "presidial-system",
+    "ranchos",
+    "ranchos-by-era",
+    "ranchos-experimental",
+    "ranchos-experimental-nahc",
+    "secularization-missions"
+   ]
+  },
+  {
+   "id": "wayback",
+   "category": "agency",
+   "html": "<strong>Internet Archive Wayback Machine</strong>: used where an agency page that carried a fact has since been taken down. Cited with its capture date.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Internet Archive Wayback Machine",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports",
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "fortwiki",
+   "category": "tertiary",
+   "html": "FortWiki and NorthAmericanForts.com: fortification compendia.",
+   "url": null,
+   "note_html": null,
+   "short_html": "FortWiki and NorthAmericanForts.com",
+   "used_by": [
+    "bay-coastal-defense",
+    "california-fortifications"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "california-fortifications"
+   ]
+  },
+  {
+   "id": "milmuseum",
+   "category": "tertiary",
+   "html": "California State Military Museum (militarymuseum.org) and The Military Standard.",
+   "url": null,
+   "note_html": null,
+   "short_html": "California State Military Museum",
+   "used_by": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "thelen",
+   "category": "tertiary",
+   "html": "Ed Thelen's Nike missile site database: the standard hobbyist register of Nike installations.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Ed Thelen's Nike missile site database",
+   "used_by": [
+    "bay-coastal-defense"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense"
+   ]
+  },
+  {
+   "id": "lhfriends",
+   "category": "tertiary",
+   "html": "LighthouseFriends.com: station histories.",
+   "url": null,
+   "note_html": null,
+   "short_html": "LighthouseFriends.com",
+   "used_by": [
+    "lighthouses",
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lighthouses",
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "railfan",
+   "category": "tertiary",
+   "html": "Railroad-history sites: MendoRailHistory, PacificNG, Santa Cruz Trains, the Skunk Train's own history pages.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Railroad-history sites",
+   "used_by": [
+    "lumber-ports"
+   ],
+   "used_by_datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "id": "wikipedia",
+   "category": "tertiary",
+   "html": "Wikipedia, Wikimedia Commons, and general-interest local-history web pages.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Wikipedia and general-interest local-history pages",
+   "used_by": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "lighthouses",
+    "lumber-ports",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "bay-coastal-defense",
+    "california-fortifications",
+    "lighthouses",
+    "lumber-ports",
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "agi",
+   "category": "archival",
+   "html": "<strong>Archivo General de Indias</strong>, Seville: cited by section and signature (Patronato, Estado, Audiencia de México, Audiencia de Guadalajara, Mapas y Planos).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Archivo General de Indias, Seville",
+   "used_by": [
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "agn",
+   "category": "archival",
+   "html": "<strong>Archivo General de la Nación</strong>, Mexico City: cited by ramo, volume and expediente (chiefly Californias and Historia). <a href='https://www.gob.mx/agn'>gob.mx/agn</a>",
+   "url": "https://www.gob.mx/agn",
+   "note_html": null,
+   "short_html": "Archivo General de la Nación, Mexico City",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "military-engagements",
+    "missionization",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "military-engagements",
+    "missionization-extras",
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "bancroftms",
+   "category": "archival",
+   "html": "Manuscripts cited in H. H. Bancroft's short form (“…, MS.”): the Californio narratives and dictations, mission registers, and the copies of church and mission archives that Bancroft's <em>History of California</em> cites; for the full list see his <em>Authorities Quoted in the History of California</em> ([1884?]).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Manuscripts cited in Bancroft's form",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "military-engagements",
+    "moraga-expeditions",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "military-engagements",
+    "moraga-expeditions",
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "palou",
+   "category": "printed",
+   "html": "Palóu, Francisco. <em>Noticias de la Nueva California</em>, 4 vols. ([San Francisco?], 1874), translated by Herbert E. Bolton as <em>Historical Memoirs of New California</em> (Berkeley: University of California Press, 1926); and <em>Relación histórica de la vida y apostólicas tareas del venerable padre fray Junípero Serra</em> (México: Felipe de Zúñiga y Ontiveros, 1787), with its English translation (Pasadena: G. W. James, 1913).",
+   "url": null,
+   "note_html": "The <em>Noticias</em> also carry the diaries of Crespí and Palóu on the San Francisco reconnaissances, which the maps cite from there.",
+   "short_html": "Palóu, <em>Noticias</em> and <em>Relación histórica</em>",
+   "used_by": [
+    "military-engagements",
+    "possession-acts",
+    "sf-bay-expeditions"
+   ],
+   "used_by_datasets": [
+    "military-engagements",
+    "possession-acts",
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "id": "galvin",
+   "category": "printed",
+   "html": "Galvin, John, ed. <em>The First Spanish Entry into San Francisco Bay, 1775</em> (San Francisco: John Howell Books, 1971): Fr. Vicente de Santa María's narrative, with the contemporary maps.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Galvin, ed., <em>The First Spanish Entry into San Francisco Bay</em>",
+   "used_by": [
+    "sf-bay-expeditions"
+   ],
+   "used_by_datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "id": "edwards",
+   "category": "secondary",
+   "html": "Edwards, Clinton R. “Wandering Toponyms: El Puerto de la Bodega and Bodega Bay.” <em>Pacific Historical Review</em> 33, no. 3 (1964): 253–272. <a href='https://doi.org/10.2307/3636835'>doi:10.2307/3636835</a>",
+   "url": "https://doi.org/10.2307/3636835",
+   "note_html": null,
+   "short_html": "Edwards, “Wandering Toponyms” (1964)",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "id": "anza",
+   "category": "printed",
+   "html": "Bolton, Herbert Eugene, ed. and trans. <em>Anza's California Expeditions</em>, 5 vols. (Berkeley: University of California Press, 1930); vol. IV is Font's complete diary of the second Anza expedition.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Bolton, <em>Anza's California Expeditions</em>",
+   "used_by": [
+    "possession-acts",
+    "sf-bay-expeditions"
+   ],
+   "used_by_datasets": [
+    "possession-acts",
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "id": "vaux",
+   "category": "printed",
+   "html": "<em>The World Encompassed by Sir Francis Drake</em>, ed. W. S. W. Vaux (London: Hakluyt Society, 1854).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Vaux, ed., <em>The World Encompassed</em>",
+   "used_by": [
+    "possession-acts",
+    "sf-bay-expeditions"
+   ],
+   "used_by_datasets": [
+    "possession-acts",
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "id": "hakluyt",
+   "category": "printed",
+   "html": "Hakluyt, Richard. <em>The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation</em>, cited by volume and page.",
+   "url": null,
+   "note_html": null,
+   "short_html": "Hakluyt, <em>Principal Navigations</em>",
+   "used_by": [
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "beals",
+   "category": "printed",
+   "html": "Beals, Herbert K., et al., eds. <em>Four Travel Journals: The Americas, Antarctica and Africa, 1775–1874</em> (Ashgate for the Hakluyt Society, 2007).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Beals et al., <em>Four Travel Journals</em>",
+   "used_by": [
+    "bodega-ross-corridor",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "crespibrown",
+   "category": "printed",
+   "html": "Crespí, Juan. <em>A Description of Distant Roads: Original Journals of the First Expedition into California, 1769–1770</em>, ed. and trans. Alan K. Brown (San Diego State University Press, 2001).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Crespí, ed. Brown, <em>A Description of Distant Roads</em>",
+   "used_by": [
+    "sf-bay-expeditions"
+   ],
+   "used_by_datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "id": "landspromise",
+   "category": "printed",
+   "html": "Beebe, Rose Marie, and Robert M. Senkewicz, eds. <em>Lands of Promise and Despair: Chronicles of Early California, 1535–1846</em> (Santa Clara: Santa Clara University; Berkeley: Heyday Books, 2001).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Beebe and Senkewicz, <em>Lands of Promise and Despair</em>",
+   "used_by": [
+    "military-engagements"
+   ],
+   "used_by_datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "id": "recuerdos",
+   "category": "printed",
+   "html": "Vallejo, Mariano Guadalupe. <em>Recuerdos</em>, trans. Rose Marie Beebe and Robert M. Senkewicz (University of Oklahoma Press, 2023).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Vallejo, <em>Recuerdos</em>, trans. Beebe and Senkewicz",
+   "used_by": [
+    "borderlands-frontier",
+    "military-engagements",
+    "moraga-expeditions"
+   ],
+   "used_by_datasets": [
+    "borderlands-frontier",
+    "military-engagements",
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "id": "vancouver",
+   "category": "printed",
+   "html": "Vancouver, George. <em>A Voyage of Discovery to the North Pacific Ocean, and Round the World</em> (London: G. G. and J. Robinson and J. Edwards, 1798).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Vancouver, <em>A Voyage of Discovery</em>",
+   "used_by": [
+    "missionization",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "missionization-extras",
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "cleveland",
+   "category": "printed",
+   "html": "Cleveland, Richard J. <em>A Narrative of Voyages and Commercial Enterprises</em> (Cambridge: J. Owen, 1842).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Cleveland, <em>A Narrative of Voyages</em>",
+   "used_by": [
+    "borderlands-frontier",
+    "military-engagements"
+   ],
+   "used_by_datasets": [
+    "borderlands-frontier",
+    "military-engagements"
+   ]
+  },
+  {
+   "id": "shaler",
+   "category": "printed",
+   "html": "Shaler, William. “Journal of a Voyage between China and the North-Western Coast of America, Made in 1804” (1808).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Shaler, “Journal of a Voyage”",
+   "used_by": [
+    "borderlands-frontier"
+   ],
+   "used_by_datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "id": "mathes",
+   "category": "printed",
+   "html": "Mathes, W. Michael, ed. <em>Californiana</em> (J. Porrúa Turanzas, 1965).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Mathes, ed., <em>Californiana</em>",
+   "used_by": [
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "id": "bolkhovitinov",
+   "category": "secondary",
+   "html": "Bolkhovitinov, N. N., ed. <em>Istoriia Russkoi Ameriki (1732–1867)</em>, 3 vols. (Moscow: Mezhdunarodnye otnosheniia, 1997–1999).",
+   "url": null,
+   "note_html": null,
+   "short_html": "Bolkhovitinov, ed., <em>Istoriia Russkoi Ameriki</em>",
+   "used_by": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "possession-acts"
+   ],
+   "used_by_datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier",
+    "possession-acts"
+   ]
+  }
+ ],
+ "match": {
+  "matched": 4770,
+  "total": 5370,
+  "pct": 88.8,
+  "scope": "the 19 published maps, each data file counted once (the gate is on this figure)",
+  "all_datasets": {
+   "matched": 6914,
+   "total": 7517,
+   "pct": 92.0,
+   "note": "includes the rancho comparison copies, which repeat the published rancho citations"
+  },
+  "rule": "Each feature citation is split into the works it names. A segment that is positively identified as a description of, or gloss on, a document cited beside an archival reference is counted with that citation, never one that reads as a work in its own right; method notes are not counted as citations. Both lists are in excluded-pieces.json."
+ },
+ "unmatched": [
+  {
+   "text": "Gurcke and Farris (eds.), The Diary and Copybook of William E. P. Hartnell, Visitador General of the Missions of Alta California, 1839-1840 (CMSA / Arthur H. Clark, 2004). Page references for this entry are not yet recorded",
+   "count": 5,
+   "maps": [
+    "secularization-missions"
+   ],
+   "datasets": [
+    "secularization-missions"
+   ]
+  },
+  {
+   "text": "José Raymundo Carrillo, Artillería, Santa Bárbara, 31 Dec 1805",
+   "count": 4,
+   "maps": [
+    "presidial-system"
+   ],
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "Santa Bárbara company return, 31 Dec 1798, Artillería",
+   "count": 3,
+   "maps": [
+    "presidial-system"
+   ],
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "Schurz, The Manila Galleon",
+   "count": 3,
+   "maps": [
+    "sf-bay-expeditions"
+   ],
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  },
+  {
+   "text": "Goycoechea's diary, 7 August 1793, AGN Seccion Historia vol. 70, translated in Wagner, CHSQ 10, no. 4 (1931), 343",
+   "count": 2,
+   "maps": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Matute's report, San Blas, 7 November 1793, translated in Wagner, CHSQ 10, no. 4 (1931), 340-46",
+   "count": 2,
+   "maps": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Matute's 1793 plan of Bodega (AHN, Estado, MPD. 33)",
+   "count": 2,
+   "maps": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "III, 719, and II, 328-29, for Gil y Taboada at the founding and Amoros's death in 1832",
+   "count": 2,
+   "maps": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Wrangell and Kostromitonov, ethnographic reports (Stross trans., 1974)",
+   "count": 2,
+   "maps": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "bodega-ross-corridor",
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Goycoechea, habilitado, return of the Santa Bárbara company, 31 Dec. 1798: 'En misión S.n Buenav.a 2 [cañones] de á 4'",
+   "count": 2,
+   "maps": [
+    "missionization"
+   ],
+   "datasets": [
+    "missionization-establishments",
+    "missions-establishments"
+   ]
+  },
+  {
+   "text": "José Raymundo Carrillo, Artillería, Santa Bárbara, 31 Dec. 1805: 'En S.n Fernando. 1 id. de bronce de á 2, bueno, sin cureña'",
+   "count": 2,
+   "maps": [
+    "missionization"
+   ],
+   "datasets": [
+    "missionization-establishments",
+    "missions-establishments"
+   ]
+  },
+  {
+   "text": "Bolton, Guide (1913), 41. Calendar entry with date only",
+   "count": 2,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Villa de Branciforte, 3rd secular pueblo (1797)",
+   "count": 2,
+   "maps": [
+    "ranchos-by-era"
+   ],
+   "datasets": [
+    "ranchos-by-era",
+    "ranchos-experimental"
+   ]
+  },
+  {
+   "text": "digitised as *Documentos para la historia de California, 1769-1850*, Military papers, BNEG 758:12. The link opens that film, not a single leaf",
+   "count": 1,
+   "maps": [
+    "bay-coastal-defense"
+   ],
+   "datasets": [
+    "bay-coastal-defense"
+   ]
+  },
+  {
+   "text": "HMDB (Benicia Clock Tower)",
+   "count": 1,
+   "maps": [
+    "bay-coastal-defense"
+   ],
+   "datasets": [
+    "bay-coastal-defense"
+   ]
+  },
+  {
+   "text": "Benicia Arsenal Historic District",
+   "count": 1,
+   "maps": [
+    "bay-coastal-defense"
+   ],
+   "datasets": [
+    "bay-coastal-defense"
+   ]
+  },
+  {
+   "text": "Fort Ross sources",
+   "count": 1,
+   "maps": [
+    "bodega-ross-corridor"
+   ],
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "Solá to the governor of Sitka, Simón Yanovsky, Monterey, 2 Aug 1820, 'Sobre semillas, pesca de nutria &a'",
+   "count": 1,
+   "maps": [
+    "bodega-ross-corridor"
+   ],
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "Goycoechea's diary, 6 to 8 August 1793, AGN Sección Historia vol. 70, translated in Wagner, CHSQ 10, no. 4 (1931), 342-44, with the editor's notes 69 and 73",
+   "count": 1,
+   "maps": [
+    "bodega-ross-corridor"
+   ],
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "identifies the 1775 anchorage as Tomales Bay",
+   "count": 1,
+   "maps": [
+    "bodega-ross-corridor"
+   ],
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "reads the chart as Bodega Harbor",
+   "count": 1,
+   "maps": [
+    "bodega-ross-corridor"
+   ],
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "cf. the borderlands map's abandonment-resolved pin",
+   "count": 1,
+   "maps": [
+    "bodega-ross-corridor"
+   ],
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "Moraga's Bodega diary",
+   "count": 1,
+   "maps": [
+    "bodega-ross-corridor"
+   ],
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "notes the Russians' friendly manner.'",
+   "count": 1,
+   "maps": [
+    "bodega-ross-corridor"
+   ],
+   "datasets": [
+    "bodega-ross-corridor"
+   ]
+  },
+  {
+   "text": "Cutter 1957",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Mathes (ed.), Documentos para la historia de la Alta California, which prints the diary under 1812",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Mathes (ed.), Documentos para la historia de la Alta California: the same despatches as his Docs 10 and 11",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Vancouver's ships at San Diego 27 November to 9 December 1793, received by Grajera and Zuniga",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "the catalogue record spans n348 and pp. 501-504",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "with the Lelia Byrd's Norfolk dispatch of 1 April 1801 at orig. pp. 641-642, Vidalva's petition for 233 otter skins at 645-647, and Velasquez's defence of 11 April 1803 at 648-650. None of these is cited by Bancroft",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Pueblo Papers (Bancroft Library), PP 0389",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "La Perouse, A Voyage Round the World, performed in the years 1785, 1786, 1787 and 1788, ed. Milet-Mureau, English translation (London: Johnson, 1799), ii. 196-97 (the garrison) and ii. 226 (the boundary)",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "French original, Voyage de La Perouse autour du monde (Paris, 1797)",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Goycoechea's diary, 6 to 8 August 1793, AGN Seccion Historia vol. 70, translated in Wagner, CHSQ 10, no. 4 (1931), 342-44, with the editor's notes 69 and 73",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Farris 1998:7 (Vallejo report)",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "3 want to convert'. The leaf reads «no juzgar remota una invasion» and five deserters (erratum logged in the C-A catalogue)",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "its page reference, «pp. 236. 7», agrees with the catalogue. The map had followed the abstract. Written at San Diego",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Matute's report to the provisional commandant of the department of San Blas, San Blas, 7 November 1793, translated in Wagner, 'The Last Spanish Exploration of the Northwest Coast', California Historical Society Quarterly 10, no. 4 (1931), 338, 340-46",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Goycoechea's diary, 6 to 13 August 1793, AGN Seccion Historia vol. 70, translated in Wagner, CHSQ 10, no. 4 (1931), 342-45",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Vancouver–Bodega correspondence, Nootka 1792 (AHN, Estado, leg. 4290, exp. 1)",
+   "count": 1,
+   "maps": [
+    "borderlands-frontier"
+   ],
+   "datasets": [
+    "borderlands-frontier"
+   ]
+  },
+  {
+   "text": "Frank Perry, 'East Brother: History of an Island Light Station' (steward-published history, lead)",
+   "count": 1,
+   "maps": [
+    "lighthouses"
+   ],
+   "datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "text": "Sacramento Daily Record-Union, 1881-03-29, p.1, 'Three Men Drowned' (Charles J. McDougal, Lighthouse Inspector, drowned off Cape Mendocino light, March 28, 1881, from tender Manzanita)",
+   "count": 1,
+   "maps": [
+    "lighthouses"
+   ],
+   "datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "text": "Elizabeth M. McDougal entry",
+   "count": 1,
+   "maps": [
+    "lighthouses"
+   ],
+   "datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "text": "list keyed to Clifford & Clifford, Women Who Kept the Lights",
+   "count": 1,
+   "maps": [
+    "lighthouses"
+   ],
+   "datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "text": "USLHS In Memoriam roster (conflicting McDougal entry: Punta Gorda, March 5, 1909) - flagged against the 1881 primary",
+   "count": 1,
+   "maps": [
+    "lighthouses"
+   ],
+   "datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "text": "US Coast Pilot, Pacific Coast (1943) - 'Carquinez Strait Light is shown from a cream-colored tower on dwelling located on the jetty on the eastern side of the entrance to Mare Island Strait'",
+   "count": 1,
+   "maps": [
+    "lighthouses"
+   ],
+   "datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "text": "US Coast Pilot, Pacific Coast (1943) - Roe Island Light 'northward of the channel opposite Bay Point'",
+   "count": 1,
+   "maps": [
+    "lighthouses"
+   ],
+   "datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "text": "US Coast Pilot, Pacific Coast (1943) - Point Stuart Light description",
+   "count": 1,
+   "maps": [
+    "lighthouses"
+   ],
+   "datasets": [
+    "lighthouses"
+   ]
+  },
+  {
+   "text": "'The Bear Harbor Railroad, 1892-1905,' North Coast Journal, Nov. 2018",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "CoastView, 'Cottoneva Creek, Rockport Bay' (ownership sequence)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Palmer 1880, Caspar (mill 1861, Jackson 1864)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Uncle Abe's Landing",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "chutes gallery",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Clark 2016",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Susan M. Clark, The Del Mar Ranch (SSU thesis 1990)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Susan M. Clark, 'The Del Mar Ranch...' (SSU thesis, 1990) and TSRA history",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Marx & Lawrence 2016 Research Design, Fisk Mill data sheet (incl. Porter 1985)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Marx & Lawrence 2016 Research Design, Gerstle Cove data sheet (incl. Pritchard 1969)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Salt Point State Park history (saltpoint.org): Duncan mill 1853-60, quarry stone to SF/Mare Island",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'History of Ocean Cove,' Ocean Cove Campground & Store (Walsh purchase 10/14/1889; bluff loading)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Rudy 2009:55",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Marx & Lawrence 2016 Research Design, Timber Cove data sheet",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Marx & Lawrence 2016 Research Design, Fort Ross data sheet",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Marx & Lawrence 2016 Research Design, Russian Gulch data sheet",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Robert G. Douglass, Rule's Landing: A Lumber Shipping Focus on the Sonoma Coast (CDPR report, 1995)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Resort Improvement District No. 1, 'About' (pier built to ship lumber, wool, hides, butter; commercial fishing from 1900s)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "West of the Redwoods, categories 'Tanbark and Wharf' and 'Mattole Lumber Co.' (Clark contract 1 Jul 1908; Vulcan order 11 Jul 1908; Oct 1913 and Feb 1914 reports)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'John Dolbeer invents the donkey engine... August 1881,' HistoryLink.org Essay 5331 (patent 256,553, 18 Apr 1882)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Magoon, Sloan & Shimizu, 'Design and Construction of Humboldt Jetties, 1880 to 1975,' Coastal Engineering Proceedings 15 (1976) - quotes Chief of Engineers Annual Report 1877",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Humboldt Bay Harbor District, 'Historic Humboldt Bay' (1856: seven sawmills, 2M bf/month)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Marvin D. Shepherd, A Scottish Syndicate in the Redwoods: Monopoly & Fraud in the California Redwoods, 1882-1892 - not directly read",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "identified as the study of the California Redwood Co",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'Noah Falk...' Redheaded Blackbelt (10 Sep 2024)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'Eel River Valley NWP Railroad Stations,' sunnyfortuna.com (ER&E to Fields Landing 1884; PL use of the wharf pre-1914)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Irvine, History of Humboldt County (1915): 'Fields Landing or South Bay is but six miles south of Eureka…next to Eureka so far as shipping is concerned' (leaf 151)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Fred A. Stindt, The Northwestern Pacific Railroad (1964)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "the standard reference for ER&E/NWP corporate history",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Greg Gordon, When Money Grew on Trees: A. B. Hammond and the Age of the Timber Baron (Norman: U Oklahoma Press, 2014)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "the scholarly biography covering the Vance purchase, Samoa mill, and Hammond's rail/shipping system",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "HMDB 'Union Plank Walk Railtrack' (wharf 1.5 mi May 1855, +600 yd 1875)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'Discover History,' trinidad-ca.com (gold-rush supply port; lumber south; whaling pier)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Bob Hallmark, 'The fascinating true history of Trinidad Pier,' Mad River Union (Hammond waterfront ownership to Dec 1944)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Bearss, Redwood National Park: History Basic Data (1969), ch. X.C §§4-5 (Klamath sawmills; Davis rafts, Golden West, 1926) - read via Wayback",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Bearss, Redwood NP History Basic Data (1969), ch. X.B-X.D (Crescent City Mill & Transportation Co.; Hobbs, Pomeroy/Hobbs Wall; J. Wenger; CC&SR RR 1890-94; 1908 wharf tonnage; 1939 shutdown) - read via Wayback",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "USACE San Francisco District, Crescent City Harbor project page (breakwater dimensions)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Board of Engineers report 20 Dec 1921 (via search)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Bearss, Redwood NP History Basic Data (1969), ch. X.C §3 'Hume, Westbrook & Bomhoff' - read via Wayback",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Scott Fletcher, 'The Early History of Bolinas,' Marin History Museum blog",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'When Sawmills Flourished in Larkspur,' Anne T. Kent California Room Newsletter (Medium)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Scott Fletcher, 'Ross Landing,' Marin History Museum blog",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Baltimore & Frederick Trading and Mining Company (1849 steam mill) and Ross Landing",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Scott Fletcher, 'How Tomales Came to Be,' Marin History Museum blog",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Tomales Regional History Center, 'The Region'",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'Waddell's Wharf: Ordeals of Shipping Lumber from Año Nuevo Bay,' Mobile Ranger (Santa Cruz)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'Gazos Creek: A Historic Road...' Santa Cruz Mountains Stewardship Action Center (Pacific Lumber & Mill flume to Cloverdale Rd, hauled to Pigeon Point)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'Fabulous Gordon's Chute at Tunitas Creek,' Pescadero Memories (2008)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "OpenLibrary OL7023368W (not online)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'How about a little history about Davenport?' and 'Davenport History: Whaling, Cement and Immigrants,' Santa Cruz Waves (2014)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Donald T. Clark, Santa Cruz County Place Names: A Geographical Dictionary (Santa Cruz Historical Society, 1986)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "OpenLibrary OL4108490W",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Edward Martin, History of Santa Cruz County, California (1911)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Davenport and north-coast town coverage (verified hits)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "used for the sources it cites, not as a source itself",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "also 'Freight Stops: Santa Cruz Wharves' (2020)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'The Santa Cruz Rail Road, Built by Giants,' Aptos History Museum",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "port state as of the 1867-69 and 1885-87 surveys",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Rick Hamman, California Central Coast Railways (Boulder: Pruett, 1980)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "SC&F/South Pacific Coast rail-to-wharf history",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Edward Martin, History of Santa Cruz County (1911)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Elihu Anthony's first wharf (verified hit, leaf 58)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "catalog record",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "not digitized, consult via SMCHA/library",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'San Simeon History and Timeline,' visitsansimeonca.com (1878 Hearst wharf; mercury $280,000 1867-70; steamers 3x weekly with Cambria produce)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "San Simeon township/wharf and mining chapters",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Cambria chapter and William Leffingwell Sr",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'A Walk on Long Bridge,' San Francisco Story",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "FoundSF Mission Bay articles (Channel St. finger piers; open lumber wharf Third-Fourth; 1855 schooner traffic)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Keith Skinner, 'Lumber Schooners of the Redwood Coast' (Okanogan at Pope & Talbot, Third & Berry)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'Redwood in the 1906 San Francisco Earthquake & Fires: A Photo Essay,' Forest History Today (Spring 2006) - PDF read directly (Oct 1906 shipments double the prior record)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Cox, Mills and Markets (1974)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "cargo consignment, dealer row, and fleet ownership structure of the SF receiving trade to 1900",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'E.K. Wood Lumber Company,' Oakland LocalWiki (1888 Spear St yard; 1891 Oakland; inc. 1895; docks Oakland & San Pedro)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Thomas R. Cox, Mills and Markets: A History of the Pacific Coast Lumber Industry to 1900 (Seattle: U Washington Press, 1974)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "the scholarly study of the trade's marketing/receiving end",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "E.K. Wood fleet operations",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "already cited in this dataset at feature bendixsen-shipyard-fairhaven",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Bodega Bay Historical Marker (HMDB): Smith's 1843 first steam saw/grist mill",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "This was a shipping place at the head of the bay…' + Stephen Smith and the Fayaway (leaf 236 and passim)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "FoundSF, 'Captain Robert Dollar' (blocked to scripted fetch · lead)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Robert Dollar, Memoirs of Robert Dollar (San Francisco, 1917): 'In 1893 I started up a mill and lumbering establishment at Usal, in Mendocino County…and ran it for six years,' plus the Newsboy wharf narrative (leaf 49)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Leigh H. Irvine, History of Humboldt County, California (1915)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Port Kenyon references",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "SFGate, 'Big Sur Trust buys historic overlook / Notley's Landing was important in timber trade'",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Jeff Norman with the Big Sur Historical Society, Big Sur (Arcadia, Images of America, 2004)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "OpenLibrary OL5742601W",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "trade context for the Monterey-coast tanbark district",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "open anchorage 3.25 mi SE of Pfeiffer's Point (leaf 335; index entry 'Partington Landing, 132')",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "the tanbark trade incl. the San Mateo–Santa Cruz–Monterey coast district (coverage verified by full-text search)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "the same IA item this dataset already cites at little-river-landing",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "'What's the Story With That Place? Big Lagoon's Ghost Town,' Lost Coast Outpost, 5 Dec 2014",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Greg Gordon, When Money Grew on Trees (2014)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Hammond's logging railroads north of Samoa, the 1945 fire, and the Crannell salvage operation",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Trinidad Museum",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "NR #93001373",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Point Cabrillo Light Station (pointcabrillo.org)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "U.S. Lighthouse Society Keeper's Log",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "historic-structures.com",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "covers Punta Gorda's construction and the wreck sequence incl. the 1907 Columbia/San Pedro collision",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Mill Valley Historic Resources Inventory (2021), fn. 7",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://www.northcoastjournal.com/humboldt/the-bear-harbor-railroad-1892-1905/Content?oid=12185246 (Jerry Rohde)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://coastview.org/2026/03/21/cluster-cone-rocks-bear-harbor/",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://liveandlethike.com/2022/06/04/lost-coast-trail-needle-rock-to-wheeler-camp-sinkyone-wilderness-state-park-ca/",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Active heritage operation (Skunk Train), Fort Bragg",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "line opened to Willits 1911 on the 1885-1905 Fort Bragg RR/CWR alignment",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Jackson State Forest interpretive record of Caspar Lumber Co. grades in the Caspar Creek and Hare Creek drainages",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "W. Francis Jackson, Big River Was Dammed (FMMC Books, 1991)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "http://www.krisweb.com/krisbigriver/krisdb/html/krisweb/history/infrastr.htm",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Fred A. Stindt & Guy L. Dunscomb, The Northwestern Pacific Railroad: Redwood Empire Route (1964), Albion branch (the A&SE was absorbed into the NWP system in 1907)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://www.kelleyhousemuseum.org/albions-lost-railroad/",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Robert Dollar, Memoirs of Robert Dollar (1917 and later editions), his Usal operation of the 1890s",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://wx4.org/to/foam/shortlines/coc/1DelNorteRRs.html",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://www.ijpr.org/show/as-it-was/2019-12-10/as-it-was-lumber-mill-builds-crescent-city-and-smith-river-railroad",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://delnortehistory.org/del-nortes-economic-history/",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Stanley T. Borden's Western Railroader monograph on the Arcata & Mad River R.R",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "the 1854 Union Plank Walk predecessor and the Annie & Mary line",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Stindt & Dunscomb, The Northwestern Pacific Railroad: Redwood Empire Route (1964)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "the HB&ER trackage became the NWP main",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://lostcoastoutpost.com/2018/mar/11/ugly-looking-bluff-lorenzo-painter-and-pacific-lum/ (Scotia Bluffs construction)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "Jon Humboldt Gates, Falk's Claim: The Life and Death of a Redwood Lumber Town (1983)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://web.archive.org/web/20160327060458/http://www.krisweb.com/krishumboldtbay/krisdb/html/krisweb/humbay_historic/bayfish2.htm (archived copy; 1881-82 Salmon Creek/Elk River rail notices)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "https://www.saltpoint.org/history",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "A. Bray Dickinson, Narrow Gauge to the Redwoods (1967), the Duncan brothers' original coastal mill and the 1877 move upriver to Duncans Mills",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "A. Bray Dickinson, Narrow Gauge to the Redwoods: The Story of the North Pacific Coast Railroad (Trans-Anglo, 1967)",
+   "count": 1,
+   "maps": [
+    "lumber-ports"
+   ],
+   "datasets": [
+    "lumber-ports"
+   ]
+  },
+  {
+   "text": "the attack of 15 August 1769 on the camp/mission at Cosoy",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "reports earlier assaults, 12–13 Aug. 1769",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'in June 1777 when the Alocuachomi rancheria threatened the neophytes of San Juan Capistrano, and Corporal Guillermo Carrillo was sent with five men to chastise the offenders, which he did by killing three and wounding several.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'on August 13th four soldiers bearing despatches from General Croix to Neve were surprised at midnight, at a place called San Juan just above San Diego... who killed the corporal in command, Antonio Briones.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Pamó campaign, Ortega's sentence quoted in translation, and Bancroft's judgement that 'This was the first public execution in California.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'In August 1790 Sergeant Olivera with eight men went in search of an Indian deserter, and were instructed also to prospect for mines... they were attacked by a large number of Indians of the Tenoqui rancheria and driven away with the loss of two soldiers killed, Espinosa and Carlon.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'In October 1785 the neophytes and gentiles were tempted by a woman, so at least said the men, into a plan to attack the mission and kill the friars... Two years later came General Ugarte's order condemning one native, Nicolás, to six years of work at the presidio followed by exile to a distant mission. The woman was sent into perpetual exile.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Comandante General Jacobo Ugarte y Loyola to Gov. Pedro Fages, 14 Dec. 1787, sentencing the conspirators",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Hugo Reid, letters on the Indians of Los Angeles County, Los Angeles Star, February–July 1852 (22 letters)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Juan Domingo Arricivita, Crónica seráfica y apostólica del Colegio de Propaganda Fide de la Santa Cruz de Querétaro, segunda parte (Mexico, 1792)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Colorado River establishments and their destruction",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Pedro Fages, diary entry for Friday 21 September 1781 (El Canelo, Sonora), in *The Colorado River Campaign, 1781-1782: Diary of Pedro Fages*, ed. Herbert Ingram Priestley, Publications of the Academy of Pacific Coast History (Berkeley, 1913), pp. 6-7 (Spanish) / p. 7 (English). Internet Archive item coloradoriverca00priegoog",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Pedro Fages, diary entries for 18-21 October 1781 (Rio Colorado), in *The Colorado River Campaign, 1781-1782: Diary of Pedro Fages*, ed. Herbert Ingram Priestley, Publications of the Academy of Pacific Coast History (Berkeley, 1913), pp. 21-25. Internet Archive item coloradoriverca00priegoog",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Sgt. Pedro Amador, campaign diary of the expedition against the Sacalanes and Cuchillones, 10-19 July 1797, certified copy by Gov. Borica: day 15, the dawn attack on the Sacalan ranchery, two hours of resistance behind pits, seven killed",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Combate con los indios' (embodying Sgt. Francisco Soto's own narrative)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Soto's own narrative, surviving embodied in Argüello's report (see the C-A entry above), not as a separately catalogued C-A document",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "see notes",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Solá's 'grand expedition' of autumn 1815 in pursuit of runaways",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Diego Olivera was one of the party from Santa Barbara, under Juan Ortega … which met another from Monterey over in the Tulares'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the expedition had returned by 1 Dec. 1815 (Tapis to Guerra, 2 Dec. 1815)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Solá's grand expedition of 1815",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the Monterey party met the Santa Bárbara party in the Tulares",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the 1815 grand expedition, its two parties, and its return on 1 December 1815",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the 1815 grand expedition and its return on 1 December 1815",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Padre Luis Martinez visited these rancherias early in 1816'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the party left San Luis Obispo and visited Lucluc (28 lgs.), Tuohuala (9 l.), Gelecto (18 l.), Lihuanhilame (19 l.), Quihuame (7 l.)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Telame mentioned but not visited",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Tuohuala was called also Hubal (Bubal?).' Bancroft then narrates the ensuing quarrel among the friars over the soldiers' conduct",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "a seventeen-day voyage up the Sacramento 'constantly threatened by the numerous Indians, and once landing with four men to fight them.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Hoja de servicio of Capt. Luis Antonio Argüello, certified by Ignacio Martínez, San Francisco, 31 Dec. 1828",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "citation as given on the feature",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the specific engagement could not be located in this volume",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Victory of Sanchez over the Moquelumnes'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "27 pagans killed, 20 wounded, 16 captured, 49 horses taken",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Padre Durán names the offending gentiles Muquelemes",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Solá's borradores, pt. 4 (artillery and campaigns), San Juan Bautista / Rancho del Rey / Monterey, Jul.–Dec. 1819",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gob. Solá to de la Guerra, 7 Oct. 1819, 'Campaña contra indios'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the participant's own dictated narrative, the sole source for this engagement",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'1812, etc., the Indians of Tachi had pits from which they discharged their arrows, into which the soldiers' horses often fell. Boronda, Notas, 15'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "cf. p. 2 (the river Reyes and Tache Lake, in connection with the 1815 grand expedition, which Boronda accompanied as a soldier)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Hilario Machado to the commandants as far as Santa Bárbara, San Gabriel, 11 Oct. 1819",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Moraga's Unsuccessful Expedition against the Mojaves'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the march from San Gabriel on 22 November, seventy or eighty leagues into the desert, the turn-back for want of grass and water, and the return of 14 December",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the narrative to which Lorenzo Asisara's eyewitness account is appended",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Sobre lo acaecido con tripulantes de Fragata Lelia Bird.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Sobre prision pr. haber canoneado a una Fragata Americana.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Escaramuzas con gentiles' at Mission Santa Catalina",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Sobre muertes por gentiles': two soldiers killed between Santa Catalina and San Vicente. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "[Unlocated] Ruiz's follow-up report on the pursuit ordered at the close of his 6 Sept. 1804 letter",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the presumed source of the 'second phase,' the chief killed, and Sargento Salgado's wound",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Bodega to be occupied whether or not the English reports are true",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Goycoechea with a sergeant and ten soldiers. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Not attested in any document located: the particulars that the battery was of four cannon, that it stood on a hill overlooking the landing, and that de la Cuadra found no defence at the landing place",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Jose de Jesus Vallejo",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Alvarado",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "A. M. Osio, Historia de California",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Amador, Memorias",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gonzalez, Experiencias",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Ord, Ocurrencias",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Boronda",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Jacinto Rodriguez",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Avila, Notas",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Romero, Notas",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Ripoll's report of 5 May 1824 to Fr. Sarría",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Vallejo to work with Fr. Luis Martínez for news of their course, and to take the precautions needed 'p.a q.e no haga ning.a desgracia'. On the same leaf as the 2 a.m. dispatch",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Fr. Narciso Durán and Fr. José Viader to Comte. Ignacio Martínez, 9 November 1828",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Martínez to Echeandía, 20 November 1828",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "William Heath Davis, Glimpses of the Past in California, 282-89",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No C-A manuscript located for the battle of 1-7 April 1836 in the Geyser region",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No C-A manuscript located for the capture of Zampay, June 1837",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "G. M. Waseurtz af Sandels, A Sojourn in California by the King's Orphan (Sandels's narrative), for the eyewitness account of the party's return to Sonoma",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No C-A manuscript located for the Clear Lake massacre of 12-13 March 1843",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'El número de ladrones que componía la retaguardia era la de 20 hombres Ciudadanos de los Estados Unidos.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "No C-A manuscript located for an Indian attack near Guadalupe, Santa Barbara County, in 1840",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "also II:510",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Finance",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "The Solis Revolt,' pp. 58–88",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Echeandia and Zamorano,' pp. 229–231 (the Avila sedition)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "with San Jose, Archives, ii. 57 (Zamorano to the alcalde of San Jose, 13 Jun 1832)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Auguste Duhaut-Cilly, Viaggio intorno al globo… negli anni 1826, 1827, 1828 e 1829 (Turin, 1841), ii. 10–13 (the Valerio episode)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Informar sobre pretensiones de Neofitos de Mision S.n Fernando.'. Checked at the leaf: this document does not attest the engagement",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Asia' y 'Constante,' Tratado de Capitulación, Presidio de Monterey, 1 May 1825",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "The Plan of San Diego, 29 Nov 1831",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Diputación Provincial, acta of Feb 1832",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Diputación Provincial (vocales Pío Pico, M. G. Vallejo, Antonio Mª Osio, Juan B. Alvarado srio.), acta, Misión de San Luis Rey, 25 Mar 1832",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Asamblea Departamental, 11 Feb 1845",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Pío Pico, proclama, Los Ángeles, 23 Feb 1845",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Gov. Echeandía to the comandante of Monterey, 9 Jun 1829",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Vallejo's statement of two acciones de guerra as commander (Sierra Nevada from San Miguel; the Tulares)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Felipe Lugo, 16 May 1840",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Felipe Lugo(?), 16 May 1840",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Unsigned (San Gabriel), 17 May 1840",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tiburcio Tapia, 18 May 1840",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tiburcio Tapia, 18 May 1840 (2 docs)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Palomares's party routed",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Ignacio Alvarado (Rancho San José), 18 May 1840 (2 docs)",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Tiburcio Tapia, 23 May 1840",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Juan Bautista Leandri, 30 Jun 1840",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "cross-referenced at vol. III, p.682",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Lugo claims to have arrived at Chino first and to have been joined by Varela late in the night",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Bancroft: 'which was probably true.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the three supplementary participant/near-participant accounts of the assault and the sparing of the prisoners",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the original official Californian report of the battle, dated at San Pedro 8 Oct. 1846",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "also printed in El Sonorense, 8 Jan. 1847",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Flores's congratulatory proclamation announcing the victory at San Pedro (and, at 45-6, the Flores order-book generally: 'among his papers are found many of Flores' orders not elsewhere extant')",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the son of the owner of the Natividad rancho, who claims to have first told Castro the Americans were at San Juan",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'In a report of the time, Castro claimed to have killed 21 of the enemy.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the victory won 'without other casualty on our side than 11 wounded, none seriously, since the action was decided por arma blanca.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the assistant surgeon's own casualty returns, which Bancroft calls 'the best authority.'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "says the San Pascual Indians tried to save the victims but arrived too late",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the three Californio and Indian narratives of the massacre and its reprisal",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the participant account Bancroft judges to narrate the affair 'briefly but with tolerable accuracy'",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "reports Bartlett's capture and the departure of Marston's force",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the two closest Californian eyewitness manuscripts to the crossing",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "the surgeon's return and the three fullest Californian narratives",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "in J. A. Carrillo's own hand, with the signatures to the additional article copied by him",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Hidalgo supplies 20 muskets plus 15 from the Sutil",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "'Diario de la expedición contra los indios', June 1845 [San Bernardino]: Comandante Benjamin (Benito) Wilson with 200 mounted men pursues the horse-raiding Indians near San Bernardino",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "forwards the expedition diary, requires a further expedition and a caballada",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Sanchez's diary, summarised by Elliot in the Overland Monthly iv (1870), 311-12",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Beechey, Narrative of a Voyage to the Pacific and Beering's Strait (London, 1831), for the Blossom at San Francisco that season",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "Huish, Narrative, 427-30, takes his account from Beechey",
+   "count": 1,
+   "maps": [
+    "military-engagements"
+   ],
+   "datasets": [
+    "military-engagements"
+   ]
+  },
+  {
+   "text": "San Mateo County history of the Sanchez Adobe site",
+   "count": 1,
+   "maps": [
+    "missionization"
+   ],
+   "datasets": [
+    "missionization-extras"
+   ]
+  },
+  {
+   "text": "Argüello's signed measured plat of the Pueblo de Los Ángeles",
+   "count": 1,
+   "maps": [
+    "missionization"
+   ],
+   "datasets": [
+    "missionization-extras"
+   ]
+  },
+  {
+   "text": "route via Sunol, Dublin, Walnut Creek per Cook's note 1",
+   "count": 1,
+   "maps": [
+    "moraga-expeditions"
+   ],
+   "datasets": [
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "Arrillaga report. Vallejo calls it the 'Karkin-aku pass.'",
+   "count": 1,
+   "maps": [
+    "moraga-expeditions"
+   ],
+   "datasets": [
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "Gabriel Moraga, Diario de su espedición al puerto de Bodega, San Francisco, 3 Oct. 1810",
+   "count": 1,
+   "maps": [
+    "moraga-expeditions"
+   ],
+   "datasets": [
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "notes the Russians friendly manner.'",
+   "count": 1,
+   "maps": [
+    "moraga-expeditions"
+   ],
+   "datasets": [
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "Doc 439 belongs to the 1814 visit",
+   "count": 1,
+   "maps": [
+    "moraga-expeditions"
+   ],
+   "datasets": [
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "See boat-problem article. Vallejo mentions 'a small boat belonging to the San Francisco presidio.'",
+   "count": 1,
+   "maps": [
+    "moraga-expeditions"
+   ],
+   "datasets": [
+    "moraga-expeditions"
+   ]
+  },
+  {
+   "text": "31 leguas and 1,783 souls in all (the table's own 'Sumas'; the nineteen entries as read add to 1,784), with a reduction proposal attached. Doc 200, formerly cited, is the Monterey presidio's livestock and crop return for 1796",
+   "count": 1,
+   "maps": [
+    "languages",
+    "native-california"
+   ],
+   "datasets": [
+    "native-california"
+   ]
+  },
+  {
+   "text": "*Límites de Misión San Rafael Arcángel*, 1828",
+   "count": 1,
+   "maps": [
+    "languages",
+    "native-california"
+   ],
+   "datasets": [
+    "native-california"
+   ]
+  },
+  {
+   "text": "Original notarial testimonio by Andrés de Valderrábano, No surviving exemplar known in any archive. Oviedo states he personally saw and read the signed testimonio ('el qual testimonio yo vi é leí, y el mismo escribano me lo enseñó') and that Valderrábano's and Balboa's papers came into his own hands after their execution at Acla (Jan 1519). Not in AGI",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "neither Medina nor Altolaguirre could print an original. [lost]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Gonzalo Fernández de Oviedo, Historia general y natural de las Indias, ed. José Amador de los Ríos, t. III (Madrid: Real Academia de la Historia, 1853), lib. XXIX, caps. III-IV, pp. 10-17 (roll of the 67 at pp. 11-12; possession formula at p. 13; October autos and witness list pp. 16-17)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Antonio de Herrera, Historia general de los hechos de los castellanos, Década I, libro X (Madrid, 1601)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Pedro Mártir de Anglería, De Orbe Novo, Década III (first printed 1516). Early description based on letters and returning participants",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "José Toribio Medina, El descubrimiento del Océano Pacífico: Vasco Núñez de Balboa, Hernando de Magallanes y sus compañeros, t. I (Santiago de Chile: Imprenta Universitaria, 1913), pp. 88-98 (Critical reprint of 'el acta' (the Valderrábano roll, from Oviedo) with footnotes correcting the names, plus full narrative of both ceremonies)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "José Toribio Medina, El descubrimiento del Océano Pacífico, t. II: Documentos relativos a Núñez de Balboa (Santiago de Chile, 1913), pp. 355-364 (probanza of Alonso Martín de Don Benito, Lima, 26 Oct 1535)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Ángel de Altolaguirre y Duvale, Vasco Núñez de Balboa (Madrid, 1914), estudio pp. LXXXIX-XCII and Apéndice núm. 18 (appendix pagination pp. 47-49)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Oviedo, Historia general y natural de las Indias, ed. Amador de los Rios, t. III (Madrid, 1853), lib. XXIX, cap. X, p. 49",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "notarized possessions at the Pearl Islands, renaming as Isla de Flores",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Pascual de Andagoya, Narrative of the Proceedings of Pedrarias Davila, trans. C. R. Markham (Hakluyt Society XXXIV, London, 1865), pp. 9-10 and notes (Morales first visitor, 1515; Pizarro second in command; Balboa's denunciation via Navarrete)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Servín, 'Symbolic Acts of Sovereignty in Spanish California,' SCQ 45:2 (1963), 110",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the first row of his census",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Relacion de la jornada que hizo a descubrir en la Mar del Sur el Capitan Hernando de Grijalva... 1533, in Buckingham Smith, Coleccion de varios documentos para la historia de la Florida y tierras adyacentes (London, 1857), pp. 163-172 (possession and cross at pp. 166-167)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "also printed in CDI, 1st ser., t. XIV (Madrid, 1870), pp. 128-142 (per Bancroft NMS I, 45 n.23. CDI printing not independently checked)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "a 2020s PARES-derived snippet places the related autos at PATRONATO,21,N.2,R.4 (ramo-level signature inferred, not directly confirmed; the PARES catalogue could not be reached to confirm it)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Colección de documentos inéditos... de América y Oceanía [CDI, Pacheco-Cárdenas-Torres de Mendoza, 1st series], t. XV (Madrid, 1871), pp. 306-308 (within the Proceso del Marqués del Valle, printed from p. 300 et seq.). The act is also commonly said to be printed in tomo IV (Madrid, 1865)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "that attribution is unverified",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "CDI, 1st series, t. XII (Madrid, 1869), pp. 490-496",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "W. Michael Mathes, The Conquistador in California: 1535. The Voyage of Fernando Cortés to Baja California in Chronicles and Documents, Baja California Travels Series 31 (Los Angeles: Dawson's Book Shop, 1973), section 'The act of possession and discovery' (123 pp. total; exact pages not verified). Full English translation of the act of possession, with the other expedition documents",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the seven actas are appended to Ulloa's relación",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the seven actas at pp. 46-49",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Julio Le Riverend (ed.), Cartas de relación de la conquista de América (México: Editorial Nueva España, [c. 1945]), t. I, pp. 642-695 (Spanish text of Ulloa's 'Memoria y relación del viaje...' (per León Guerrero 2013, who notes it was 'publicada varias veces'))",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Francisco Preciado, 'Discorso sopra la Relatione di Francisco Ulloa', in G. B. Ramusio, Terzo volume delle Navigationi et Viaggi (Venice, 1556), ff. 341r-353v",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Spanish text quoted in part in espanaenlahistoria.org and in M. León Guerrero, 'Reconocimiento de la isla de California', Revista de Estudios Colombinos 9 (2013), pp. 37-52",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the original full diary and any notarial actas are lost. Copies: Juan Bautista Muñoz copy, Real Academia de la Historia, Madrid",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Navarrete copy, vol. 19 of his MSS, Depósito Hidrográfico (now Museo Naval), Madrid",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Buckingham Smith, Colección de varios documentos para la historia de la Florida y tierras adyacentes (London, 1857), pp. 173-189. First printing of the full Spanish text (from the Navarrete copy)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Colección de documentos inéditos... de América y Oceanía [CDI, 1st series], t. XIV (Madrid, 1870), pp. 165-191: 'Relación del descubrimiento que hizo Juan Rodríguez, navegando por la contracosta del Mar del Sur al Norte, hecha por Juan Páez' (start page verified from the collection's chronological index, t. XXXIII; closing page per standard bibliographies). Full Spanish text printed from the AGI original (carelessly, per Wagner)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Alexander S. Taylor, The First Voyage to the Coast of California... by Cabrillo and Ferrelo (San Francisco, 1853). First (defective) English translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "[Richard Stuart Evans, trans.], 'Translation from the Spanish of the Account by the Pilot Ferrel of the Voyage of Cabrillo along the West Coast of North America in 1542', with notes by H. W. Henshaw, in Report upon U.S. Geographical Surveys West of the One Hundredth Meridian, vol. VII (Washington: GPO, 1879), Appendix to Part I, pp. 293-314. Full English translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "H. E. Bolton, Spanish Exploration in the Southwest, 1542-1706 (New York: Scribner's, 1916), pp. 13-39. Full English translation (revised from Evans)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Herrera's derivative account translated at pp. 426-430. Full English translation with facsimile of the manuscript",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Same editions as the Puerto de la Posesión entry: Smith 1857, 173-189",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "CDI XIV, 165-191",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Evans/Henshaw 1879, 293-314",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bolton 1916, 13-39",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the act itself is attested only by the toponym",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the possession passage",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bolton, \"Francis Drake's Plate of Brass,\" CHSQ 16 (1937)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the plate. Proven a hoax, 1977",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "The Plate of Brass Reexamined: A Report (Berkeley: Bancroft Library, 1977)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the metallurgical proof of the hoax",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Henry R. Wagner (trans. Irene A. Wright), 'The Voyage of Pedro de Unamuno to California in 1587,' California Historical Society Quarterly 2:2 (July 1923), pp. 140-160 (English translation of Unamuno's journal including the full possession passage of 18 Oct 1587)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the 1587 certified copy (Antonio de Castro, \"cotejado\"; Wagner’s old signature 1-1-3/25)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "a second 1587 copy at old 58-3-10",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Muñoz transcript RAH Madrid vol. 38. PARES unconfirmed (rate-limited)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Museo Naval / Depósito Hidrográfico, Madrid (Navarrete copies of the Velasco and Monterrey letters), Colección Navarrete (used by Carrasco 1882)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "related copies also in the Sutro Collection, San Francisco (used by Griffin 1891)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "H. R. Wagner, 'The Voyage to California of Sebastian Rodriguez Cermeño in 1595', California Historical Society Quarterly 3:1 (April 1924), pp. 3-24",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Francisco Carrasco y Guisasola, Documentos referentes al reconocimiento de las costas de las Californias... (Madrid: Dirección de Hidrografía, 1882), docs. 4-7",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "George Butler Griffin, 'Documents from the Sutro Collection', Publications of the Historical Society of Southern California, vol. 2, pt. 1 (Los Angeles, 1891)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Carla Delgado de Piedade, 'Sebastião Rodrigues Soromenho: um piloto português nos navios da rota de Manila', Anuario de Estudios Americanos 63:1 (2006), pp. 157-186 (possession quoted at p. 180, from AGI México 23, N.50\\3, ff. 6-7)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "C. E. Chapman, article on the Cermeño voyage, Southwestern Historical Quarterly (January 1920)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "'Relación del descubrimiento de las Californias por el capitán Sebastián Vizcaíno' (12 pp., dated 16 April 1598) and 'Copia de la Relación de Sebastián Vizcaíno de 1598, con notaciones al margen' (17 pp.)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "same ramo holds the asiento y capitulación of 1597 Digitization status unverified",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the Patronato series is largely digitized on PARES",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "related viceregal letters in old 58-3-12 and 58-3-13 (modern equivalents not established here)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Francisco Carrasco y Guisasola, Documentos referentes al reconocimiento de las costas de las Californias desde el Cabo de San Lucas al de Mendocino (Madrid: Dirección de Hidrografía, 1882), document no. 14 ('Vizcaíno's account of his voyage, the undated one' per Wagner)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "exact pages not established. Full Spanish text of Vizcaíno's relación of the 1596 voyage, which contains the possession passage",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "W. Michael Mathes, 'Importancia de Cabo San Lucas en la historia' (La Paz: Gobierno de BCS, 1980), pp. 30-34",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "doc/page not verified. Full Spanish texts (inferred)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "George Butler Griffin, 'Documents from the Sutro Collection', Publications of the Historical Society of Southern California II.1 (Los Angeles, 1891), 5-73",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "translates the related 1596-97 correspondence (Monterrey letter 29 Feb 1596; Vizcaíno letter 27 Feb 1597; First Memorial), not the relación with the possession passage. Translations of related correspondence only",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Wagner old pressmark 141-1-1 Digitization status unverified",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "W. Michael Mathes, 'Importancia de Cabo San Lucas en la historia' (1980), p. 34 (Description only ('el 13 de septiembre fue recibido por un grupo de pericúes pacíficos, poniendo por ello el nombre de La Paz a la bahía y a la colonia'))",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Carrasco y Guisasola, Documentos (1882), doc. no. 14. Full Spanish text of the relación covering the La Paz episode",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "'Testimonio de la toma de posesión de las provincias de Nuevo México por el gobernador don Juan de Oñate en nombre del Rey Felipe II', 30 April 1598, 7 pp., naming the ten friar-witnesses",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "same ramo holds the obediencias y vasallajes of the pueblos and the Itinerario copy (4 Oct 1599) Digitization status unverified",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the Patronato series is largely digitized on PARES. Scholes's transcripts are at UNM, Center for Southwest Research, MSS 841",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "'Treslado de la posesión que en nombre de Su Magestad tomó Don Juan de Oñate, de los Reynos y Provincias de la Nueva México...', in Pacheco & Cárdenas, Colección de documentos inéditos... de América y Oceanía (CDI, 1.ª serie), XVI (Madrid, 1871), 88-141 (act of 30 April 1598 at the head, followed by the acts of obedience and vassalage). Full Spanish act text",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Gaspar Pérez de Villagrá, Historia de la Nueva México (Alcalá de Henares, 1610), fols. 114-132",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the prose act inserted at Canto XIV ('DE COMO SE TOMO Y APREHENDIO LA POSSESION DE LA NUEVA TIERRA')",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "reprinted Mexico: Museo Nacional, 1900 (ed. González Obregón), digitized by the Library of Congress",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "modern bilingual ed. M. Encinias, A. Rodríguez, J. P. Sánchez (Albuquerque: UNM Press, 1992). Full Spanish act text (prose, within the epic)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "1992 edition gives English translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "George P. Hammond and Agapito Rey, Don Juan de Oñate, Colonizer of New Mexico, 1595-1628 (Albuquerque: University of New Mexico Press, 1953), I, 329-336, the possession formula at 334-335. Full English translation of the act, which begins 'I take and seize tenancy and possession, real and actual, civil and natural, one, two, and three times.'",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Itinerario ('Discurso de las jornadas que hizo el Campo de Su Magestad...'), CDI XVI, 228-276 (La Toma noticed at p. 242)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "trans. Hammond & Rey, Oñate, I. Contemporary description of the ceremony (diary form)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bolton, Spanish Exploration in the Southwest (1916), pp. 199-211 (introduction, source census) and 212-222 (Oñate to the viceroy, 2 March 1599, mentioning 'at which river I took possession, in the name of his Majesty, of all these kingdoms')",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Doralicia Carmona Dávila, Memoria Política de México, 'La toma de posesión. Juan de Oñate (Selección)' (Open-access Spanish text (selection) of the act, opening 'En el nombre de la Santísima Trinidad y de la Individua Unidad Eterna...')",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "certified copy ('Corregido con el libro original de Su Magd...') of the expedition diary, authenticated in Mexico City 8 Dec 1603 by escribano mayor Diego de Santiago",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "begins 'Reynando el rrey don Phelipe nuestro señor...' No digitization located",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Newberry Library, Chicago, VAULT Ayer MS 1038. Fray Antonio de la Ascensión, 'Relación de la jornada que hizo el general Sevastián Vizcayno al descubrimiento de las Californias el año de 1602' (quarto, 248 pp., last 11 pp. autograph, signed; dated by ArchiveGrid 12 Oct 1620, by Wagner c. 1611) [not digitized so far as found]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Herbert E. Bolton (ed.), Spanish Exploration in the Southwest, 1542-1706 (New York: Scribner's, 1916), 'Diary of Sebastián Vizcaíno, 1602-1603', pp. 52-103",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "San Diego episode at pp. 80-82",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Carrasco y Guisasola, Documentos referentes al reconocimiento de las costas de las Californias (Madrid, 1882): diary pp. 68-107",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Libro Diario (juntas) pp. 109-148",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Derrotero of Palacios pp. 149-172. Full Spanish texts of the diary, the junta records, and the sailing directions",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Edward Baranowski, 'Documents from the 1602-1603 Sebastián Vizcaíno Expedition up the California Coast', eScholarship (University of California), open access",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Henry R. Wagner, Spanish Voyages to the Northwest Coast (1929), ch. XI 'Father Antonio de la Ascension's Account of the Voyage of Sebastian Vizcaino', pp. 180-272 (translation of Ayer MS 1038)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "notes pp. 377-379. Full English translation of Ascensión's long account",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "San Diego: mass and naming",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Juan de Torquemada, Monarquía Indiana (Seville, 1615), I, lib. V",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "1723 Barcia ed. I, 693-725 (reprinted in Venegas/Burriel, Noticia de la California, Madrid 1757, III, 22-139). Near-verbatim early printed derivative of Ascensión's account",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "certified copy of the expedition diary (chaps. 13-14 cover Monterey), Mexico, 8 Dec 1603, escribano Diego de Santiago No digitization located",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Biblioteca Nacional de España, Madrid, MS 3042. Fray Antonio de la Ascensión, 'Relación breve en que se da noticia del descubrimiento...' (1620), which states the three Carmelites had been designated so the commissary might 'tomar la posesión del Reyno de las Californias' in the king's name",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "an empowerment, with no act recorded at any port [unknown; BNE's Biblioteca Digital Hispánica not checked successfully]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Newberry Library, Chicago, VAULT Ayer MS 1038. Ascensión's long Relación (the base of Torquemada and of Wagner's ch. XI translation) [not digitized so far as found]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bancroft Library, Berkeley (derived set), Complete set of the 32 coastal pianos (vistas de costa) of the voyage, redrawn 1603 by Enrico Martínez (per Bolton 1916, p. 49)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bolton, Spanish Exploration in the Southwest (1916), diary pp. 52-103. Monterey at pp. 91-93",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Ascensión's Relación breve translated at pp. 104-134",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Carrasco y Guisasola, Documentos (1882): diary pp. 68-107 (Monterey chapters)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Libro Diario pp. 109-148 (junta of 16 Dec at pp. 128-129)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Derrotero p. 169 (description of the bay). Full Spanish texts",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Baranowski, 'Documents from the 1602-1603 Sebastián Vizcaíno Expedition', eScholarship",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Ascensión, 'Relación breve...', printed in Pacheco & Cárdenas, Colección de documentos inéditos... de América y Oceanía (CDI, 1.ª serie), VIII (Madrid, 1867), 539-574, from BNE MS 3042 (Full Spanish text of the 1620 Relación breve (recommends future possession-taking; records none in 1602-03))",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Torquemada, Monarquía Indiana (1615) I, lib. V (1723 ed. I, 693-725). Early printed description derived from Ascensión",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Zárate Salmerón, Relaciones §§54-55, trans. Bolton, Spanish Exploration in the Southwest, 1542-1706 (1916), 277-78",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Same geography as Ulloa 1539 and Alarcón 1540",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "H. E. Bolton, Spanish Exploration in the Southwest, 1542-1706 (1916), pp. 268-280 ('The Journey of Oñate to California by Land, [Zárate, 1626]'), possession at pp. 277-78",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "full text verified on IA",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bolton, Kino's Historical Memoir I, 39-40",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Servín 1963 n.32 (Servín's quote says vivas 'for Charles III'; king in 1683 was Carlos II, follow Bolton)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bolton, Kino's Historical Memoir of Pimeria Alta (Cleveland, 1919), I, 39-40 and n. 24 (act in Alegre, Hist. III, 43-45; Kino/Goni acts in Sobre pertenencia; dates from the acts)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Francisco Javier Alegre, Historia de la Compania de Jesus en Nueva-Espana, t. III (Mexico, 1842), 43-45",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the printed text of Atondo's formal act (lead per Bolton n.24; not consulted)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Venegas, Noticia de la California (Madrid, 1757), pte. II, 229-30 (= I, 165 of the 1944 Mexico ed., per Servín n.33)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Servín 1963 nn.33-34. Servín: the last act before Loreto 1697",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Miguel Venegas, Noticia de la California, y de su conquista temporal, y espiritual, t. I (Madrid, 1757), pte. II, pp. 229-230: the landing and the naming for the feast of St Bruno at p. 229, the possession «con las acostumbradas ceremonias» at p. 230. Pagination follows the digitized 1757 edition",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "pp. 219-221 of the same part carry the earlier 1683 arrival at La Paz",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Venegas, A Natural and Civil History of California, 2 vols (London: Rivington and Fletcher, 1759), i, in the account of Atondo's second landing: having sent the smaller ships back for provisions and money, he 'again took possession of California, in his majesty's name, with the usual ceremonies, an act often performed with more pomp than advantage'. The contemporary English edition. Whether the aside is Burriel's, in the Spanish Noticia of 1757, or the English translator's is unsettled, so it is not claimed here as the earliest printed scepticism about these ceremonies",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bolton, Kino's Historical Memoir of Pimeria Alta, I, 40 (6 Oct landing at San Bruno)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "certified copy of the possession instrument/oath, 3 pp., enclosed with Portolá to Croix, San Blas, 1 Aug 1770. Chapman, Catalogue (1919), no. 1489 (p. 230): '1770. June 9. Monterey. Gaspar de Portolá, Juan Pérez, Miguel del Pino and Pedro Fages (June 11). [Formal oath to the effect that Portolá has taken possession of the port of Monterey described by Vizcaino and Cabrera Bueno]. C. 3pp. 104-3-3. Enc.w.1529'",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "also exp. 53 (Fages, 13 Jun 1770, ff. 116-116v), exps. 54-55 (Fages, 1 Jul 1770, ff. 117-127v) [not digitized]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Sutro Library, San Francisco, holds contemporary copies of the Costansó and Vila diaries [not digitized]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Estracto de noticias del Puerto de Monterrey, de la Mission, y Presidio que se han establecido en él con la denominación de San Carlos... (México: Imprenta del Superior Gobierno, 16 Aug 1770), 8 pp",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the official printed account (two 1770 editions exist)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "'The Official Account of the Portolá Expedition of 1769-1770', Publications of the Academy of Pacific Coast History, vol. 1, no. 2 (Berkeley, 1909)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "facsimile, Spanish text and English translation of the Estracto",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "possession passage at pp. 22-23 (Spanish p. 22, translation p. 23)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "also trans. M. Geiger (Washington, 1955) (Full translation of Serra's 13 June 1770 eyewitness letter; ceremony description, not the act text)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bolton's note 163 at II, 384-385 lists the unpublished MSS: 'Formal Act of Possession of Monterey, June 3, 1770, signed by Portolá",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "certificates to the same effect by Miguel del Pino and Juan Pérez, June 3, and by Pedro Fages, June 11, 1770', Crespí to Andrés 11 Jun 1770, Serra to Andrés 12 Jun 1770, Fages/Costansó letters, and Portolá to Croix 'encloses act of possession'. Spanish text in Documentos para la Historia de México, 4a ser. (1857) and the 1874 San Francisco ed",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Serra to Fr. Juan Andrés (guardian of San Fernando), Monterey, 12 June 1770",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "trans. Antonine Tibesar, Writings of Junípero Serra (Washington: Academy of American Franciscan History, 1955), vol. I",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "ceremony passage at 1:169 (page as cited in K. Cherry, 'Serra and Sacred Song at the Founding of California's First Missions', Cal Poly)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Serra to Gálvez, 2 July 1770 ('account of the formal act of possession at Monterey', AGI copy = Chapman no. 1509, p. 232) also in Tibesar I (Translation of Serra's fullest eyewitness letters; description of the ceremony, not the act text)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Costansó, Diario Histórico de los Viages de Mar, y Tierra hechos al Norte de la California (México, 24 Oct 1770)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "trans. in 'The Narrative of the Portolá Expedition of 1769-1770 by Miguel Costansó', ed. A. van Hemert-Engert and F. J. Teggart, APCH Publications vol. 1, no. 4 (Berkeley, 1910), Monterey occupation at pp. 150-159",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "open full text",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Fray Benito de la Sierra, 'Fray Benito de la Sierra's Account of the Hezeta Expedition to the Northwest Coast in 1775', ed. H. R. Wagner, trans. A. J. Baker, California Historical Society Quarterly 9, no. 3 (Sept 1930): 201-242, Trinidad ceremony at 219-220",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "translation of eyewitness diary",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "full ceremony description (not the act text)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "[F. A. Mourelle], 'Journal of a Voyage in 1775...', in Daines Barrington, Miscellanies (London: J. Nichols, 1781), journal pp. 469-556 (narrative 471-525; tables 526-556), Trinidad possession at 483-484",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "contemporary English translation of Mourelle's journal",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "eyewitness description of the act",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Miguel de la Campa, A Journal of Explorations Northward Along the Coast from Monterey in the Year 1775, ed. John Galvin (San Francisco: John Howell-Books, 1964)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bruno de Hezeta, For Honor and Country: The Diary of Bruno de Hezeta, trans./ed. Herbert K. Beals (Portland: Oregon Historical Society Press, 1985), 166 pp",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Eng. in H. E. Bolton, Historical Memoirs of New California (Berkeley, 1926)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Sierra diary, CHSQ 9:3 (1930): 227-228 (eyewitness translation; ceremony and naming 'Rada de Bucareli', observed 47 deg 25 min)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Mourelle in Barrington, Miscellanies (1781), 495-497 (Sonora-side account: order to 'jointly take possession of this part of the coast', the landing party, the massacre)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Beals, For Honor and Country (1985)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "full translation of Hezeta's diary covering the 14 July act",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Sierra account, CHSQ 9:3 (1930), pp. 201-242 (as above). Translation of eyewitness description",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Barrington, Miscellanies (1781), Mourelle journal pp. 469-556 (narrative 471-525; tables 526-556). Translation describing the expedition (Mourelle was on the Sonora)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Archivo del Museo Naval, Madrid, AMN Ms.0622, item N.1 (contemporary copy of Bodega's 1775 'Navegacion...' journal - eyewitness account; same volume holds Arteaga's and Mourelle's 1779 diaries) [digitized (Biblioteca Virtual de Defensa record BMDB20160046304, 554 images, free download)]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Mourelle in Barrington, Miscellanies (1781), 503-504",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "eyewitness translation of the landing and possession",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "description + the Sea Lion Bay site identification against Salisbury Sound",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "'Navegacion hecha por Don Juan Francisco de la Bodega y Quadra... a los descubrimientos de los mares y costa septentrional de California', in Coleccion de diarios y relaciones para la historia de los viajes y descubrimientos (Madrid: Instituto Historico de Marina, 1943-). Spanish text of Bodega's 1775 journal (tomo/pages unverified)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Barrington, Miscellanies (1781), Mourelle journal, Remedios passage ('We named this port de los Remedios... planted the cross with all proper devotion'), pp. 469-556 (narrative 471-525; tables 526-556). English translation describing the act",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "PARES description id 64439 [digitized (16 images on PARES)]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Archivo del Museo Naval, Madrid, AMN Ms.0622, item N.1, ca. images 50-61 ('Salida de la Entrada y Puerto de Bucareli' at image 061) - Bodega's journal [digitized (BVD record BMDB20160046304)]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Mourelle in Barrington, Miscellanies (1781), 508-509",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "eyewitness translation by the man who performed the act",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Voyage of the Sonora in the Second Bucareli Expedition..., Barrington's translation reprinted with notes (San Francisco: Thomas C. Russell, 1920)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "reprint of the Mourelle journal translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "description and location",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "full translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Barrington, Miscellanies (1781), Mourelle journal, Bucareli passage ('He also directed me to take possession for his Majesty of this part of the coast, and name it Bucarelly'), pp. 469-556 (narrative 471-525; tables 526-556). English translation describing the act",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the 1793 claim itself is documented, so it is mapped as a claim",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "H. R. Wagner (intro) in 'Fray Benito de la Sierra's Account of the Hezeta Expedition to the Northwest Coast in 1775', California Historical Society Quarterly 9:3 (1930), p. 205 (Revillagigedo report of 12 Apr 1793, quoted verbatim) and the Sierra account + Wagner n.40 (3 Oct 1775 arrival, no ceremony)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "exact modern AGN classification not verified",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "ramo/volume not stated",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "possession ceremony at pp. 393-395",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Z. S. Eldredge, The Beginnings of San Francisco (San Francisco, 1912), I, pp. 150-151",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "none prints any instrument (none is known)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "no separate act/instrument of the mission founding located",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "gives 9 Oct",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Cook and King, A Voyage to the Pacific Ocean (London, 1784), vol. II, bk. IV, pp. 396–97 (1 June 1778: flag displayed, possession in the king’s name, bottle with 1772 coins buried; naming of Point Possession)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Mourelle's 1779 diary = W. A. Clark Jr. Library, Los Angeles [not digitized (no AGN Historia fondo online)]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "also ESTADO,38A,N.13 (Arteaga diary copy, 210 fols., PARES id 64444, digitized 428 imgs) and ESTADO,38A,N.14 (Quiros diary copy, 70 fols., PARES id 64445, digitized 140 imgs) [digitized (N.13 and N.14 on PARES)]",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "University of Santa Clara Archives, California, Riobo commonplace-book extract (the MS Thornton translated)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "[Fr. Juan Antonio Garcia Riobo], 'An Account of the Voyage Made by the Frigates Princesa and Favorita in the Year 1799 [recte 1779] from San Blas to Northern Alaska', trans. Walter Thornton SJ, Catholic Historical Review 4, no. 2 (July 1918): 222-229, Santiago possession at 227-228. translation of eyewitness chaplain's account",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "description, dating, latitude analysis of the possession spot",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "description ('The usual forms of taking possession were observed')",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "H. R. Wagner, 'Creation of Rights of Sovereignty through Symbolic Acts', Pacific Historical Review 7 (Dec 1938): 297-326, at 312-313",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "census/location of the 1779 acts (cited by Servin n.8; content not independently examined)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Riobo trans. Thornton, Catholic Historical Review 4:2 (July 1918): 229",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "eyewitness translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Carlos Maria de Bustamante, Suplemento a la Historia de los tres siglos de Mexico... del padre Andres Cavo, III (Mexico, 1836), 35 (Spanish printed account of the act of possession taken at Regla (per Wagner I, 195; not independently read))",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "description, actors (Quiros, Bodega, Mourelle), latitude analysis",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "description + the Azanza-instruccion chart legend locating the possession cross",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Santa Barbara Mission Archive-Library (originals)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "presidio baptismal register with Serra's autograph founding title",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "trans. C. Scott Williams (1913), pp. 249-251: Serra 'blessed the ground and the Holy Cross... said the first Mass... preached an eloquent sermon, concluding the ceremony by the formal act of taking possession of the site'",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "also trans. M. Geiger (1955)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Serra's 1782 correspondence in A. Tibesar, ed., Writings of Junípero Serra, 4 vols. (Washington, 1955-66)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the April-May 1782 letters (volume/pages not verified)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "secondary description",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Shelikhov, Voyage (1791; English translation 1981). Description only",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "G. I. Shelikhov, A Voyage to America 1783-1786, trans. Marina Ramsay, ed. R. A. Pierce (Kingston: Limestone Press, 1981). On the Internet Archive, access-restricted",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Milet-Mureau (ed.), Voyage de La Pérouse autour du monde (Paris, 1797)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "English trans. London 1799. Port des Français (Lituya Bay), July 1786: purchase of the island from the Tlingit chief and bottle with act buried on Cenotaph Island",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "A Voyage Round the World, in the Years 1785, 1786, 1787, and 1788, by J.F.G. de la Perouse (London, 1798), vol. II, ch. VIII, pp. 95-96 (island purchase; bottle with act of possession and bronze medal buried)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "L. A. Milet-Mureau (ed.), Voyage de La Perouse autour du monde (Paris: Imprimerie de la Republique, 1797), t. II. French original (pagination not verified)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Izmailov-Bocharov voyage journal, printed as part ii of Shelikhov's Puteshestvie (1791)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "English in Shelikhov, A Voyage to America 1783-1786 (Limestone Press, 1981), IA-restricted",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Meares, Voyages Made in the Years 1788 and 1789 (London, 1790), pp. 114–15 (Maquilla \"consented to grant us a spot of ground,\" May 1788)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "John Meares, Voyages Made in the Years 1788 and 1789, from China to the North West Coast of America (London, 1790), pp. 114-15",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Authentic Copy of the Memorial to the Right Honourable William Wyndham Grenville... of Lieutenant John Mears, dated 30th April 1790 (London, 1790), with enclosures",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "F. W. Howay (ed.), The Dixon-Meares Controversy (1929; repr. 1969)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Authentic Copy of the Memorial to the... House of Commons by Lieut. John Mears (London, 1790)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the purchase claim as litigated in the Nootka crisis",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Archivo Histórico Nacional, Madrid, Estado, Leg. 4289 (cited from Servín n.9; AHN legajos 4289-4290 are confirmed as Martínez-voyage material by the DCB bibliography, but the catalogue record could not be opened)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Gonzalo López de Haro, 'Spaniards and Russians Meet in Alaskan Waters, 1788: The Voyage of the Princesa and the San Carlos to Prince William Sound, Kodiak, and Unalaska', trans. and ed. Katrina H. Moore (1975 typescript), pp. 5-6 (English translation of Haro's eyewitness diary account of the 1 June 1788 ceremony (not the formal escritura))",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Timo C. Allan, 'Discoverers & Possessors: Symbolic Acts of Possession and Spain's Struggle for Sovereignty on the North Pacific Coast' (MA thesis, University of Alaska Fairbanks, 2002), Appendix E, pp. 142-143. Reprints the Moore translation of Haro's eyewitness account in full",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Archivo Histórico Nacional, Madrid, Estado, Leg. 4289 (inferred from the Servín n.9 lead; unverified)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Unlocated (Howay's source), Certified copy: 'This is a copy: Mexico 27th August 1789 - Antonio Bonilla[z]' - the copy Howay translated",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Museo Naval, Madrid, copy of Martínez's 1789 Nutka diary used for the 1964 Colección de diarios y relaciones vol. VI edition (signature not verified)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "F. W. Howay, 'The Spanish Settlement at Nootka', Washington Historical Quarterly 8:3 (July 1917), 163-171",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the complete English translation of the act occupies pp. 164-167 (full act text in English translation, including all signatories and the Bonilla certification)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Washington Historical Quarterly vol. 8 (1917) - full-view volume on HathiTrust. Same translation, pp. 164-167",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "JSTOR stable copy of the Howay article. Same translation (free Early Journal Content)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Allan, 'Discoverers & Possessors' (UAF 2002), Appendix H, pp. 148-151. Reprints Howay's translation of the full act",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "W. R. Manning, The Nootka Sound Controversy (Washington: GPO, 1905), ch. II with n.121. Description of the instrument and its diplomatic context, citing the AGI manuscr",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "'Diario de la navegación que... voy a ejecutar al Pto. de Sn. Lorenzo de Nutka... en el año 1789' [Martínez's 1789 diary], in Colección de diarios y relaciones para la historia de los viajes y descubrimientos, vol. VI (Madrid: Instituto Histórico de Marina, 1964)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Greg Bradsher, 'Spanish and British Explorations of the Pacific Northwest and the Nootka Sound Controversy, 1774-1789', The Text Message (NARA blog), 5 Oct 2017. Description only",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "'El territorio de Nutka y la presencia española en Alaska', Revista General de Marina (Aug-Sep 2023), 336 (Description only ('el día 23 realizó otra ceremonia de toma de posesión... levantó una cruz que era visible desde la mar'))",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Salvador Fidalgo, 'Fidalgo's Alaskan Voyage of 1790: The Claiming and Naming of Cordova and Valdez', trans. and ed. Katrina H. Moore (1975 typescript, cited in Allan 2002 bibliography)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "H. E. Bolton, Guide to Materials for the History of the United States in the Principal Archives of Mexico (Washington, 1913), 41. Calendar entry for the four escrituras with their dates",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Donald J. Orth, Dictionary of Alaska Place Names, USGS Professional Paper 567 (Washington, 1967), s.v. 'Gravina, Port': 'Named by Salvador Fidalgo when he took possession June 10, 1790', citing Wagner 1937, 390",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Manuel Quimper, 'Diary of the Voyage...', trans. in Henry R. Wagner, Spanish Explorations in the Strait of Juan de Fuca (Santa Ana: Fine Arts Press, 1933), 101-102 (and n.47)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Devon Drury, ''That Immense and Dangerous Sea'' (MA thesis, University of Victoria, 2010), 77-78. Quotes the Wagner translation of the act passage in full",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Quimper diary, trans. Wagner, Spanish Explorations in the Strait of Juan de Fuca (1933), c. 107-108 (n.63). Translation of the diary account of the act",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Drury, 'That Immense and Dangerous Sea' (UVic MA, 2010), 84. Detailed description from the Wagner translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Quimper diary, trans. Wagner, Spanish Explorations in the Strait of Juan de Fuca (1933), 112-113. Translation of the diary account of the act",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Drury, UVic MA thesis 2010, 90-91. Detailed description quoting the Wagner translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bolton, Guide (1913), 41. Calendar entry",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Greg Bradsher, NARA Text Message blog, Part II (12 Oct 2017)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Quimper diary, trans. Wagner, Spanish Explorations in the Strait of Juan de Fuca (1933), 126 (and n.98). Translation of the diary account of the act",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Drury, UVic MA thesis 2010, 108-109. Detailed description quoting the Wagner translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bradsher, NARA Text Message blog Part II (12 Oct 2017). Description quoting the diary translation",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Henry R. Wagner, Spanish Explorations in the Strait of Juan de Fuca (Santa Ana: Fine Arts Press, 1933), Quimper's diary translated at pp. 82-134, further documents at pp. 137-200 (exact pages of the act texts not verified; no open digitization found)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Reasons for a Public Confirmation of the Title to the Lands Purchased in 1791, by Certain Citizens of the United States... (1854 claimants' pamphlet)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "F. W. Howay (ed.), Voyages of the 'Columbia' to the Northwest Coast, 1787-1790 and 1790-1793 (Boston: Massachusetts Historical Society, 1941)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "standard edition of the voyage documents",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "unseen",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "the ceremony detail is not anchored in a primary text",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "demand p. 307, capitulation and flag pp. 308-09, restoration and salute to the Mexican flag p. 311",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bancroft's primary authority is the official correspondence he cites as 'Jones at Monterey, 1842' (the congressional print of Jones's despatches and the articles of capitulation, pp. 20-31, 71-78 therein; probably H. Ex. Doc. 166, 27th Cong., not verified)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Sloat proclamation, printed",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Bancroft HC V",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "proclamation text",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "landing and flag-raising at the custom-house pp. 231-32",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "full proclamation text pp. 234-36",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Sloat's official report of July 31, 1846 to the Secretary of the Navy cited there",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Museo Naval, Madrid, Malaspina expedition journals and papers (Suría and Tova journals; specific MS numbers not verified)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Tomás de Suría, 'Journal of Tomás de Suría of his Voyage with Malaspina to the Northwest Coast of America in 1791', trans. and ed. Henry R. Wagner, Pacific Historical Review 5:3 (Sept 1936), at 251. Eyewitness translation of the bottle-burial",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Antonio de Tova Arredondo, 'Malaspina at Yakutat Bay', trans. and ed. Donald C. Cutter, Alaska Journal 2 (Autumn 1972), at 43. Eyewitness translation (coin, bottle, stone pyramid)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Allan, 'Discoverers & Possessors' (UAF 2002), 105. Description with both eyewitness citations",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Archivo Histórico Nacional, Madrid, Estado, Leg. 4289 (inferred; Cook's note not checked - book not available open-access)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Warren L. Cook, Flood Tide of Empire: Spain and the Pacific Northwest, 1543-1819 (New Haven: Yale UP, 1973), 127. Description with quotation from Martínez (translation of a phrase, not the act text)",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "Allan, 'Discoverers & Possessors' (UAF MA thesis, 2002), 70-71. Description quoting Cook",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "F. W. Howay, 'The Spanish Settlement at Nootka', WHQ 8:3 (1917), 167. Description only",
+   "count": 1,
+   "maps": [
+    "possession-acts"
+   ],
+   "datasets": [
+    "possession-acts"
+   ]
+  },
+  {
+   "text": "San Francisco company, Mar 1831",
+   "count": 1,
+   "maps": [
+    "presidial-system"
+   ],
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "Estado de fuerza efectiva (veterana y milicias), San Francisco, 26 Jun 1822",
+   "count": 1,
+   "maps": [
+    "presidial-system"
+   ],
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "Monterey company pay & strength, Mar 1829",
+   "count": 1,
+   "maps": [
+    "presidial-system"
+   ],
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "Monterey company, Nov 1833",
+   "count": 1,
+   "maps": [
+    "presidial-system"
+   ],
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "San Diego company roster, Aug 1827",
+   "count": 1,
+   "maps": [
+    "presidial-system"
+   ],
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "Estrada's nine-year cuenta general of the Loreto caudales, 1781–89",
+   "count": 1,
+   "maps": [
+    "presidial-system"
+   ],
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "'Compostura de un cañón'",
+   "count": 1,
+   "maps": [
+    "presidial-system"
+   ],
+   "datasets": [
+    "presidial-system"
+   ]
+  },
+  {
+   "text": "U.S. v. Workman (1863) per Caragozian, CSCHS (standard account)",
+   "count": 1,
+   "maps": [
+    "secularization-missions"
+   ],
+   "datasets": [
+    "secularization-missions"
+   ]
+  },
+  {
+   "text": "Jose Figueroa, Manifiesto a la Republica Mejicana (Monterey: Imprenta del C. Agustin V. Zamorano, 1835). The sentence summarised above is Figueroa's",
+   "count": 1,
+   "maps": [
+    "secularization-missions"
+   ],
+   "datasets": [
+    "secularization-missions"
+   ]
+  },
+  {
+   "text": "the map previously printed it inside quotation marks as one sentence assembled from two separate clauses, so it is given here as reported substance rather than as a quotation",
+   "count": 1,
+   "maps": [
+    "secularization-missions"
+   ],
+   "datasets": [
+    "secularization-missions"
+   ]
+  },
+  {
+   "text": "it should be treated as unverified until the manuscript is found",
+   "count": 1,
+   "maps": [
+    "secularization-missions"
+   ],
+   "datasets": [
+    "secularization-missions"
+   ]
+  },
+  {
+   "text": "cf. the landing-site controversy literature",
+   "count": 1,
+   "maps": [
+    "sf-bay-expeditions"
+   ],
+   "datasets": [
+    "sf-bay-expeditions"
+   ]
+  }
+ ]
+}
