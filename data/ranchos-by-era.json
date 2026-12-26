@@ -5433,7 +5433,7 @@
    "acres": 2658,
    "rank_note": "425th of 480 by area (2,658 acres)",
    "grantee": "Joseph L. Majors",
-   "governor_name": "Figueroa; Alvarado",
+   "governor_name": "Alvarado",
    "outcome": "Confirmed",
    "patent": {
     "to": "Isaac Graham et al",
@@ -7345,7 +7345,7 @@
    "coord_precision": "exact",
    "type": "rancho",
    "layer": "alvarado",
-   "summary": "Granted 1838 by Gov. Alvarado to María Antonio de la Guerra Lataillade. Present-day Santa Barbara County. 4,458 acres. U.S. land case SD 241: Confirmed.",
+   "summary": "Granted 1838 by Gov. Alvarado to Antonio, an Indian. Claimant before the Land Commission: María Antonia de la Guerra y Lataillade. Present-day Santa Barbara County. 4,458 acres. U.S. land case SD 241: Confirmed.",
    "owner": "María Antonio de la Guerra Lataillade",
    "image": null,
    "land_case": "SD 241",
@@ -7359,7 +7359,7 @@
      "url": "https://digicoll.lib.berkeley.edu/record/267582"
     }
    ],
-   "notes": null,
+   "notes": "⚠ The ranchos register gives the claimant and patentee, María Antonia de la Guerra y Lataillade, as grantee. Hoffman (1862, appendix, claim 265) reads 'granted, 1838, by Juan B. Alvarado to Antonio', and Bowman's index 'Granted by Alvarado, 1838, to Antonio, Indian'.",
    "tags": [
     "Santa Barbara"
    ],
@@ -7407,7 +7407,7 @@
    ],
    "acres": 4458,
    "rank_note": "361st of 480 by area (4,458 acres)",
-   "grantee": "María Antonio de la Guerra Lataillade",
+   "grantee": "Antonio",
    "governor_name": "Alvarado",
    "outcome": "Confirmed",
    "patent": {
