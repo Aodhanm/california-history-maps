@@ -26,7 +26,7 @@
    "quotations": 1,
    "principal": [
     "ca",
-    "vaultreg"
+    "presidioreg"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "quotations": 0,
    "principal": [
     "ca",
-    "vaultreg",
+    "presidioreg",
     "bancroft",
     "gibson",
     "engelhardt",
@@ -1260,7 +1260,7 @@
    ]
   },
   {
-   "id": "vaultreg",
+   "id": "presidioreg",
    "category": "archival",
    "html": "<strong>Presidio garrison and artillery register</strong>: an unpublished working register compiled for this project from the Archives of California transcripts and the printed accounts.",
    "url": null,

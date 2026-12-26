@@ -340,7 +340,7 @@ W = [
  dict(key="menzies", cat="printed", pat=[r"menzies"],
       title="Menzies, Archibald. The journal of the Vancouver expedition&#8217;s naturalist, "
             "cited in the data in short form as &#8220;Menzies 1924&#8221; with page numbers."),
- dict(key="vaultreg", cat="archival", pat=[r"garrison (?:&|and|&amp;) artillery", r"register \(vault\)",
+ dict(key="presidioreg", cat="archival", pat=[r"garrison (?:&|and|&amp;) artillery", r"register \(vault\)",
         r"\(vault\)"],
       title="<strong>Presidio garrison and artillery register</strong>: an unpublished working "
             "register compiled for this project from the Archives of California transcripts and "
@@ -529,7 +529,7 @@ SHORT = {
  "humboldt": "Cal Poly Humboldt Special Collections",
  "localsoc": "Local historical societies and house museums",
  "oac": "Online Archive of California and Calisphere",
- "vaultreg": "Presidio garrison and artillery register (unpublished)",
+ "presidioreg": "Presidio garrison and artillery register (unpublished)",
  "bancroft": "Bancroft, <em>History of California</em>, 7 vols. (1884&#8211;90)",
  "thittell": "Hittell, <em>History of California</em> (1885&#8211;97)",
  "countyhist": "County and regional histories, 1881&#8211;1922",
