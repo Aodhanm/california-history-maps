@@ -13,7 +13,7 @@
  ],
  "zoom": 8,
  "cite_key": "borderlands",
- "last_updated": "2026-12-23",
+ "last_updated": "2026-12-25",
  "layers": [
   {
    "id": "spanMil",
@@ -206,8 +206,8 @@
     "confidence": "exact"
    },
    "coords": [
-    38.245,
-    -122.04
+    38.27,
+    -122.13
    ],
    "coord_precision": "area",
    "type": "event",
@@ -1960,7 +1960,7 @@
    "coord_precision": "place",
    "type": "event",
    "layer": "spanMil",
-   "summary": "Sal reports that the establishment at the port of Bodega will not be carried out, and that the articles destined for it have been reassigned to the San Francisco presidio. The words are Savage's digest of the letter rather than Sal's own, and the entry records no act of abandonment: what it records is Sal disposing of the Bodega stores on his own understanding that nothing further was coming. The closing bracket on the 1793 order and attempt.",
+   "summary": "Sal reports that, understanding the establishment at the port of Bodega will not be carried out, he has applied to the uses of the San Francisco presidio various articles that had been destined for Bodega. The words are Savage's digest of the letter rather than Sal's own, and the entry records no act of abandonment: what it records is Sal disposing of the Bodega stores on his own understanding that nothing further was coming. The closing bracket on the 1793 order and attempt.",
    "result": "Supplies redirected to San Francisco; nothing further ordered for Bodega",
    "quote": null,
    "sources": [
@@ -2611,7 +2611,7 @@
     38.23,
     -122.12
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "spanSet",
    "summary": "~1824. Mission Solano farming outpost; house for padre, corral, neophyte in charge. Suisun Valley.",
@@ -3062,7 +3062,7 @@
     38.24,
     -122.64
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -3114,7 +3114,7 @@
     38.23,
     -122.93
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -3140,7 +3140,7 @@
     37.91,
     -122.69
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -3166,7 +3166,7 @@
     38.07,
     -122.96
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -3244,7 +3244,7 @@
     34.47,
     -120.07
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -3270,7 +3270,7 @@
     33.5,
     -117.66
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",

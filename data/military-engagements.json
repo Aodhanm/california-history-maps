@@ -908,7 +908,7 @@
      "ia_leaf_url": null
     },
     {
-     "citation": "Pedro Fages to Manuel de Soto, Monterey, February 1783, 'Sobre sus escursiones contra apaches' - Fages's own retrospective on the Colorado command: 'habiendome encargado el mando de una espedicion p.a el rescate de los 75 cautivos q.e habia hecho la Nacion Yuma en la sublevacion del Rio Colorado, la verifique con acierto (gracias al omnip.te) y los ataque p.r 3 veces hasta lograr una completa accion'. Prov. Rec. (C-A 23), tomo iii-iv, pp. 334-36 / Savage p. 164, scan n167, Doc 367.",
+     "citation": "Pedro Fages to Manuel de Soto, Monterey, February 1783, 'Sobre sus escursiones contra apaches' - Fages's own retrospective on the Colorado command: 'habiendome encargado el mando de una espedicion p.a el rescate de los 75 cautivos q.e habia hecho la Nacion Yuma en la sublevacion del Rio Colorado, la verifique con acierto (gracias al omnip.te) y los ataque p.r 3 veces hasta lograr una completa accion'. Prov. Rec. (C-A 23), tomo iii-iv, pp. 334-36 / Savage p. 164, scan n167-n168 (the quotation and the page reference are on n168), Doc 367.",
      "ca_record": "ca23-d367",
      "ia_leaf_url": "https://archive.org/details/168036074_80_5_2/page/n167"
     },
@@ -2061,7 +2061,7 @@
     38.27,
     -122.13
    ],
-   "coord_precision": "place",
+   "coord_precision": "area",
    "type": "battle",
    "layer": "phase3a",
    "summary": "Major engagement. Alf. Moraga, 17 cavalry vs. ~120 Sespesuña/Suisun warriors. Crossed Carquines Strait by boat. Hard fight; 18 captured (released, expected to die). Survivors in 3 huts: 2 stormed, all killed; 3rd set on fire; \"bravely preferred to perish in the flames.\" 4 Spanish wounded (23.5% rate); highest in any Spanish victory. Royal Order from Spain praised \"glorious action.\" Moraga promoted; Herrera + Soto made sergeants.",
@@ -2854,7 +2854,7 @@
      "ia_leaf_url": "https://archive.org/details/168035972_79_19_2/page/n119"
     },
     {
-     "citation": "Prov. Rec. (BANC MSS C-A 26), tomo xi-xii. 115-16 / scan n32, Savage 33, Doc 106: [Gov. Sola] to Tte. Noriega, Monterey, 10 Mar. 1816 · the condemned Santa Cruz neophytes shipped in the goleta Lidia.",
+     "citation": "Prov. Rec. (BANC MSS C-A 26), tomo xi-xii. 115-16 / scan n32, Savage 33, Doc 106: [Gov. Sola; Savage's heading names Arrillaga, who had died in 1814] to Tte. Noriega, Monterey, 10 Mar. 1816 · the condemned Santa Cruz neophytes shipped in the goleta Lidia.",
      "ca_record": "ca26-d106",
      "ia_leaf_url": "https://archive.org/details/168036074_80_8_2/page/n32"
     },
@@ -2881,7 +2881,7 @@
    ],
    "native_groups": [],
    "tags": [],
-   "notes": "The feature had no C-A link; nine were added. Bancroft II:387-89 footnotes name the manuscripts (Prov. St. Pap. xix.323; Prov. Rec. xi.221-2/xii.223; Prov. St. Pap., Ben. Mil. xliv.21 and xlix.59-61; Prov. Rec. ix.138-9, xi.33) and each resolves to a subject-matching C-A record above (the page-interval resolver returned only neighbourhood noise; matches made on content). Discrepancy on the murderers' names: ca17-d153/d177 give Lino, Antonino, Vicente, Saturnino & Fulgencio; ca26-d106/d108 give Lino, Cesareo, Antonino, Julian, Fulgencio; ca25-d697 names complices Quirico, Julian y Alberto. Savage's own copies disagree; not harmonised. Killing date 12 Oct 1812 is independently confirmed by ca26-d108 ('noche del 12 Oct 1812'). Leaf-confirmed (ca12-d405 n329, Argüello to Arrillaga, 13 Oct 1812): the Santa Cruz escort reported «haberse encontrado muerto en su misma cama al Rdo Pe Andrés Quintana; que el cabo con testigos examinó el cuerpo y no le hallaron señales de que la muerte fuese violenta». This is the official finding of a natural death that the summary refers to. The conspiracy and the manner of death rest on Asisara and the 1816 causa, not on this leaf.",
+   "notes": "The feature had no C-A link; nine were added. Bancroft II:387-89 footnotes name the manuscripts (Prov. St. Pap. xix.323; Prov. Rec. xi.221-2/xii.223; Prov. St. Pap., Ben. Mil. xliv.21 and xlix.59-61; Prov. Rec. ix.138-9, xi.33) and each resolves to a subject-matching C-A record above (the page-interval resolver returned only neighbourhood noise; matches made on content). Discrepancy on the murderers' names: ca17-d153/d177 give Lino, Antonino, Vicente, Saturnino & Fulgencio; ca26-d106, read at the leaf (n32), gives Lino, Quirico, Antonino, Julian y Fulgencio; the catalogue abstract of ca26-d108 gives Lino, Cesareo, Antonino, Julian, Fulgencio; ca25-d697 names complices Quirico, Julian y Alberto. Savage's own copies disagree; not harmonised. Killing date 12 Oct 1812 is independently confirmed by ca26-d108 ('noche del 12 Oct 1812'). Leaf-confirmed (ca12-d405 n329, Argüello to Arrillaga, 13 Oct 1812): the Santa Cruz escort reported «haberse encontrado muerto en su misma cama al Rdo Pe Andrés Quintana; que el cabo con testigos examinó el cuerpo y no le hallaron señales de que la muerte fuese violenta». This is the official finding of a natural death that the summary refers to. The conspiracy and the manner of death rest on Asisara and the 1816 causa, not on this leaf.",
    "symbol": "swords"
   },
   {
@@ -3110,7 +3110,7 @@
    ],
    "native_groups": [],
    "tags": [],
-   "notes": "Date precision: the report is of 15 March 1793 (written from San Diego), not merely '1793'; confirmed two ways: the leaf shows the item inside Savage's 'Marzo 15 (3 Docs) - pp. 233-6' cluster, and ca6-d217 records the viceroy acknowledging Arrillaga's news 'en 15 de Marzo... sobre haber visto los indios de S.n Fran.co ancladas embarcaciones inglesas en Bodega.' The plural at Bodega and the single vessel at the San Francisco mouth are now in the summary, in the manuscript's own words. Discrepancy: Bancroft I:514 n.28 renders the natives' report as the vessel 'hanging about the coast for two months,' while Savage's copy of Sal (ca54-d161) says the English had been at Bodega 'mas de seis meses.'",
+   "notes": "Date precision: the report is of 15 March 1793 (written from San Diego), not merely '1793'; confirmed two ways: the leaf shows the item inside Savage's 'Marzo 15 (3 Docs) - pp. 233-6' cluster, and ca6-d217 records the viceroy acknowledging Arrillaga's news 'en 15 de Marzo... sobre haber visto los indios de S.n Fran.co ancladas embarcaciones inglesas en Bodega.' The plural at Bodega and the single vessel at the San Francisco mouth are now in the summary, in the manuscript's own words. Bancroft I:514 n.28 renders the natives' report as the vessel 'hanging about the coast for two months'; the leaf of Savage's copy of Sal (ca54-d161) gives the same figure, «mas de dos meses». An earlier reading of six months was wrong.",
    "symbol": "standoff"
   },
   {
@@ -3174,8 +3174,8 @@
     "confidence": "month"
    },
    "coords": [
-    36.975,
-    -122.025
+    36.955,
+    -122.015
    ],
    "coord_precision": "place",
    "type": "standoff",
@@ -4110,7 +4110,7 @@
    "type": "battle",
    "layer": "mexican",
    "summary": "Estanislao; \"a neophyte of more than ordinary ability, educated at Mission San José, of which establishment he was at one time alcalde.\" Ran away 1827-28 with Cipriano. By Nov 1828 PP. Durán and Viader warned Martínez of general rising. Earlier ~20-man expedition accomplished nothing. Estanislao continued \"insulting challenges to the soldiers.\" May 7-8, on the river (Sánchez's parte; Bancroft has the column leave on 5 May): Alf. Sánchez with about 40 men (Bancroft; the parte gives six parties of six with their corporals, plus Indian auxiliaries) and a swivel-gun whose carriage broke at the first shot. Divided into 6 parties of 6 under Cpls. Piña, Berreyesa, Soto. 2 of Piña's men \"so rash as to enter the wood\"; killed. \"Ammunition exhausted, men tired out, weather excessively hot.\" Estanislao left unconquered. Cpl. Soto and pvts. Peña and Pacheco praised for gallantry.",
-   "result": "Indigenous victory; Sánchez's force repulsed. Casualties are given two ways and not reconciled: the C-A copy has 2 dead, 8 wounded and 3 Indian auxiliaries wounded, one mortally; Bancroft has 2 dead, 8 wounded and eleven auxiliaries wounded.",
+   "result": "Indigenous victory; Sánchez's force repulsed. Casualties, read at the leaf of the C-A copy: 2 soldiers dead and 8 wounded, 3 of them seriously, and 11 Indian auxiliaries wounded, one mortally. Bancroft has the same 2 dead, 8 wounded and eleven auxiliaries wounded.",
    "quote": null,
    "sources": [
     {
@@ -4730,13 +4730,13 @@
      "ia_leaf_url": "https://archive.org/details/168036072_80_16/page/n526"
     },
     {
-     "citation": "Dept. St. Pap., Angeles (C-A 34), Prefecturas y Juzgados tomo iv, doc pp. 461-469, scan n533-n534, Doc 1308. Juan Bautista Leandri to the Prefect, May 1840 - three documents including the campaign report of 30 May: the 36-man party under José Antonio Carrillo returned the night of the 28th; on the 25th it overtook the thieves at the paraje 'agua de Ramón' about 100 leagues out; 'El número de ladrones que componía la retaguardia era la de 20 hombres Ciudadanos de los Estados Unidos.'",
+     "citation": "Dept. St. Pap., Angeles (C-A 34), Prefecturas y Juzgados tomo iv, doc pp. 461-469, scan n533-n534, Doc 1308. Juan Bautista Leandri to the Prefect, May 1840 - three documents: a 36-man vecino party under José Antonio Carrillo sets out (19 May), and the campaign report of 30 May: the expedition returned the night of the 28th; on the 25th it overtook the thieves at the paraje 'agua de Ramón' about 100 leagues out; 'El número de ladrones que componía la retaguardia era la de 20 hombres Ciudadanos de los Estados Unidos.'",
      "ca_record": "ca34-d1308",
      "ia_leaf_url": "https://archive.org/details/168036072_80_16/page/n533",
      "link_note": "link probable, not confirmed by the record itself"
     },
     {
-     "citation": "Dept. St. Pap., Angeles (C-A 34), Prefecturas y Juzgados tomo iv, doc pp. 492-498, scan n539-n540, Doc 1321. Felipe Lugo to the Prefect, 9 June 1840 - transcribes Carrillo's campaign parte: the 36-man party set out at 3 a.m. on 23 May, tracked raiders who had a four-day start with about 3,000 head; the rearguard, surprised just before sunset at 'agua de Ramón', 'se componía de 20 hombres todos rifleros' and fled headlong, abandoning gear and about 500 cattle dead of hunger and thirst; not pursued further for the bad state of the horses and want of provisions.",
+     "citation": "Dept. St. Pap., Angeles (C-A 34), Prefecturas y Juzgados tomo iv, doc pp. 492-498, scan n539-n540, Doc 1321. Felipe Lugo to the Prefect, 9 June 1840 - transcribes Carrillo's campaign parte: the party of 80 vecinos set out at 2 a.m. on 23 May, tracked raiders who had a four-day start with about 3,000 head; the rearguard, surprised just before sunset at 'agua de Ramón', 'se componía de 20 hombres todos rifleros' and fled headlong, abandoning gear and about 1,500 animals dead of hunger and thirst; not pursued further for the bad state of the horses and want of provisions.",
      "ca_record": "ca34-d1321",
      "ia_leaf_url": "https://archive.org/details/168036072_80_16/page/n539",
      "link_note": "link probable, not confirmed by the record itself"
@@ -4891,7 +4891,7 @@
    "coord_precision": "place",
    "type": "standoff",
    "layer": "maritime",
-   "summary": "An Indian «de las Islas» came before the presidio and told Sal there were two ships at the Puerto de la Bodega. Asked about them he said the crews did not understand what was said to them, «y q.e los soldados traían ropa como nuestras vueltas, de q.e colegí serían ingleses»: the soldiers wore clothing like our facings, from which Sal inferred they must be English. Asked again, he said they had been there four moons and were no longer there, that they had taken water and wood and killed many deer, and that they had asked the Indians for cattle, showing them cattle horns. Foreign use of unguarded Bodega as the back door to San Francisco Bay in the Nootka-crisis and Vancouver season. The nationality is Sal's inference, not the informant's statement, and the four-moon duration corroborates his separate report, through the same indigenous channel, that the English had frequented Bodega for more than six months.",
+   "summary": "An Indian «de las Islas» came before the presidio and told Sal there were two ships at the Puerto de la Bodega. Asked about them he said the crews did not understand what was said to them, «y q.e los soldados traían ropa como nuestras vueltas, de q.e colegí serían ingleses»: the soldiers wore clothing like our facings, from which Sal inferred they must be English. Asked again, he said they had been there four moons and were no longer there, that they had taken water and wood and killed many deer, and that they had asked the Indians for cattle, showing them cattle horns. Foreign use of unguarded Bodega as the back door to San Francisco Bay in the Nootka-crisis and Vancouver season. The nationality is Sal's inference, not the informant's statement.",
    "result": "Native intelligence of a four-month foreign stay, already over when it was reported",
    "quote": null,
    "sources": [
@@ -6404,7 +6404,7 @@
     "Chaguanoso (mixed raiding bands)"
    ],
    "tags": [],
-   "notes": "Pin at Cajon Pass, the campaign's hinge; 'agua de Ramón' itself is unlocated (secondary lit puts the fight at Resting Springs; the partes' 'Ramón' is a datum to weigh vs Bancroft IV:77, not to harmonize). Discrepancies, flagged not reconciled. (1) Dead stock: Leandri's parte (d1308) says 'como 1500 bestias muertas'; Carrillo's parte as transcribed by Lugo (d1321) says 'como 500 reses muertas de hambre y sed'. The feature's '~1,500 driven to death' follows Leandri only. (2) Force size: d1292, read at the leaf, gives «75 hombres provistos de 49. fuciles, 9 pares pistolas»; the catalogue abstract misread these as 13, 4 and 7 (erratum logged). d1305 gives '15 good men' with 225 horses. (3) Bancroft IV:76–77 is thin and partly contradicts the manuscripts: he pins the great 1840 theft to San Luis Obispo in April (1,200 horses) and says the pursuers 'thought it imprudent to risk a conflict'; the C-A 34 E29 dossier documents the San Gabriel theft of 14 May and a real engagement at the agua de Ramón. His fn.74 ('Dept. St. Pap., Ang., MS., iv. 88–92, 97–100') resolves into this same C-A 34 neighbourhood (docs 1304–1309).",
+   "notes": "Pin at Cajon Pass, the campaign's hinge; 'agua de Ramón' itself is unlocated (secondary lit puts the fight at Resting Springs; the partes' 'Ramón' is a datum to weigh vs Bancroft IV:77, not to harmonize). Discrepancies, flagged not reconciled. (1) Dead stock, resolved at the leaf: Leandri's parte (d1308) says 'como 1500 bestias muertas', and Carrillo's parte as transcribed by Lugo (d1321, n540) agrees, 'y como 1500 vestias muertas de hambre y sed'. (2) Force size: d1308 (catalogue) has a 36-man vecino party setting out on 19 May, and Carrillo's parte (d1321, read at the leaf, n539) 80 vecinos setting out at 2 a.m. on the 23rd. d1292, read at the leaf, gives «75 hombres provistos de 49. fuciles, 9 pares pistolas»; the catalogue abstract misread these as 13, 4 and 7 (erratum logged). d1305 gives '15 good men' with 225 horses. (3) Bancroft IV:76–77 is thin and partly contradicts the manuscripts: he pins the great 1840 theft to San Luis Obispo in April (1,200 horses) and says the pursuers 'thought it imprudent to risk a conflict'; the C-A 34 E29 dossier documents the San Gabriel theft of 14 May and a real engagement at the agua de Ramón. His fn.74 ('Dept. St. Pap., Ang., MS., iv. 88–92, 97–100') resolves into this same C-A 34 neighbourhood (docs 1304–1309).",
    "symbol": "flame"
   },
   {
@@ -6874,7 +6874,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     32.7844,
@@ -6901,7 +6901,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     32.758611,
@@ -6928,7 +6928,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.5017,
@@ -6955,7 +6955,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.4373,
@@ -6982,7 +6982,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.2733,
@@ -7009,7 +7009,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.0967,
@@ -7036,7 +7036,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.2828,
@@ -7063,7 +7063,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.7553,
@@ -7090,7 +7090,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.6724,
@@ -7117,7 +7117,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.5964,
@@ -7144,7 +7144,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.8446,
@@ -7171,7 +7171,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.9741,
@@ -7198,7 +7198,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.3496,
@@ -7225,7 +7225,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.533933,
@@ -7252,7 +7252,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.7644,
@@ -7279,7 +7279,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.797459,
@@ -7306,7 +7306,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.595556,
@@ -7333,7 +7333,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.4221,
@@ -7360,7 +7360,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.9735,
@@ -7387,7 +7387,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.5133,
@@ -7415,7 +7415,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     32.7157,
@@ -7442,7 +7442,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.0522,
@@ -7469,7 +7469,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.4208,
@@ -7496,7 +7496,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.6002,
@@ -7523,7 +7523,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.9741,
@@ -7550,7 +7550,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.3382,
@@ -7577,7 +7577,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.7749,
@@ -7604,7 +7604,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.9577,
@@ -7631,7 +7631,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.5816,
@@ -7658,7 +7658,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.7378,
@@ -7685,7 +7685,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.3733,
@@ -7712,7 +7712,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.3302,
@@ -7739,7 +7739,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.6391,
@@ -7766,7 +7766,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.2828,
@@ -7793,7 +7793,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.3244,
@@ -7820,7 +7820,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.5133,
@@ -7846,7 +7846,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.04,
@@ -7873,7 +7873,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.0653,
@@ -7900,7 +7900,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     32.726,
@@ -7927,7 +7927,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     31.6606,
@@ -7954,13 +7954,13 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.47,
     -120.07
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modernLayer",
    "summary": "",

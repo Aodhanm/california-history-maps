@@ -1,7 +1,7 @@
 {
  "id": "missionization-extras",
- "title": "Pueblos, batteries, and missing outstations (panel prototype additions)",
- "abstract": "Establishment classes the exhibit panels carry that the missions dataset lacked: the two civil pueblos on this canvas, the Spanish harbor batteries, and the Pacifica outstation our live data conflates with San Mateo. Battery features reuse the presidial-system map's verified text and anchors.",
+ "title": "Pueblos, batteries, and missing outstations (panel additions)",
+ "abstract": "Establishment classes the exhibit panels carry that the missions dataset lacked: the two civil pueblos on this canvas, the Spanish harbor batteries, and the San Pedro y San Pablo outstation at Pacifica, a separate place from the San Mateo outstation. Battery features reuse the presidial-system map's verified text and anchors.",
  "date_range": [
   1697,
   1847
@@ -97,7 +97,7 @@
    "date": {
     "iso": null,
     "display": "blessed Dec 1794",
-    "confidence": "exact"
+    "confidence": "month"
    },
    "coords": [
     37.8107,
@@ -124,7 +124,7 @@
    "date": {
     "iso": null,
     "display": "1797",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     37.8065,
@@ -169,7 +169,7 @@
    "date": {
     "iso": null,
     "display": "battery manned by 1802",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     32.6866,
@@ -275,7 +275,7 @@
    "date": {
     "iso": null,
     "display": "founded 1776",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     37.797459,
@@ -324,7 +324,7 @@
    "date": {
     "iso": null,
     "display": "founded 1770",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     36.6002,
@@ -363,7 +363,7 @@
    "date": {
     "iso": null,
     "display": "founded 1782",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     34.4221,
@@ -390,7 +390,7 @@
      "ia_leaf_url": null
     },
     {
-     "citation": "Goycoechea's war assessment, 31 May 1797, '118 cartuchos' for the six-pounder, no artilleryman to serve it, and his refusal to build a beach battery: C-A 8 Doc 292",
+     "citation": "Goycoechea's war assessment, 10 April 1797, '118 cartuchos' for the six-pounder, no artilleryman to serve it, and his refusal to build a beach battery: C-A 8 Doc 292",
      "ca_record": "ca8-d292",
      "ia_leaf_url": null
     }
@@ -403,7 +403,7 @@
    "date": {
     "iso": null,
     "display": "founded 1769",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     32.758611,
@@ -438,7 +438,7 @@
    "date": {
     "iso": null,
     "display": "founded 1697",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     26.0115,
@@ -503,13 +503,13 @@
    "date": {
     "iso": null,
     "display": "1847 Nov",
-    "confidence": "exact"
+    "confidence": "month"
    },
    "coords": [
     23.81,
     -110.06
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "mission",
    "layer": "presidios",
    "summary": "The southern comandancia militar in the Mexican-American War: a twenty-man force mustered against the invasion, thanked by the government 'por la defenza brillante', and begging powder and subsistence from Sonora.",
@@ -568,5 +568,5 @@
   }
  ],
  "routes": [],
- "last_updated": "2026-12-23"
+ "last_updated": "2026-12-25"
 }

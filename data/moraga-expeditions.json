@@ -13,7 +13,7 @@
  ],
  "zoom": 7,
  "cite_key": "moraga",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "layers": [
   {
    "id": "r1807",
@@ -188,7 +188,7 @@
     35.75,
     -120.7
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "mission",
    "layer": "refs",
    "summary": "1797. Moraga 1807 stop.",
@@ -532,7 +532,7 @@
     37.38,
     -120.72
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -610,7 +610,7 @@
     37.06,
     -120.85
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -896,7 +896,7 @@
     38.25,
     -121.05
    ],
-   "coord_precision": "exact",
+   "coord_precision": "area",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -948,7 +948,7 @@
     38.27,
     -122.13
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",

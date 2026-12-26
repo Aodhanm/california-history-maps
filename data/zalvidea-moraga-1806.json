@@ -13,7 +13,7 @@
  ],
  "zoom": 7,
  "cite_key": "1806",
- "last_updated": "2026-12-22",
+ "last_updated": "2026-12-25",
  "layers": [
   {
    "id": "zalvidea",
@@ -512,7 +512,7 @@
     37.38,
     -120.72
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -590,7 +590,7 @@
     35.13,
     -118.45
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",
@@ -642,7 +642,7 @@
     35.15,
     -119.46
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "settlement",
    "layer": "modern",
    "summary": "",

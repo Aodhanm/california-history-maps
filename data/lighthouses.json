@@ -13,7 +13,7 @@
  ],
  "zoom": 7,
  "cite_key": "lighthouses",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "hover_labels": true,
  "layers": [
   {
@@ -98,7 +98,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1892",
+    "iso": "1892-10-20",
     "display": "First exhibited 20 October 1892",
     "confidence": "exact"
    },
@@ -224,7 +224,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1856",
+    "iso": "1856-12-10",
     "display": "First exhibited 10 December 1856",
     "confidence": "exact"
    },
@@ -343,7 +343,7 @@
    "date": {
     "iso": "1871",
     "display": "1871",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1871,
@@ -464,7 +464,7 @@
    "date": {
     "iso": "1892",
     "display": "1892",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1892,
@@ -578,7 +578,7 @@
    ],
    "coord_precision": "place",
    "date": {
-    "iso": "1856",
+    "iso": "1856-12-20",
     "display": "First exhibited 20 December 1856",
     "confidence": "exact"
    },
@@ -701,7 +701,7 @@
    ],
    "coord_precision": "place",
    "date": {
-    "iso": "1868",
+    "iso": "1868-12-01",
     "display": "First exhibited 1 December 1868",
     "confidence": "exact"
    },
@@ -822,7 +822,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1912",
+    "iso": "1912-01-15",
     "display": "15 January 1912",
     "confidence": "exact"
    },
@@ -944,7 +944,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1909",
+    "iso": "1909-06-10",
     "display": "10 June 1909",
     "confidence": "exact"
    },
@@ -1050,7 +1050,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1870",
+    "iso": "1870-05-01",
     "display": "First tower first exhibited 1 May 1870",
     "confidence": "exact"
    },
@@ -1175,7 +1175,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1870",
+    "iso": "1870-12-01",
     "display": "First exhibited 1 December 1870",
     "confidence": "exact"
    },
@@ -1306,7 +1306,7 @@
    "date": {
     "iso": "1855",
     "display": "1855 per USCG Historian's Office and NPS inventory",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1855,
@@ -1522,7 +1522,7 @@
    "date": {
     "iso": "1872",
     "display": "1872",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1872,
@@ -1871,7 +1871,7 @@
    "date": {
     "iso": "1855",
     "display": "1855",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1855,
@@ -1992,7 +1992,7 @@
    "date": {
     "iso": "1889",
     "display": "1889",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1889,
@@ -2104,7 +2104,7 @@
    "date": {
     "iso": "1875",
     "display": "1875",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1875,
@@ -2213,7 +2213,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1890",
+    "iso": "1890-06-30",
     "display": "Completed 30 June 1890",
     "confidence": "exact"
    },
@@ -2427,7 +2427,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1856",
+    "iso": "1856-02-01",
     "display": "First lighted 1 February 1856",
     "confidence": "exact"
    },
@@ -2546,7 +2546,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1856",
+    "iso": "1856-12-01",
     "display": "First exhibited 1 December 1856, as a red light, later changed to white",
     "confidence": "exact"
    },
@@ -2667,7 +2667,7 @@
    "date": {
     "iso": "1874",
     "display": "First exhibited 1874",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1874,
@@ -2993,7 +2993,7 @@
    "date": {
     "iso": "1874",
     "display": "1874",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1874,
@@ -3232,7 +3232,7 @@
    "date": {
     "iso": "1890",
     "display": "1890",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "active": {
     "first": 1890,
@@ -3342,7 +3342,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1855",
+    "iso": "1855-11-15",
     "display": "15 November 1855",
     "confidence": "exact"
    },
@@ -3457,7 +3457,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1891",
+    "iso": "1891-03-23",
     "display": "23 March 1891",
     "confidence": "exact"
    },
@@ -3792,7 +3792,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1854",
+    "iso": "1854-06-01",
     "display": "June 1, 1854",
     "confidence": "exact"
    },
@@ -3957,9 +3957,9 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1855",
+    "iso": "1855-03",
     "display": "March 1855",
-    "confidence": "exact"
+    "confidence": "month"
    },
    "active": {
     "first": 1855,
@@ -4092,7 +4092,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1855",
+    "iso": "1855-05-02",
     "display": "May 2, 1855",
     "confidence": "exact"
    },
@@ -4241,7 +4241,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1883",
+    "iso": "1883-09-10",
     "display": "Established as a steam fog-signal station September 10, 1883",
     "confidence": "exact"
    },
@@ -4346,7 +4346,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1906",
+    "iso": "1906-02-15",
     "display": "February 15, 1906",
     "confidence": "exact"
    },
@@ -4559,7 +4559,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1875",
+    "iso": "1875-10-01",
     "display": "October 1, 1875",
     "confidence": "exact"
    },
@@ -4684,7 +4684,7 @@
    ],
    "coord_precision": "area",
    "date": {
-    "iso": "1890",
+    "iso": "1890-01-27",
     "display": "First lighthouse activated January 27, 1890",
     "confidence": "exact"
    },
@@ -4798,9 +4798,9 @@
    ],
    "coord_precision": "place",
    "date": {
-    "iso": "1905",
+    "iso": "1905-12",
     "display": "Late December 1905",
-    "confidence": "exact"
+    "confidence": "month"
    },
    "active": {
     "first": 1905,
@@ -4926,7 +4926,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1874",
+    "iso": "1874-03-01",
     "display": "March 1, 1874; fog signal in operation May 1, 1874",
     "confidence": "exact"
    },
@@ -5051,7 +5051,7 @@
    ],
    "coord_precision": "exact",
    "date": {
-    "iso": "1873",
+    "iso": "1873-09-01",
     "display": "September 1, 1873 (lighthouse completed July 15, 1873)",
     "confidence": "exact"
    },
@@ -5226,7 +5226,7 @@
    ],
    "coord_precision": "area",
    "date": {
-    "iso": "1910",
+    "iso": "1910-01-15",
     "display": "January 15, 1910",
     "confidence": "exact"
    },
@@ -5348,7 +5348,7 @@
    ],
    "coord_precision": "place",
    "date": {
-    "iso": "1891",
+    "iso": "1891-02-16",
     "display": "February 16, 1891, first keeper Richard A. Weiss",
     "confidence": "exact"
    },
@@ -5462,7 +5462,7 @@
    ],
    "coord_precision": "place",
    "date": {
-    "iso": "1886",
+    "iso": "1886-11-01",
     "display": "Fog bell in operation November 1, 1886",
     "confidence": "exact"
    },

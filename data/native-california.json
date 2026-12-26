@@ -13,7 +13,7 @@
  ],
  "zoom": 6,
  "cite_key": "native",
- "last_updated": "2026-12-23",
+ "last_updated": "2026-12-25",
  "layers": [
   {
    "id": "penutian",
@@ -66,7 +66,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.9625,
@@ -237,7 +237,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.8772,
@@ -384,7 +384,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.7692,
@@ -511,7 +511,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.221,
@@ -658,7 +658,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.0147,
@@ -805,7 +805,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.7819,
@@ -920,7 +920,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.0045,
@@ -1007,7 +1007,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.8419,
@@ -1138,7 +1138,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.5985,
@@ -1313,7 +1313,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.5936,
@@ -1544,7 +1544,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.3188,
@@ -1647,7 +1647,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     41.8115,
@@ -1850,7 +1850,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     41.6715,
@@ -2073,7 +2073,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     41.41,
@@ -2444,7 +2444,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     41.7374,
@@ -2599,7 +2599,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     41.3722,
@@ -2874,7 +2874,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.8481,
@@ -3233,7 +3233,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     41.0966,
@@ -3352,7 +3352,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.7746,
@@ -3667,7 +3667,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.3964,
@@ -3914,7 +3914,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.5202,
@@ -4089,7 +4089,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.3905,
@@ -4212,7 +4212,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.1197,
@@ -4383,7 +4383,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.0386,
@@ -4634,7 +4634,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.8071,
@@ -5045,7 +5045,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.7298,
@@ -5304,7 +5304,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.9609,
@@ -6049,7 +6049,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.4945,
@@ -6728,7 +6728,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.1408,
@@ -7251,7 +7251,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.093,
@@ -8006,7 +8006,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.9652,
@@ -8097,7 +8097,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.3615,
@@ -8512,7 +8512,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.011,
@@ -8787,7 +8787,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.3468,
@@ -10334,7 +10334,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.973,
@@ -10653,7 +10653,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.3828,
@@ -10824,7 +10824,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.5679,
@@ -11267,7 +11267,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.8614,
@@ -11570,7 +11570,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.9619,
@@ -11917,7 +11917,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.1377,
@@ -12232,7 +12232,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.3187,
@@ -12399,7 +12399,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.798,
@@ -12786,7 +12786,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.4832,
@@ -13117,7 +13117,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.6817,
@@ -13900,7 +13900,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.069,
@@ -14139,7 +14139,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.5803,
@@ -14618,7 +14618,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.8729,
@@ -15241,7 +15241,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.0415,
@@ -15360,7 +15360,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.0302,
@@ -15527,7 +15527,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.9737,
@@ -15658,7 +15658,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.0101,
@@ -15709,7 +15709,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.0061,
@@ -15760,7 +15760,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.4182,
@@ -15963,7 +15963,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.062,
@@ -16262,7 +16262,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.4739,
@@ -16317,7 +16317,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.4009,
@@ -16476,7 +16476,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     32.81,
@@ -16879,7 +16879,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.2523,
@@ -16962,7 +16962,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     32.974,
@@ -17253,7 +17253,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     32.9183,
@@ -17404,7 +17404,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     41.3275,
@@ -17735,7 +17735,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     41.1617,
@@ -17894,7 +17894,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.8559,
@@ -18089,7 +18089,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     40.1864,
@@ -18356,7 +18356,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.1038,
@@ -18627,7 +18627,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.1485,
@@ -18974,7 +18974,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.3123,
@@ -19165,7 +19165,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.5623,
@@ -19420,7 +19420,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.6708,
@@ -19691,7 +19691,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.8355,
@@ -20006,7 +20006,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.7479,
@@ -20385,7 +20385,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.06,
@@ -20417,7 +20417,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.72,
@@ -20449,7 +20449,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.7,
@@ -20481,7 +20481,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.32,
@@ -20513,7 +20513,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.0,
@@ -20545,7 +20545,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.85,
@@ -20577,7 +20577,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.55,
@@ -20609,7 +20609,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.55,
@@ -20641,7 +20641,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.58,
@@ -20673,7 +20673,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.45,
@@ -20705,7 +20705,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.0,
@@ -20737,7 +20737,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.4,
@@ -20769,7 +20769,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.05,
@@ -20801,7 +20801,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     39.0,
@@ -20833,7 +20833,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.335,
@@ -20865,7 +20865,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.05,
@@ -20897,7 +20897,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.23,
@@ -20929,7 +20929,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.25,
@@ -20961,7 +20961,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.22,
@@ -20993,7 +20993,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.3,
@@ -21025,7 +21025,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.95,
@@ -21057,7 +21057,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.55,
@@ -21089,7 +21089,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.15,
@@ -21121,7 +21121,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.15,
@@ -21153,7 +21153,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.05,
@@ -21185,7 +21185,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.55,
@@ -21217,7 +21217,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.28,
@@ -21249,7 +21249,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.67,
@@ -21281,7 +21281,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.6,
@@ -21313,7 +21313,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.43,
@@ -21345,7 +21345,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.3,
@@ -21377,7 +21377,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.0,
@@ -21409,7 +21409,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.55,
@@ -21441,7 +21441,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.55,
@@ -21473,7 +21473,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     33.9,
@@ -21567,7 +21567,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.08,
@@ -21629,7 +21629,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     38.05,

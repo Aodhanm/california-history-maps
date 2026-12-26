@@ -45,7 +45,7 @@
    "date": {
     "iso": null,
     "display": "founded 1776",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     37.797459,
@@ -241,7 +241,7 @@
    "date": {
     "iso": null,
     "display": "blessed Dec 1794",
-    "confidence": "exact"
+    "confidence": "month"
    },
    "coords": [
     37.8107,
@@ -254,12 +254,12 @@
    "series": [
     [
      "1792 Sep",
-     "a cannon bursts at the saint's-day salute: 'reventó un cañón… se hizo diez pedazos', fragments thrown 145 varas to the church",
+     "a cannon bursts at the saint's-day salute: in Savage's reported speech (not the document's words), a cannon burst into ten pieces, fragments thrown 125 varas to the church",
      "C-A 55 Doc 136"
     ],
     [
      "1792 Oct",
-     "Sal to Arrillaga: the presidio has one cannon, and it 'burst many years ago'; Quadra promises 4–5 guns and allows 10–12 belong on the cantil blanco; 'quieren los ingleses la boca de este puerto por línea divisoria'. ⚠ Whether this names the September gun or an earlier one is unresolved: the two reports may describe different bursts; one leaf read settles it",
+     "Sal to Arrillaga, in Savage's third-person report of the letter: the presidio had only one cannon, and that one burst many years before; Quadra promises 4–5 guns and allows 10–12 belong on the cantil blanco. Only the closing passage stands in Savage's quotation marks: 'Segun sus espresiones, quieren los ingleses la boca de este puerto por línea divisoria: salió cierto que dos fragatas de aquella Nacion estuvieron en la Bodega'. A gun burst many years before October 1792 is not the one that burst at the September 1792 fiesta (C-A 55 Doc 136)",
      "C-A 54 Doc 279"
     ],
     [
@@ -361,7 +361,7 @@
    "date": {
     "iso": null,
     "display": "1797",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     37.8065,
@@ -406,7 +406,7 @@
    "date": {
     "iso": null,
     "display": "founded 1770",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     36.595556,
@@ -632,7 +632,7 @@
    "date": {
     "iso": null,
     "display": "founded 1782",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     34.4221,
@@ -727,7 +727,7 @@
     ],
     [
      "1799 Jan",
-     "57 plazas (Borica's Estado)",
+     "59 plazas (Borica's Estado, read at the leaf: the block of 61 less 2 officers; the catalogue's 57 is wrong)",
      "C-A 10 Doc 233"
     ],
     [
@@ -881,7 +881,7 @@
    "date": {
     "iso": null,
     "display": "founded 1769",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     32.758611,
@@ -945,7 +945,7 @@
     ],
     [
      "1799 Jan",
-     "57 plazas (Borica's Estado)",
+     "59 plazas (Borica's Estado, read at the leaf: the block of 61 less 2 officers; the catalogue's 57 is wrong)",
      "C-A 10 Doc 233"
     ],
     [
@@ -1097,7 +1097,7 @@
    "date": {
     "iso": null,
     "display": "battery manned by 1802",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     32.6866,
@@ -1162,7 +1162,7 @@
    "date": {
     "iso": null,
     "display": "founded 1697",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     26.0115,
@@ -1201,7 +1201,7 @@
     ],
     [
      "1794 Dec 1",
-     "52 men (the record's own itemization runs one short, not yet checked at the leaf)",
+     "52 men (read at the leaf: 45 soldados, not the catalogue's 44, so the itemization closes on 52)",
      "C-A 16 Doc 19"
     ],
     [
@@ -1293,7 +1293,7 @@
    "date": {
     "iso": null,
     "display": "founded 1812, sold 1841",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     38.5144,
@@ -1353,7 +1353,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.2805,
@@ -1427,7 +1427,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.4378,
@@ -1471,7 +1471,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.6724,
@@ -1530,7 +1530,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.5964,
@@ -1574,7 +1574,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     34.2733,
@@ -1623,7 +1623,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     36.8455,
@@ -1667,7 +1667,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     37.3382,
@@ -1731,7 +1731,7 @@
    "date": {
     "iso": null,
     "display": "",
-    "confidence": "exact"
+    "confidence": "unknown"
    },
    "coords": [
     35.281,
@@ -1923,7 +1923,7 @@
    "date": {
     "iso": null,
     "display": "1785 Jan",
-    "confidence": "exact"
+    "confidence": "month"
    },
    "coords": [
     34.0966,
@@ -1967,7 +1967,7 @@
    "date": {
     "iso": null,
     "display": "1782 Dec",
-    "confidence": "exact"
+    "confidence": "month"
    },
    "coords": [
     34.0537,
@@ -2080,7 +2080,7 @@
    "date": {
     "iso": null,
     "display": "1819 Jul",
-    "confidence": "exact"
+    "confidence": "month"
    },
    "coords": [
     36.635,
@@ -2144,13 +2144,13 @@
    "date": {
     "iso": null,
     "display": "1847 Nov",
-    "confidence": "exact"
+    "confidence": "month"
    },
    "coords": [
     23.81,
     -110.06
    ],
-   "coord_precision": "exact",
+   "coord_precision": "place",
    "type": "mission",
    "layer": "presidios",
    "summary": "The southern comandancia militar in the Mexican-American War: a twenty-man force mustered against the invasion, thanked by the government 'por la defenza brillante', and begging powder and subsistence from Sonora.",

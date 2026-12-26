@@ -1818,12 +1818,12 @@
     [
      "1834 Dec 31",
      "Inventory + avalúo: existencia $18,474; Rancho Nicasio $7,256.50",
-     "C-A 50 Doc 458"
+     "C-A 50 Doc 472"
     ],
     [
-     "1834–35",
-     "343 Indians receive 463 rams, 828 ewes, 97 horses, 343 mares",
-     "C-A 50 Doc 457"
+     "1834 Dec 31",
+     "343 Indians receive 463 rams, 828 ewes, 97 horses, 342 mares",
+     "C-A 50 Doc 471"
     ],
     [
      "1836 Nov",
@@ -1855,13 +1855,13 @@
    "coord_precision": "exact",
    "type": "mission",
    "layer": "missions",
-   "summary": "Secularized under M. G. Vallejo as comisionado (standard account); the Archives of California mission-property record names Vallejo, Salvador Vallejo, and mayordomo Antonio Ortega, and shows the mission's stock drawn down for the frontier colony and recruitment in 1835. Its final disposition does not appear in the Archives of California volumes surveyed.",
+   "summary": "Secularized under M. G. Vallejo as comisionado (standard account); in August 1835 the Solano friar complained that Vallejo, Salvador Vallejo and the mayordomo Antonio Ortega had barred his passage and denied him a cow for food (C-A 53 Doc 150). Its final disposition does not appear in the Archives of California volumes surveyed.",
    "result": "",
    "quote": null,
    "sources": [
     {
-     "citation": "St. Pap., Missions & Colonization (C-A 53) Doc 140.",
-     "ca_record": "ca53-d140",
+     "citation": "St. Pap., Missions & Colonization (C-A 53) Doc 150.",
+     "ca_record": "ca53-d150",
      "ia_leaf_url": null
     },
     {
@@ -1877,14 +1877,9 @@
    "notes": "Excluded (with San Rafael) from the Diputación's c. 1828–30 pueblo plan as too new.",
    "series": [
     [
-     "1834–35",
-     "M. G. Vallejo comisionado; Salvador Vallejo & mayordomo Antonio Ortega in the property record",
-     "C-A 53 Doc 140"
-    ],
-    [
-     "1835",
-     "Vallejo 'ocupado en recluta, ración de la Misión y matanzas'",
-     "C-A 29 Doc 30"
+     "1835 Aug 2",
+     "The friar's complaint against M. G. Vallejo, Salvador Vallejo & mayordomo Antonio Ortega",
+     "C-A 53 Doc 150"
     ]
    ],
    "series_label": "Secularization record",

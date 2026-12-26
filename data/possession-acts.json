@@ -14,7 +14,7 @@
  "zoom": 3,
  "symbol_min_zoom": 6,
  "cite_key": "possession-acts",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "layers": [
   {
    "id": "spain",
@@ -103,7 +103,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": true,
-   "summary": "Per Oviedo (who read and later held Valderrábano's original testimonio): at vespers, as the tide rose, Balboa took in hand a banner/pendón real painted with the Virgin and Child above the royal arms of Castile and León, and with naked sword and shield waded knee-deep into the salt water, pacing about and proclaiming: «Vivan los muy altos é muy poderosos Reyes don Fernando é doña Johana... en cuyo nombre é por la corona real de Castilla tomo é aprehendo la possesion real é corporal é actualmente destas mares é tierras é costas é puertos é islas australes, con todos sus anexos é reynos é provinçias que les pertenesçen...», offering to defend it against any prince 'chripstiano ó infiel'; 'é assi hiço sus autos de possesion... y como no ovo ni paresçió contradiçion alguna, lo pidió por testimonio.' On 25 Sept, on the summit, the party knelt, sang the Te Deum, erected a tall wooden cross, named the gulf San Miguel, and Valderrábano recorded the 67 names. In October Balboa repeated the autos around the gulf ('añadiendo possesion á possesion é auto á auto'), designated the islet of San Simón as coto y padrón, the marker standing opposite the Pearl Island (Isla Rica), which he named but never landed on, again with named witnesses (Bartolomé Hurtado, Francisco Pizarro, Martín de los Reyes piloto, Esteban Barrantes, Martín Ruiz, Fernando Hidalgo, Andrés de Vera presbítero) before Valderrábano",
+   "summary": "Per Oviedo (who read and later held Valderrábano's original testimonio): at vespers, as the tide rose, Balboa took in hand a banner/pendón real painted with the Virgin and Child above the royal arms of Castile and León, and with naked sword and shield waded knee-deep into the salt water, pacing about and proclaiming: «Vivan los muy altos é muy poderosos Reyes don Fernando é doña Johana... en cuyo nombre é por la corona real de Castilla tomo é aprehendo la possesion real é corporal é actualmente destas mares é tierras é costas é puertos é islas australes, con todos sus anexos é reynos é provinçias que les pertenesçen...», offering to defend it against any prince 'chripstiano ó infiel'; 'é assi hiço sus autos de possesion... y como no ovo ni paresçió contradiçion alguna, lo pidió por testimonio.' On 25 Sept, on the summit, the party knelt, sang the Te Deum, erected a tall wooden cross, named the gulf San Miguel, and Valderrábano recorded the 67 names. In October Balboa repeated the autos around the gulf ('añadiendo possesion á possesion é auto á auto'), designated the islet of San Simón as coto y padrón, the marker standing opposite the Pearl Island (Isla Rica), which he named but never landed on, again with named witnesses (Bartolomé Hurtado, Francisco Pizarro, Martín de los Reyes piloto, Esteban Barrantes, Martín Ruiz, Fernando Hidalgo, Andrés de Vera presbítero) before Valderrábano.",
    "result": "sovereign-act",
    "quotes": [
     {
@@ -189,7 +189,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Gaspar de Morales, sent by Pedrarias with Francisco Pizarro, took repeated notarized possession of the Pearl Islands; autos before the escribano, testimonios drawn; in the name of the Crown and of Pedrarias: an explicit counter-claim to Balboa's act of 1513. Oviedo mentions no cross or standard; the instrument was the notary's record itself",
+   "summary": "Gaspar de Morales, sent by Pedrarias with Francisco Pizarro, took repeated notarized possession of the Pearl Islands; autos before the escribano, testimonios drawn; in the name of the Crown and of Pedrarias: an explicit counter-claim to Balboa's act of 1513. Oviedo mentions no cross or standard; the instrument was the notary's record itself.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -239,7 +239,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Grijalva's San Lázaro expedition anchored on Christmas Day 1533; the captain took possession in person the following afternoon on Isla Santo Tomás (Socorro); a cross planted with a parchment escrito recording the arrival. No notary is named: the record is the expedition derrotero, preserved in a Muñoz copy. The act covered Santo Tomás alone; the northern islets were merely named Los Inocentes",
+   "summary": "Grijalva's San Lázaro expedition anchored on Christmas Day 1533; the captain took possession in person the following afternoon on Isla Santo Tomás (Socorro); a cross planted with a parchment escrito recording the arrival. No notary is named: the record is the expedition derrotero, preserved in a Muñoz copy. The act covered Santo Tomás alone; the northern islets were merely named Los Inocentes.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -301,7 +301,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": true,
-   "summary": "Per the acta (full text read): about midday 3 May 1535 Cortés landed 'con gente é caballos' on the beach, declared before the escribano that in the King's name and by virtue of his 1529 capitulación he took 'la tenencia é posesión de la dicha tierra, nuevamente descobierta... é de todas las demás que desde ella se comunican'; named the port 'el puerto é baya de Santa Cruz'; walked over the land from one part to another, threw sand about, struck certain trees with his sword, ordered the company to hold him as His Majesty's Governor, 'é hizo otros abtos de posesión', all 'pacíficamente, sin contradicion', and demanded testimonio, which Martín de Castro gave under his sign",
+   "summary": "Per the acta (full text read): about midday 3 May 1535 Cortés landed 'con gente é caballos' on the beach, declared before the escribano that in the King's name and by virtue of his 1529 capitulación he took 'la tenencia é posesión de la dicha tierra, nuevamente descobierta... é de todas las demás que desde ella se comunican'; named the port 'el puerto é baya de Santa Cruz'; walked over the land from one part to another, threw sand about, struck certain trees with his sword, ordered the company to hold him as His Majesty's Governor, 'é hizo otros abtos de posesión', all 'pacíficamente, sin contradicion', and demanded testimonio, which Martín de Castro gave under his sign.",
    "result": "sovereign-act",
    "quotes": [
     {
@@ -456,7 +456,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": true,
-   "summary": "Formal possession for the Marqués del Valle in the Emperor's name 'actually and in reality; placing his hand upon his sword, saying that if any person disputed it he was ready to defend it, cutting trees with his sword, pulling up grass, moving stones from one place to another... and taking water from the sea and throwing it upon the land'. Ulloa's narrative adds he landed on a sand-bar to take the possession. First European possession at the mouth of the Colorado; from this voyage the gulf was called Mar Bermejo",
+   "summary": "Formal possession for the Marqués del Valle in the Emperor's name 'actually and in reality; placing his hand upon his sword, saying that if any person disputed it he was ready to defend it, cutting trees with his sword, pulling up grass, moving stones from one place to another... and taking water from the sea and throwing it upon the land'. Ulloa's narrative adds he landed on a sand-bar to take the possession. First European possession at the mouth of the Colorado; from this voyage the gulf was called Mar Bermejo.",
    "result": "sovereign-act",
    "quotes": [
     {
@@ -662,7 +662,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Same notarial formula: hand on sword, offer to defend, cutting trees, moving stones, throwing sea-water on the land. Preciado's narrative does not describe the taking of possession but the chapter heading in Ramusio states it",
+   "summary": "Same notarial formula: hand on sword, offer to defend, cutting trees, moving stones, throwing sea-water on the land. Preciado's narrative does not describe the taking of possession but the chapter heading in Ramusio states it.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -712,7 +712,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": true,
-   "summary": "Per the relación: 'The following Tuesday Captain Juan Rodriguez Cabrillo went ashore and took possession in the name of His Majesty and the most illustrious Don Antonio de Mendoza, naming it Puerto de la Posesion.' Wagner (1929, 419, Appendix III n. 7) notes that 'There was a regular established form to be used in taking possession', citing the Ulloa actas as the model; Mendoza's standing instructions required possession-taking",
+   "summary": "Per the relación: 'The following Tuesday Captain Juan Rodriguez Cabrillo went ashore and took possession in the name of His Majesty and the most illustrious Don Antonio de Mendoza, naming it Puerto de la Posesion.' Wagner (1929, 419, Appendix III n. 7) notes that 'There was a regular established form to be used in taking possession', citing the Ulloa actas as the model; Mendoza's standing instructions required possession-taking.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -1119,7 +1119,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Per the Declaración/derrotero: 'Y el dicho día que saltó el dicho capitán con la dicha jente en tierra pidió a todos le fuesen testigos como en nombre del Rey nuestro señor tomaua posesión de la tierra e puerto, al qual le pusso por nombre la baya de San Francisco que la bautizó el Reverendo Padre fray Francisco de la Conçepçión de la horden de Sant Francisco de los Descalços que uiene en la dicha nao' (AGI, México, 23, N.50\\3, ff. 6-7, quoted in Piedade 2006); the company then marched with the banner to the Indian village. No separate acta instrument is known - the possession is recorded within the voyage records",
+   "summary": "Per the Declaración/derrotero: 'Y el dicho día que saltó el dicho capitán con la dicha jente en tierra pidió a todos le fuesen testigos como en nombre del Rey nuestro señor tomaua posesión de la tierra e puerto, al qual le pusso por nombre la baya de San Francisco que la bautizó el Reverendo Padre fray Francisco de la Conçepçión de la horden de Sant Francisco de los Descalços que uiene en la dicha nao' (AGI, México, 23, N.50\\3, ff. 6-7, quoted in Piedade 2006); the company then marched with the banner to the Indian village. No separate acta instrument is known - the possession is recorded within the voyage records.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -1211,7 +1211,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Per Vizcaíno's own relación (quoted verbatim in Mathes): a tent town with streets and plaza was laid out; the next day, before ~200 Indians, 'con la solemnidad que se requería hincado el estandarte Real en tierra tomé possessión de ella en el nombre de Su Magestad y púsele por nombre a la Villa San Phillipe, al Puerto San Sebastián y el Reyno Nueba Andaluzía.' At the possession the friars said mass at an altar ashore, carrying the image of Nuestra Señora in procession from the beach; an Indian principal with ~800 followers knelt before the image. Large crosses were left standing when the expedition departed",
+   "summary": "Per Vizcaíno's own relación (quoted verbatim in Mathes): a tent town with streets and plaza was laid out; the next day, before ~200 Indians, 'con la solemnidad que se requería hincado el estandarte Real en tierra tomé possessión de ella en el nombre de Su Magestad y púsele por nombre a la Villa San Phillipe, al Puerto San Sebastián y el Reyno Nueba Andaluzía.' At the possession the friars said mass at an altar ashore, carrying the image of Nuestra Señora in procession from the beach; an Indian principal with ~800 followers knelt before the image. Large crosses were left standing when the expedition departed.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -1433,7 +1433,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "A hut was built ashore and mass was said 'in celebration of the feast of Señor San Diego', after which the general held a council on refitting; the bay (Cabrillo's San Miguel) was renamed San Diego. The official diary records no act of possession, no standard, no notarial instrument; a mass and a naming only",
+   "summary": "A hut was built ashore and mass was said 'in celebration of the feast of Señor San Diego', after which the general held a council on refitting; the bay (Cabrillo's San Miguel) was renamed San Diego. The official diary records no act of possession, no standard, no notarial instrument; a mass and a naming only.",
    "result": "naming-only",
    "facts": [
     [
@@ -1519,7 +1519,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Diary (AGI México 372): hut made by 'a great oak near the shore', mass said, the port found 'the best port that could be desired'; port named Monterey for the viceroy. Ascensión (Ayer MS 1038, trans. Wagner pp. 242-245): a large tent-church set up 'under the shade of a very large live-oak', Mass of the Holy Ghost sung, then the junta that sent the Santo Tomás home with the sick and the reports/charts. No possession formula, standard, cross-raising as claim, or escritura appears in the diary, the Libro Diario, Vizcaíno's letter of 28 Dec 1602 written at Monterey, or either Ascensión account",
+   "summary": "Diary (AGI México 372): hut made by 'a great oak near the shore', mass said, the port found 'the best port that could be desired'; port named Monterey for the viceroy. Ascensión (Ayer MS 1038, trans. Wagner pp. 242-245): a large tent-church set up 'under the shade of a very large live-oak', Mass of the Holy Ghost sung, then the junta that sent the Santo Tomás home with the sick and the reports/charts. No possession formula, standard, cross-raising as claim, or escritura appears in the diary, the Libro Diario, Vizcaíno's letter of 28 Dec 1602 written at Monterey, or either Ascensión account.",
    "result": "naming-only",
    "facts": [
     [
@@ -1623,7 +1623,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Oñate's overland party reached the head of the Gulf and took possession at the river mouth he named the Port of the Conversion of San Pablo (25 Jan 1605, the feast of the Conversion). The record is Zárate Salmerón's Relaciones (1626), a compilation from expedition reports; no escribano is named, so the ceremony's detail is limited to the quoted statement",
+   "summary": "Oñate's overland party reached the head of the Gulf and took possession at the river mouth he named the Port of the Conversion of San Pablo (25 Jan 1605, the feast of the Conversion). The record is Zárate Salmerón's Relaciones (1626), a compilation from expedition reports; no escribano is named, so the ceremony's detail is limited to the quoted statement.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -1733,7 +1733,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "After La Paz failed, Atondo landed in October 1683 at a bay far to the north of it, in twenty-six and a half degrees, which he named San Bruno for the saint of the day, and took formal possession again in the king's name 'con las acostumbradas ceremonias.' Venegas, recording the act, called it one repeated many times with more pomp than fruit. San Bruno was the last place formally claimed in the peninsula before Loreto in 1697",
+   "summary": "After La Paz failed, Atondo landed in October 1683 at a bay far to the north of it, in twenty-six and a half degrees, which he named San Bruno for the saint of the day, and took formal possession again in the king's name 'con las acostumbradas ceremonias.' Venegas, recording the act, called it one repeated many times with more pomp than fruit. San Bruno was the last place formally claimed in the peninsula before Loreto in 1697.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -1846,7 +1846,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "On Pentecost Sunday, 14 May 1769, at the frontier station of San Fernando de Velicata, Portola took solemn possession of the country in the name of the Spanish king while Serra blessed the chapel and the cross and founded the mission the same morning, naming Fray Miguel de la Campa its missionary. It is the one act on the overland route where a sovereign possession and a mission founding were performed together",
+   "summary": "On Pentecost Sunday, 14 May 1769, at the frontier station of San Fernando de Velicata, Portola took solemn possession of the country in the name of the Spanish king while Serra blessed the chapel and the cross and founded the mission the same morning, naming Fray Miguel de la Campa its missionary. It is the one act on the overland route where a sovereign possession and a mission founding were performed together.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -1906,7 +1906,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": true,
-   "summary": "Enramada built and cross made ready beside the oak where Vizcaíno's Carmelites said mass in 1602; bells hung and rung; Veni Creator Spiritus; water blessed, cross planted, blessed and venerated; beach and fields sprinkled against 'infernal enemies'; sung mass by Serra before the image of Our Lady given by Abp. Lorenzana; sermon; Salve; Te Deum. Then Portolá took formal civil possession in the name of Carlos III: royal standard raised and saluted, grass pulled, stones thrown, 'performing all the acts of possession', everything recorded in the written instrument ('se solemnizó la Posesión el día 3 de Junio con Instrumento auténtico que extendió el Comandante en Gefe D. Gaspar de Portolá, y certificaron los demás Oficiales de ambas Expediciones, asegurando todos ser aquel el mismo Puerto de Monterrey'; with the identical landmarks of Vizcaíno's relations and Cabrera Bueno's derrotero). Cannon of the San Antonio and musketry throughout; officers and friars then dined on the beach. Mission San Carlos founded the same day by Serra",
+   "summary": "Enramada built and cross made ready beside the oak where Vizcaíno's Carmelites said mass in 1602; bells hung and rung; Veni Creator Spiritus; water blessed, cross planted, blessed and venerated; beach and fields sprinkled against 'infernal enemies'; sung mass by Serra before the image of Our Lady given by Abp. Lorenzana; sermon; Salve; Te Deum. Then Portolá took formal civil possession in the name of Carlos III: royal standard raised and saluted, grass pulled, stones thrown, 'performing all the acts of possession', everything recorded in the written instrument ('se solemnizó la Posesión el día 3 de Junio con Instrumento auténtico que extendió el Comandante en Gefe D. Gaspar de Portolá, y certificaron los demás Oficiales de ambas Expediciones, asegurando todos ser aquel el mismo Puerto de Monterrey'; with the identical landmarks of Vizcaíno's relations and Cabrera Bueno's derrotero). Cannon of the San Antonio and musketry throughout; officers and friars then dined on the beach. Mission San Carlos founded the same day by Serra.",
    "result": "sovereign-act",
    "quotes": [
     {
@@ -2117,7 +2117,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Sierra (eyewitness, in the launch): 'the Commandant, I, the pilot and the surgeon and twenty armed men went in the launch to take possession of the land, which was done without opposition but with the greatest possible haste and without mass being said, because the weather and the position of the Frigate did not admit of any delay' (CHSQ 9:3, 227). Cross erected (Bancroft NWC I, 160-61). Same morning, a few miles south, the Sonora's seven-man watering party (led by Pedro Santa Ana per Mourelle) was killed by Quinault warriors at the river mouth (Wagner, 1933 field identification: Moclips River); Bodega named the point Punta de los Martires. The planned simultaneous possession from the Sonora was thereby aborted",
+   "summary": "Sierra (eyewitness, in the launch): 'the Commandant, I, the pilot and the surgeon and twenty armed men went in the launch to take possession of the land, which was done without opposition but with the greatest possible haste and without mass being said, because the weather and the position of the Frigate did not admit of any delay' (CHSQ 9:3, 227). Cross erected (Bancroft NWC I, 160-61). Same morning, a few miles south, the Sonora's seven-man watering party (led by Pedro Santa Ana per Mourelle) was killed by Quinault warriors at the river mouth (Wagner, 1933 field identification: Moclips River); Bodega named the point Punta de los Martires. The planned simultaneous possession from the Sonora was thereby aborted.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -2216,7 +2216,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Mourelle (Barrington trans., 504): 'having posted ourselves in the safest place we could fix upon, we planted the cross with all proper devotion, cutting another on a rock, and displaying the Spanish colours, agreeable to our instructions on that head. When we had thus taken possession of the country...'. No Mass possible (no priest). The local Tlingit afterwards removed the planted cross and set it up in front of their house, making open-armed signs",
+   "summary": "Mourelle (Barrington trans., 504): 'having posted ourselves in the safest place we could fix upon, we planted the cross with all proper devotion, cutting another on a rock, and displaying the Spanish colours, agreeable to our instructions on that head. When we had thus taken possession of the country...'. No Mass possible (no priest). The local Tlingit afterwards removed the planted cross and set it up in front of their house, making open-armed signs.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -2316,7 +2316,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": true,
-   "summary": "Mourelle landed 'with the same precautions as at Los Remedios', took possession in the king's name and raised a cross (Wagner I, 177: 'He sent Mourelle ashore, who took possession and raised a cross, naming it Entrada de Bucareli'); no Indians seen, though a hut and paths proved habitation; wood and water taken on a second landing",
+   "summary": "Mourelle landed 'with the same precautions as at Los Remedios', took possession in the king's name and raised a cross (Wagner I, 177: 'He sent Mourelle ashore, who took possession and raised a cross, naming it Entrada de Bucareli'); no Indians seen, though a hut and paths proved habitation; wood and water taken on a second landing.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -2403,7 +2403,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Bodega and Mourelle anchored one night; the longboat was smashed at the entrance and no act of possession is recorded in any eyewitness text. In April 1793 the viceregal office nonetheless grounded Spain's claim in this visit. Bodega 'anchored in the port of his name in 38° 18' close to San Francisco and took possession of it.' Mapped as a claim, not an act",
+   "summary": "Bodega and Mourelle anchored one night; the longboat was smashed at the entrance and no act of possession is recorded in any eyewitness text. In April 1793 the viceregal office nonetheless grounded Spain's claim in this visit. Bodega 'anchored in the port of his name in 38° 18' close to San Francisco and took possession of it.' Mapped as a claim, not an act.",
    "result": "claim-only",
    "facts": [
     [
@@ -2452,7 +2452,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Holy Cross blessed, venerated and raised; solemn sung mass by Palóu; 'the gentlemen performed the ceremony of taking formal possession' in the name of the sovereign (Palóu); procession into the chapel singing the Te Deum; peals of bells, salvos of cannon from the San Carlos and the shore, and musketry (which frightened the Yelamu away for days); banquet given by Moraga. Site = the square laid out 92 varas on a side per Cañizares's plan",
+   "summary": "Holy Cross blessed, venerated and raised; solemn sung mass by Palóu; 'the gentlemen performed the ceremony of taking formal possession' in the name of the sovereign (Palóu); procession into the chapel singing the Te Deum; peals of bells, salvos of cannon from the San Carlos and the shore, and musketry (which frightened the Yelamu away for days); banquet given by Moraga. Site = the square laid out 92 varas on a side per Cañizares's plan.",
    "result": "founding-rite",
    "facts": [
     [
@@ -2644,7 +2644,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Officers and chaplains went ashore in procession, raised a large cross, cannon and musket salutes, Te Deum sung, litany and prayers (Tovell, 94-95). Riobo (eyewitness): 'we arrived at a large harbor... We called it St. James the Apostle because at that time we were celebrating the novena of the Saint... Here we took possession of this harbor in the name of the King. It is situated in 60 degrees 13 minutes north latitude' (CHR 4:2, 227-28). Plan of the port made by pilot Jose Camacho",
+   "summary": "Officers and chaplains went ashore in procession, raised a large cross, cannon and musket salutes, Te Deum sung, litany and prayers (Tovell, 94-95). Riobo (eyewitness): 'we arrived at a large harbor... We called it St. James the Apostle because at that time we were celebrating the novena of the Saint... Here we took possession of this harbor in the name of the King. It is situated in 60 degrees 13 minutes north latitude' (CHR 4:2, 227-28). Plan of the port made by pilot Jose Camacho.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -2732,7 +2732,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "'We took possession for the second time in the name of the king in a bay not far from there and gave it the name of Our Lady de Regla' (Riobo, CHR 4:2, 229). Formal possession with the usual forms; largest island named Isla de la Regla per Bancroft; chart legend read by Bancroft: 'haviendose tomado segda posesion en la Ysla de San Antonio [sic]', cross marked at the NW point of San Aniceto; position 59 deg 8 min N, 49 deg 11 min W of San Blas",
+   "summary": "'We took possession for the second time in the name of the king in a bay not far from there and gave it the name of Our Lady de Regla' (Riobo, CHR 4:2, 229). Formal possession with the usual forms; largest island named Isla de la Regla per Bancroft; chart legend read by Bancroft: 'haviendose tomado segda posesion en la Ysla de San Antonio [sic]', cross marked at the NW point of San Aniceto; position 59 deg 8 min N, 49 deg 11 min W of San Blas.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -2807,7 +2807,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": false,
-   "summary": "Timber cut for a large cross, a hut-chapel and altar table; Serra blessed the ground and the Holy Cross, which was raised and venerated; first mass attended by governor, officers and troops; sermon; per Palóu the ceremony concluded 'by the formal act of taking possession of the site, without the slightest opposition on the part of the natives'; Bancroft (from Neve's and Serra's letters) records mass and a chanted alabado on 21 April. A secondary account (California Military Museum, uncited detail) adds flag-raising and the grass-pulling ritual. Mission Santa Barbara was not founded until 4/16 Dec 1786; only the presidio in 1782",
+   "summary": "Timber cut for a large cross, a hut-chapel and altar table; Serra blessed the ground and the Holy Cross, which was raised and venerated; first mass attended by governor, officers and troops; sermon; per Palóu the ceremony concluded 'by the formal act of taking possession of the site, without the slightest opposition on the part of the natives'; Bancroft (from Neve's and Serra's letters) records mass and a chanted alabado on 21 April. A secondary account (California Military Museum, uncited detail) adds flag-raising and the grass-pulling ritual. Mission Santa Barbara was not founded until 4/16 Dec 1786; only the presidio in 1782.",
    "result": "founding-rite",
    "facts": [
     [
@@ -2875,7 +2875,7 @@
    "layer": "russia",
    "symbol": "eagle",
    "symbol_major": true,
-   "summary": "Settlement founded at Three Saints Bay. Russian possession asserted by occupation; no discrete marker or possession ceremony at Kodiak is described in the sources read. The plates-and-crests instrument begins with the 1788 voyage and the 1790 Kokh instruction",
+   "summary": "Settlement founded at Three Saints Bay. Russian possession asserted by occupation; no discrete marker or possession ceremony at Kodiak is described in the sources read. The plates-and-crests instrument begins with the 1788 voyage and the 1790 Kokh instruction.",
    "result": "founding-rite",
    "facts": [
     [
@@ -2979,7 +2979,7 @@
    "id": "1788-izmailov-bocharov-imperial-crests-at-yakuta",
    "name": "Izmailov/Bocharov imperial crests at Yakutat.",
    "date": {
-    "iso": "1788",
+    "iso": "1788-06",
     "display": "June 1788 (Yakutat reached 11 June; crests/plates placed before the late-June departure)",
     "confidence": "month"
    },
@@ -3246,7 +3246,7 @@
    "layer": "spain",
    "symbol": "cross",
    "symbol_major": true,
-   "summary": "Full formulary: adoration of the cross, Te Deum, proclamation in the name of Carlos III invoking the 1774 discovery and Alexander VI's bull of 4 May 1493; sword gestures (cutting trees/branches, moving stones) 'without opposition'; procession with cross, Litany, cross planted with cairn of stones; port named Santa Cruz; High Mass (first in the land) and sermon; second cross cut and carved I.N.R.I. / Carolus tertius, Rex Hispaniorum; notarized instrument signed by all",
+   "summary": "Full formulary: adoration of the cross, Te Deum, proclamation in the name of Carlos III invoking the 1774 discovery and Alexander VI's bull of 4 May 1493; sword gestures (cutting trees/branches, moving stones) 'without opposition'; procession with cross, Litany, cross planted with cairn of stones; port named Santa Cruz; High Mass (first in the land) and sermon; second cross cut and carved I.N.R.I. / Carolus tertius, Rex Hispaniorum; notarized instrument signed by all.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -3954,7 +3954,7 @@
    "layer": "england",
    "symbol": "crown",
    "symbol_major": true,
-   "summary": "On 4 June 1792, George III's birthday, the crews were served a double allowance of grog to drink the king's health and Vancouver went ashore about one o'clock with Broughton and his officers, 'pursuing the usual formalities' and under a royal salute from the vessels. He took possession of the coast from New Albion in latitude 39 degrees 20 minutes north to the entrance of the supposed strait of Juan de Fuca, naming the interior sea the Gulf of Georgia and the continent binding it New Georgia. The branch of Admiralty Inlet where it was done he named Possession Sound. The ceremony came two years after the Nootka Convention was supposed to have closed the age of such acts",
+   "summary": "On 4 June 1792, George III's birthday, the crews were served a double allowance of grog to drink the king's health and Vancouver went ashore about one o'clock with Broughton and his officers, 'pursuing the usual formalities' and under a royal salute from the vessels. He took possession of the coast from New Albion in latitude 39 degrees 20 minutes north to the entrance of the supposed strait of Juan de Fuca, naming the interior sea the Gulf of Georgia and the continent binding it New Georgia. The branch of Admiralty Inlet where it was done he named Possession Sound. The ceremony came two years after the Nootka Convention was supposed to have closed the age of such acts.",
    "result": "sovereign-act",
    "facts": [
     [
@@ -4054,7 +4054,7 @@
    "layer": "russia",
    "symbol": "eagle",
    "symbol_major": true,
-   "summary": "Numbered iron plate No. 1000 with a brass cross, together with a coat of arms bearing the double-headed eagle, buried at a point recorded as being in the northern arm of San Francisco, where the fort and mission of the Spaniards were built, that is inside San Pablo Bay. The marker was concealed rather than proclaimed: possession performed where no rival could witness it. The spot has never been found",
+   "summary": "Numbered iron plate No. 1000 with a brass cross, together with a coat of arms bearing the double-headed eagle, buried at a point recorded as being in the northern arm of San Francisco, where the fort and mission of the Spaniards were built, that is inside San Pablo Bay. The marker was concealed rather than proclaimed: possession performed where no rival could witness it. The spot has never been found.",
    "result": "concealed-act",
    "facts": [
     [
@@ -4104,7 +4104,7 @@
    "layer": "russia",
    "symbol": "eagle",
    "symbol_major": false,
-   "summary": "Fort raised and formally dedicated with a prayer service (Bancroft: \"formally dedicated\"); the specific flag-raising detail is not anchored in the sources read. Possession by settlement; the thing Spain could not execute at Bodega in 1793",
+   "summary": "Fort raised and formally dedicated with a prayer service (Bancroft: \"formally dedicated\"); the specific flag-raising detail is not anchored in the sources read. Possession by settlement; the thing Spain could not execute at Bodega in 1793.",
    "result": "founding-rite",
    "facts": [
     [
@@ -4246,7 +4246,7 @@
    "layer": "usa",
    "symbol": "flagus",
    "symbol_major": false,
-   "summary": "Jones, misreading war rumors, demanded Monterey’s surrender on 19 Oct 1842; the US flag went up at noon on the 20th (Capt. Armstrong’s demand; Cmdr. Stribling’s landing force) and was hauled down late on the 21st with apologies; a full possession ceremony performed and undone in thirty hours",
+   "summary": "Jones, misreading war rumors, demanded Monterey’s surrender on 19 Oct 1842; the US flag went up at noon on the 20th (Capt. Armstrong’s demand; Cmdr. Stribling’s landing force) and was hauled down late on the 21st with apologies; a full possession ceremony performed and undone in thirty hours.",
    "result": "sovereign-act",
    "facts": [
     [

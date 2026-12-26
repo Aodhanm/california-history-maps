@@ -13,7 +13,7 @@
  ],
  "zoom": 7,
  "cite_key": "lumberports",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "hover_labels": true,
  "layers": [
   {
@@ -274,10 +274,10 @@
      "ia_leaf_url": null
     }
    ],
-   "notes": "Exceptionally well documented (2022-23 NR nomination with newspaper-level citations). Discrepancies flagged: incline length 1,900 vs 2,000 ft; 3 vs 4 rails at incline midpoint; railway gauge (standard vs narrow) unresolved; MPDF gives McCornack sale as 1893 but the fuller NR nomination documents Nov 1889 sale to Weller & Stewart. Davidson 1889 says wharf built 1885, NR gives open-for-business 4 July 1885. Coordinate source: GNIS 221267 (Cluster Cone Rocks); Bear Harbor Landing NRHP nomination; Davidson 1889 Coast Pilot p.299-300",
+   "notes": "Exceptionally well documented (2022-23 NR nomination with newspaper-level citations). Discrepancies flagged: incline length 1,900 vs 2,000 ft; 3 vs 4 rails at incline midpoint; railway gauge (standard vs narrow) unresolved; MPDF gives McCornack sale as 1893 but the fuller NR nomination documents Nov 1889 sale to Weller & Stewart. Davidson 1889 says wharf built 1885, NR gives open-for-business 4 July 1885. Coordinate source: GNIS 221267 (Cluster Cone Rocks); Bear Harbor Landing NRHP nomination; Davidson 1889 Coast Pilot p.299-300.",
    "photo": {
     "url": "../assets/photos/lumber-ports/bear-harbor-landing.jpg",
-    "credit": "Palmquist Collection, Cal Poly Humboldt University Library ('[Two Ships near Dock]') — location identification tentative per catalog · undated, ca. 1890s-1900s",
+    "credit": "Palmquist Collection, Cal Poly Humboldt University Library ('[Two Ships near Dock]'); location identification tentative per catalog · undated, ca. 1890s-1900s",
     "alt": "Bear Harbor Landing"
    },
    "symbol": "pier"
@@ -494,7 +494,7 @@
      "url": "https://ohp.parks.ca.gov/pages/1067/files/CA_Sonoma%20and%20Mendocino%20Counties_%20Nor%20Cal%20Doghole%20Ports_MPDF_Draft.pdf"
     }
    ],
-   "notes": "Single-source (MCMRHS) entry; corroborate via Hough's Rockport articles in the Mendocino Beacon (CDNC). Coordinate source: GNIS 224927 Hardy Creek (prim/mouth 39.7107116,-123.8075196); the landing itself placed from the written description",
+   "notes": "Single-source (MCMRHS) entry; corroborate via Hough's Rockport articles in the Mendocino Beacon (CDNC). Coordinate source: GNIS 224927 Hardy Creek (prim/mouth 39.7107116,-123.8075196); the landing itself placed from the written description.",
    "photo": {
     "url": "../assets/photos/lumber-ports/hardy-creek-landing.jpg",
     "credit": "mendorailhistory.org (defunct), 'Ship loading lumber by wire chute at Hardy Creek in Northern Mendocino County', via Wayback Machine · undated, ca. 1900s-1910s",
@@ -738,7 +738,7 @@
    "notes": "School continuity to 1928 shows residual hamlet after the port died. Coordinate source: GNIS 234108 Kibesillah Creek (prim/mouth 39.59155,-123.7825171); GNIS 252713 Kibesillah PP 39.5901611,-123.7777947; Wikipedia Kibesillah, California 39.59028,-123.77778 (agrees)",
    "photo": {
     "url": "../assets/photos/lumber-ports/kibesilah-landing.jpg",
-    "credit": "Kelley House Museum, Mendocino — 'Village of Kibesillah in 1879' ('The Fate of Kibesillah' blog post) · 1879 (Kelley House caption)",
+    "credit": "Kelley House Museum, Mendocino, 'Village of Kibesillah in 1879' ('The Fate of Kibesillah' blog post) · 1879 (Kelley House caption)",
     "alt": "Kibesilah Landing (Ackermann's Landing)"
    },
    "symbol": "pier"
@@ -813,7 +813,7 @@
      "url": "https://ohp.parks.ca.gov/pages/1067/files/CA_Sonoma%20and%20Mendocino%20Counties_%20Nor%20Cal%20Doghole%20Ports_MPDF_Draft.pdf"
     }
    ],
-   "notes": "The 'Mother of Fort Bragg' narrative (mill moved 1885) is consistent across Palmer-era and MCMRHS accounts. Coordinate source: Davidson, Pacific Coast Pilot 1889 (local OCR): 'The station inside the cliff at Newport (Brushy Point) is in latitude 39-34-25, longitude 123-46-34' - period government position; cross-check GNIS 1659222 Newport PP (39.5773839,-123.7747388) 450 m NE",
+   "notes": "The 'Mother of Fort Bragg' narrative (mill moved 1885) is consistent across Palmer-era and MCMRHS accounts. Coordinate source: Davidson, Pacific Coast Pilot 1889 (local OCR): 'The station inside the cliff at Newport (Brushy Point) is in latitude 39-34-25, longitude 123-46-34' - period government position; cross-check GNIS 1659222 Newport PP (39.5773839,-123.7747388) 450 m NE.",
    "photo": {
     "url": "../assets/photos/lumber-ports/newport-landing.jpg",
     "credit": "mendorailhistory.org (defunct), 'The chute at Newport', via Wayback Machine; image captioned 'NEWPORT CHUTE in THE 70s' · 1870s",
@@ -1164,10 +1164,10 @@
     -123.8206
    ],
    "coord_precision": "area",
-   "notes": "Coordinate source: From the written description: Davidson 1889:286 'Bromley Gulch is at the mouth of a small creek one and one-quarter miles north of Caspar Point... chute built (1884) from the south side of the very small cove at the mouth of the creek'; latitude = GNIS 220679 Caspar Point (39.3696157,-123.8255714) + 1.25 mi N; longitude interpolated along the coast between GNIS Caspar Point and GNIS Hare Creek mouth",
+   "notes": "Coordinate source: From the written description: Davidson 1889:286 'Bromley Gulch is at the mouth of a small creek one and one-quarter miles north of Caspar Point... chute built (1884) from the south side of the very small cove at the mouth of the creek'; latitude = GNIS 220679 Caspar Point (39.3696157,-123.8255714) + 1.25 mi N; longitude interpolated along the coast between GNIS Caspar Point and GNIS Hare Creek mouth.",
    "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Jug_Handle_Beach.jpg",
-    "credit": "Jug Handle cove today — the chute built here in 1884 was never used; no period image exists. Photo David Eppstein, CC BY-SA, via Wikimedia Commons · 2013 (modern view)",
+    "credit": "Jug Handle cove today. The chute built here in 1884 was never used; no period image exists. Photo David Eppstein, CC BY-SA, via Wikimedia Commons · 2013 (modern view)",
     "alt": "Bromley Gulch Landing"
    },
    "symbol": "ruin"
@@ -1771,7 +1771,7 @@
    "notes": "The user's separate 'Salmon Creek' = this port. Coordinate source: GNIS 255234 Whitesboro Cove (39.2174008,-123.7727921)",
    "photo": {
     "url": "../assets/photos/lumber-ports/whitesboro-landing.jpg",
-    "credit": "mendorailhistory.org (defunct), the Whitesboro wharf — the page notes it 'was large enough to handle three schooners at the same time', via Wayback Machine · ca. 1880s-1890s",
+    "credit": "mendorailhistory.org (defunct), the Whitesboro wharf; the page notes it 'was large enough to handle three schooners at the same time', via Wayback Machine · ca. 1880s-1890s",
     "alt": "Whitesboro Landing (Salmon Creek)"
    },
    "symbol": "pier"
@@ -1991,7 +1991,7 @@
     -123.72682
    ],
    "coord_precision": "place",
-   "notes": "Coordinate source: From the written description: Davidson 1889:277 'Formerly there was a chute located at the islet which is halfway between this cove [Cuffeys Cove] and Greenwood Creek Landing'; midpoint of GNIS 254801 Cuffeys Cove and GNIS 224596 Greenwood Cove",
+   "notes": "Coordinate source: From the written description: Davidson 1889:277 'Formerly there was a chute located at the islet which is halfway between this cove [Cuffeys Cove] and Greenwood Creek Landing'; midpoint of GNIS 254801 Cuffeys Cove and GNIS 224596 Greenwood Cove.",
    "symbol": "chute"
   },
   {
@@ -2219,7 +2219,7 @@
      "url": "https://ohp.parks.ca.gov/pages/1067/files/CA_Sonoma%20and%20Mendocino%20Counties_%20Nor%20Cal%20Doghole%20Ports_MPDF_Draft.pdf"
     }
    ],
-   "notes": "The user's 'Mal Paso' and 'New Haven' resolve to this one cove complex. Coordinates approximate (Mallo Pass Creek vicinity). Coordinate source: From the written description: Davidson 1889:274 - the landing's south point 'lies five and a half miles north seven degrees east (N. 7 E.) from the Light-house at Point Arena' and is 'the north point of the little cove into which empty the waters of Mal Passo Gulch'; base = GNIS 253765 Point Arena cape",
+   "notes": "The user's 'Mal Paso' and 'New Haven' resolve to this one cove complex. Coordinates approximate (Mallo Pass Creek vicinity). Coordinate source: From the written description: Davidson 1889:274 - the landing's south point 'lies five and a half miles north seven degrees east (N. 7 E.) from the Light-house at Point Arena' and is 'the north point of the little cove into which empty the waters of Mal Passo Gulch'; base = GNIS 253765 Point Arena cape.",
    "symbol": "chute"
   },
   {
@@ -2516,7 +2516,7 @@
      "url": "https://ohp.parks.ca.gov/pages/1067/files/CA_Sonoma%20and%20Mendocino%20Counties_%20Nor%20Cal%20Doghole%20Ports_MPDF_Draft.pdf"
     }
    ],
-   "notes": "Coordinates estimated from Coast Pilot bearings only. Coordinate source: GNIS 1666816 Signal Port (historical) (38.8290768,-123.6155687); Wikipedia Signal Port, California 38.82917,-123.61556 (agrees); GNIS 233113 Signal Port Creek mouth 38.8285212,-123.6161243",
+   "notes": "Coordinates estimated from Coast Pilot bearings only. Coordinate source: GNIS 1666816 Signal Port (historical) (38.8290768,-123.6155687); Wikipedia Signal Port, California 38.82917,-123.61556 (agrees); GNIS 233113 Signal Port Creek mouth 38.8285212,-123.6161243.",
    "symbol": "chute"
   },
   {
@@ -2805,7 +2805,7 @@
      "url": "https://ohp.parks.ca.gov/pages/1067/files/CA_Sonoma%20and%20Mendocino%20Counties_%20Nor%20Cal%20Doghole%20Ports_MPDF_Draft.pdf"
     }
    ],
-   "notes": "1889 Coast Pilot calls it Bowen's Landing; local usage Bourn(s). Coordinates approximate from Coast Pilot bearings. Coordinate source: Wikipedia 'Bowens Landing, California' coordinate 38.785,-123.562 (this is Wikipedia's coordinate); corroborated by GNIS 254655 Bourns Gulch (38.7838036,-123.5560707), GNIS 254656 Bourns Rock (38.7788001,-123.5572329), and Davidson 1889:264-265 station 'on the southwestern extremity of the point' 38-46-52 N",
+   "notes": "1889 Coast Pilot calls it Bowen's Landing; local usage Bourn(s). Coordinates approximate from Coast Pilot bearings. Coordinate source: Wikipedia 'Bowens Landing, California' coordinate 38.785,-123.562 (this is Wikipedia's coordinate); corroborated by GNIS 254655 Bourns Gulch (38.7838036,-123.5560707), GNIS 254656 Bourns Rock (38.7788001,-123.5572329), and Davidson 1889:264-265 station 'on the southwestern extremity of the point' 38-46-52 N.",
    "wreck_count": 16,
    "photo": {
     "url": "../assets/photos/lumber-ports/bourns-landing.jpg",
@@ -3255,7 +3255,7 @@
    "notes": "Wrecks: Archie and Fontie (1902), Carolita (1876), Grace B. Richardson (1888). Fisk cemetery (SPSP-85-3) nearby; Porter 1985 survey recorded chute remains. Coordinate source: GNIS 223554 Fisk Mill Cove (38.5968574,-123.3533421)",
    "photo": {
     "url": "../assets/photos/lumber-ports/fisk-mill-landing.jpg",
-    "credit": "Fort Ross Conservancy, via NOAA GFNMS — NOAA's own pages caption this image both as Fisk Mill Cove (port page) and as Salt Point-Gerstle Cove (media page); identification uncertain · undated, ca. 1870s-1890s",
+    "credit": "Fort Ross Conservancy, via NOAA GFNMS. NOAA's own pages caption this image both as Fisk Mill Cove (port page) and as Salt Point-Gerstle Cove (media page); identification uncertain · undated, ca. 1870s-1890s",
     "alt": "Fisk Mill Landing"
    },
    "symbol": "chute"
@@ -3840,7 +3840,7 @@
      "url": "https://ohp.parks.ca.gov/pages/1067/files/CA_Sonoma%20and%20Mendocino%20Counties_%20Nor%20Cal%20Doghole%20Ports_MPDF_Draft.pdf"
     }
    ],
-   "notes": "No historical photos of the chute located; no shipwrecks reported. Coordinates are an estimate of Rule's Head from the Coast Pilot description. Coordinate source: From the written description: Davidson 1889:255 'It lies one and [a half] miles northwest from the mouth of Russian River, under a high head... which we have named Rules Head'; along-coast interpolation between GNIS 267200 Russian River mouth (38.4504698,-123.1294482) and GNIS 1723332 Russian Gulch Creek mouth",
+   "notes": "No historical photos of the chute located; no shipwrecks reported. Coordinates are an estimate of Rule's Head from the Coast Pilot description. Coordinate source: From the written description: Davidson 1889:255 'It lies one and [a half] miles northwest from the mouth of Russian River, under a high head... which we have named Rules Head'; along-coast interpolation between GNIS 267200 Russian River mouth (38.4504698,-123.1294482) and GNIS 1723332 Russian Gulch Creek mouth.",
    "photo": {
     "url": "../assets/photos/lumber-ports/rules-landing.jpg",
     "credit": "Lithograph (a drawing of the Rule Ranch, not a photograph): Thompson & West, Historical Atlas of Sonoma County, 1877; David Rumsey Historical Map Collection, per NOAA caption · 1877",
@@ -3988,10 +3988,10 @@
     "first": 1860,
     "last": 1930
    },
-   "notes": "Pier length/date from HCHS (no footnotes given). Lumber as an export is not documented in sources seen - Shelter Cove belongs on the map as a tanbark/ranch-produce doghole, not a lumber port proper. Coordinate source: Davidson 1889 Coast Pilot (on-disk fulltext): C&GS secondary astronomical station 40°01'13.7\"N, 124°04'04.3\"W on the cliff overlooking the harbor; GNIS 232947 Shelter Cove (bay) 40.02431,-124.06364 corroborates Audit: lumber export is not documented for the pier; wool, produce, and tanbark are the attested cargoes.",
+   "notes": "Pier length/date from HCHS (no footnotes given). Lumber as an export is not documented in sources seen - Shelter Cove belongs on the map as a tanbark/ranch-produce doghole, not a lumber port proper. Coordinate source: Davidson 1889 Coast Pilot: C&GS secondary astronomical station 40°01'13.7\"N, 124°04'04.3\"W on the cliff overlooking the harbor; GNIS 232947 Shelter Cove (bay) 40.02431,-124.06364 corroborates Audit: lumber export is not documented for the pier; wool, produce, and tanbark are the attested cargoes.",
    "photo": {
     "url": "https://cdm16166.contentdm.oclc.org/digital/iiif/palmquist/961/full/!800,800/0/default.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, Peter E. Palmquist Working Photograph Collection — \"Shelter Cove Warf 1923\" · 1923",
+    "credit": "Cal Poly Humboldt Library Special Collections, Peter E. Palmquist Working Photograph Collection, \"Shelter Cove Warf 1923\" · 1923",
     "alt": "Shelter Cove"
    },
    "symbol": "pier"
@@ -4069,7 +4069,7 @@
    "notes": "Primary documentation is newspaper-based via the MVHS compilation (Ferndale Enterprise 1907-09; Susie Van Kirk's Mattole River Newspaper References). End date: damaged Feb 1914, but Cooskey frames the wharf decade as 1908-1918 - final abandonment date unverified. Coordinate source: GNIS 253832 (Sea Lion Rock, Petrolia quad, Humboldt Co., BGN 1973); mattolehistory.wordpress.com (Mattole Valley Hist. Soc.)",
    "photo": {
     "url": "../assets/photos/lumber-ports/mattole-wharf-sea-lion-rock.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, Palmquist Collection — \"Mattole Wharf,\" photo by James Joseph McCloskey, 1907 · 1907",
+    "credit": "Cal Poly Humboldt Library Special Collections, Palmquist Collection, \"Mattole Wharf,\" photo by James Joseph McCloskey, 1907 · 1907",
     "alt": "Mattole Wharf (Sea Lion Rock)"
    },
    "symbol": "pier"
@@ -4177,7 +4177,7 @@
    "notes": "1850s mill genealogy from Bearss 1969 (NPS History Basic Data, itself census- and newspaper-based). 'First redwood shipped 1855' is Bearss; Carson shipped 20,000 bf redwood via brig Tigress dated 1854-55 in the same source - treat 1855 as the conventional date. Excelsior-CRC succession unverified. Tonnage of largest vessels not pinned in sources seen. Coordinate source: GNIS 277605 (Eureka populated place); Davidson 1889 Coast Pilot Audit: Vance chronology corrected (John Vance died 1892; his heirs built the Samoa mill 1893); Eureka & Klamath River RR incorporated 1896; the Humboldt Northern claim awaits a rail-history citation.",
    "photo": {
     "url": "../assets/photos/lumber-ports/eureka-humboldt-bay.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, Palmquist Collection — \"Excelsior Redwood Co.; Eureka Mills, Eureka,\" photo by A.W. Ericson, c. 1890s · c. 1890s",
+    "credit": "Cal Poly Humboldt Library Special Collections, Palmquist Collection, \"Excelsior Redwood Co.; Eureka Mills, Eureka,\" photo by A.W. Ericson, c. 1890s · c. 1890s",
     "alt": "Eureka (Humboldt Bay)"
    },
    "symbol": "anchor",
@@ -4265,7 +4265,7 @@
    "notes": "The 1885 line vs. the 1932-incorporated Bucksport & Elk River Co. are distinct legal entities on the same corridor - dates as given by Wikipedia/Bucksport and Falk sources; not checked against ICC records. Coordinate source: GNIS 1655852 (Bucksport populated place, Eureka quad) Audit: Davidson's ten-foot/northward description dates to the 1889 edition (1886 conditions); the preserved-Falk-locomotive claim awaits a live THA citation.",
    "photo": {
     "url": "https://humboldthistoryresearch.org/files/original/f5d80342521c6f56cbe16afbc7e0eeeaee13e8e7.jpg",
-    "credit": "Humboldt County Historical Society — 'Bucksport, south Eureka city limits, 1938' · 1938",
+    "credit": "Humboldt County Historical Society, 'Bucksport, south Eureka city limits, 1938' · 1938",
     "alt": "Bucksport"
    },
    "symbol": "anchor",
@@ -4352,7 +4352,7 @@
    "notes": "1862 founding and name sequence from Wikipedia (unverified against county sources). PL wharf construction date not pinned - '1890s' per sunnyfortuna. Coordinate source: GNIS 1656012 (Fields Landing populated place, Fields Landing quad) Not to be confused with 'Field's Landing', an alias of Bridgeport Landing on the Mendocino coast. Audit: the 1884 spur date awaits Stindt; the WWII British-tugs claim is HCHS-cited but unverified.",
    "photo": {
     "url": "https://cdm16166.contentdm.oclc.org/digital/iiif/shuster/1370/full/!800,800/0/default.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, Merle Shuster Aerial Photograph Collection — \"Fields Landing Dock,\" 1947 · 1947",
+    "credit": "Cal Poly Humboldt Library Special Collections, Merle Shuster Aerial Photograph Collection, \"Fields Landing Dock,\" 1947 · 1947",
     "alt": "Fields Landing"
    },
    "symbol": "anchor",
@@ -4440,7 +4440,7 @@
    "notes": "Core dates cross-checked (Wikipedia Hammond Lumber Co.; Cal Poly Humboldt; O&E RR Wikipedia). Crannell/Little River merger date and successor-yard details unverified. Coordinate source: GNIS 1656274 (Samoa populated place, 2023 record); Wikipedia 'Samoa, California' coordinate 40.81861,-124.18639 agrees Audit: Hammond's Vance purchase closed 30 Aug 1900 (about $1 million as reported); mill built 1893, first-lumber and capacity figures unverified.",
    "photo": {
     "url": "../assets/photos/lumber-ports/samoa.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, A.W. Ericson Photograph Collection — \"Samoa Mill yard, drying lumber\" (location confirmed by Sam Swanlund, 2002) · c. 1900",
+    "credit": "Cal Poly Humboldt Library Special Collections, A.W. Ericson Photograph Collection, \"Samoa Mill yard, drying lumber\" (location confirmed by Sam Swanlund, 2002) · c. 1900",
     "alt": "Samoa"
    },
    "symbol": "anchor",
@@ -4521,7 +4521,7 @@
    "notes": "Gauge stated as 45¼ in (PacificNG) vs 3 ft 9½ in = 45.5 in (Wikipedia/HMDB) - one-quarter-inch discrepancy between sources, noted. Date the wharf ceased loading ships unverified. Coordinate source: OSM/Nominatim (Klopp Lake, Arcata) + City of Arcata Marsh Treatment History page + Davidson 1889; wharf corridor placed from the written description. Audit: wharf chronology (Jan/May 1855, 1875 extension) and length (sources range 1.5-2 miles with the plank walk) rest on local-history pages; corporate name = Union Plank Walk, Rail Track and Wharf Co. (inc. 15 Dec 1854); A&MR incorporated July 1881 (sources differ 16 vs 22).",
    "photo": {
     "url": "../assets/photos/lumber-ports/arcata-wharf.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, A.W. Ericson Photograph Collection — \"Arcata Wharf, Humboldt County\" (schooner Letitia at dock; Laura Pike under tow) · c. 1890s",
+    "credit": "Cal Poly Humboldt Library Special Collections, A.W. Ericson Photograph Collection, \"Arcata Wharf, Humboldt County\" (schooner Letitia at dock; Laura Pike under tow) · c. 1890s",
     "alt": "Arcata Wharf"
    },
    "symbol": "anchor",
@@ -4602,7 +4602,7 @@
    "notes": "The 1850s' 'only local seaport to ship lumber from area sawmills' claim is from town-history pages (unfootnoted). Hooper/CRC corporate history at Trinidad needs archival verification. Whaling-station years not pinned (local pages say 'early 1900s'). Coordinate source: From the written description: Davidson 1889 bearings from GNIS 231063 Prisoner Rock (41.05235,-124.14479); GNIS 236544 Trinidad Bay 41.05429,-124.14090 Audit: the 1850s lumber-to-San-Francisco and early-1900s whaling-pier claims are unfootnoted local history.",
    "photo": {
     "url": "../assets/photos/lumber-ports/trinidad.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, Boyle Photograph Collection — \"Trinidad wharf with steamer Emily loading passengers,\" attributed to A.W. Ericson · c. 1893",
+    "credit": "Cal Poly Humboldt Library Special Collections, Boyle Photograph Collection, \"Trinidad wharf with steamer Emily loading passengers,\" attributed to A.W. Ericson · c. 1893",
     "alt": "Trinidad"
    },
    "symbol": "pier"
@@ -4658,7 +4658,7 @@
    "notes": "Entirely from Bearss (NPS 1969), who cites the Del Norte Record; not independently verified. Coordinate source: GNIS 1659500 (Requa populated place, Requa quad); Wikipedia 'Requa, California' 41.54667,-124.06639 agrees Audit: the rafting cargo was cedar logs/timber, not sawn redwood.",
    "photo": {
     "url": "https://cdm16166.contentdm.oclc.org/digital/iiif/schoenrock/93/full/!800,800/0/default.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, Schoenrock Collection — \"Requa, Long Before The Fire of 1914\" · pre-1914",
+    "credit": "Cal Poly Humboldt Library Special Collections, Schoenrock Collection, \"Requa, Long Before The Fire of 1914\" · pre-1914",
     "alt": "Klamath River mouth / Requa"
    },
    "symbol": "riverbar"
@@ -4745,7 +4745,7 @@
    "notes": "Chronology rests on Bearss 1969 (well-documented NPS study). Breakwater construction dates only bracketed (post-1921 report); CC&SR gauge unverified. The 1858 'sawmill landed from the schooner Brother Jonathan at Smith River, eventually Hobbs Wall's first mill' is from Del Norte County Historical Society - note the vessel Brother Jonathan (steamer lost 1865) discrepancy; treat cautiously. Coordinate source: GNIS 218735 (Battery Point); Davidson 1889 Coast Pilot verbal geometry; Wikipedia Battery Point Light 41.7441,-124.2031 corroborates the frame Audit: the May-1903 first-locomotive date and the modern breakwater dimensions are unverified pending DNCHS/USACE sources.",
    "photo": {
     "url": "../assets/photos/lumber-ports/crescent-city.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, Schoenrock Collection — \"The Wharf, Crescent City Calif., Whale Island in Distance\" · c. 1910",
+    "credit": "Cal Poly Humboldt Library Special Collections, Schoenrock Collection, \"The Wharf, Crescent City Calif., Whale Island in Distance\" · c. 1910",
     "alt": "Crescent City"
    },
    "symbol": "anchor",
@@ -4874,10 +4874,10 @@
     "first": 1849,
     "last": 1880
    },
-   "notes": "'15 ships a day' and the 25M bf total are unfootnoted local-history figures; the structural story (lighter wharf, 1850s primacy, decline by siltation) is corroborated by CHL listings and Davidson 1889's description of the shrunken trade. Coordinate source: GNIS 277476 (Bolinas populated place); Davidson 1869 Coast Pilot (on-disk fulltext); GNIS 219605 Bolinas Lagoon 37.91826,-122.68110 Audit: the 25-million-board-feet total is local-history tradition (Bolinas Museum lineage), not a period figure.",
+   "notes": "'15 ships a day' and the 25M bf total are unfootnoted local-history figures; the structural story (lighter wharf, 1850s primacy, decline by siltation) is corroborated by CHL listings and Davidson 1889's description of the shrunken trade. Coordinate source: GNIS 277476 (Bolinas populated place); Davidson 1869 Coast Pilot; GNIS 219605 Bolinas Lagoon 37.91826,-122.68110 Audit: the 25-million-board-feet total is local-history tradition (Bolinas Museum lineage), not a period figure.",
    "photo": {
     "url": "../assets/photos/lumber-ports/bolinas.jpg",
-    "credit": "Edgar A. Cohen photograph, Wharf Road along Bolinas Lagoon, 1904 — three decades after the schooner lumber trade — via Wikimedia Commons · 1904",
+    "credit": "Edgar A. Cohen photograph, Wharf Road along Bolinas Lagoon, 1904 (three decades after the schooner lumber trade), via Wikimedia Commons · 1904",
     "alt": "Bolinas"
    },
    "symbol": "riverbar"
@@ -5017,10 +5017,10 @@
     "first": 1850,
     "last": 1875
    },
-   "notes": "Non-lumber character consistently attested; no source seen claims lumber exports. Coordinate source: From the written description: marinhistory.org 'How Tomales Came to Be' + OSM node 110396898 (junction CA-1 x Tomales-Petaluma Rd, via Overpass); GNIS 254852 Keys Creek and 236439 Tomales flank it",
+   "notes": "Non-lumber character consistently attested; no source seen claims lumber exports. Coordinate source: From the written description: marinhistory.org 'How Tomales Came to Be' + OSM node 110396898 (junction CA-1 x Tomales-Petaluma Rd, via Overpass); GNIS 254852 Keys Creek and 236439 Tomales flank it.",
    "photo": {
     "url": "../assets/photos/lumber-ports/tomales-keys-creek.jpg",
-    "credit": "U.S. Coast Survey, \"Tomales Bay California\" (Bache/Patterson), issued 1878 — David Rumsey Map Collection, Stanford Libraries · 1878",
+    "credit": "U.S. Coast Survey, \"Tomales Bay California\" (Bache/Patterson), issued 1878; David Rumsey Map Collection, Stanford Libraries · 1878",
     "alt": "Tomales (Keys Creek)"
    },
    "symbol": "riverbar"
@@ -5165,7 +5165,7 @@
    "notes": "Chute/wharf construction dates from park and local-history pages (secondary, lightly footnoted); Davidson 1889 is the reliable anchor for the operating method. Stanger 1967 is the key deep source and was not directly accessible online. Coordinate source: GNIS 230645 (Pigeon Point cape); Wikipedia Pigeon Point Lighthouse 37.18175,-122.39392 corroborates Audit: the 1860 boom-and-cable and early-1870s wharf/chute dates await Stanger page cites; the Gazos flume detail is unverified. The Gazos operator was Pacific Lumber & Mill Co. - unrelated to Scotia's Pacific Lumber Co.",
    "photo": {
     "url": "../assets/photos/lumber-ports/pigeon-point-gazos-creek-traffic.jpg",
-    "credit": "HABS CA-1997-18, Library of Congress — photocopy of ca. 1921 photograph by Arthur Spaulding Co., Pigeon Point Light Station, general view from north · ca. 1921",
+    "credit": "HABS CA-1997-18, Library of Congress: photocopy of ca. 1921 photograph by Arthur Spaulding Co., Pigeon Point Light Station, general view from north · ca. 1921",
     "alt": "Pigeon Point (+ Gazos Creek traffic)"
    },
    "symbol": "pier"
@@ -5233,7 +5233,7 @@
     "first": 1872,
     "last": 1885
    },
-   "notes": "Popular-history sourcing only; June Morrall's site pairs it with 'lumbering legends' (Grabtown was a mill hamlet above Tunitas), so minor lumber use is plausible but unverified. Coordinate source: GNIS 236624 (Tunitas Creek, primary point = mouth); Wikipedia 'Tunitas Creek' + halfmoonbaymemories.com/pescaderomemories.com; placed from the written description",
+   "notes": "Popular-history sourcing only; June Morrall's site pairs it with 'lumbering legends' (Grabtown was a mill hamlet above Tunitas), so minor lumber use is plausible but unverified. Coordinate source: GNIS 236624 (Tunitas Creek, primary point = mouth); Wikipedia 'Tunitas Creek' + halfmoonbaymemories.com/pescaderomemories.com; placed from the written description.",
    "photo": {
     "url": "../assets/photos/lumber-ports/gordons-chute-tunitas-creek.jpg",
     "credit": "\"Gordon's Chute at Tunitas Creek,\" lithograph from Moore & DePue, The Illustrated History of San Mateo County, 1878 · 1878",
@@ -5412,7 +5412,7 @@
    "notes": "Chronology from Whaley's heavily newspaper-cited work (secondary but rigorous); PCSS's precise last lumber call not pinned. Coordinate source: From the written description: Wikipedia 'Santa Cruz Wharf' coordinate 36.96149,-122.02187 + mobileranger.com 'Santa Cruz's Many Wharves' and Santa Cruz County history journal 'Notes on the History of Santa Cruz Wharves' Audit: Loma Prieta figures need re-sourcing (founded 1882, mill opened spring 1884, ~70,000 bf/day per santacruztrains); the 140,000 bf/day and 1923 end-date are unconfirmed.",
    "photo": {
     "url": "../assets/photos/lumber-ports/santa-cruz-wharves.jpg",
-    "credit": "Geo. R. Lawrence Co., panoramic photograph \"Santa Cruz, California,\" copyright 1906 — Library of Congress, Panoramic Photographs Collection · c. 1906",
+    "credit": "Geo. R. Lawrence Co., panoramic photograph \"Santa Cruz, California,\" copyright 1906; Library of Congress, Panoramic Photographs Collection · c. 1906",
     "alt": "Santa Cruz wharves"
    },
    "symbol": "anchor",
@@ -5547,7 +5547,7 @@
     "first": 1850,
     "last": 1957
    },
-   "notes": "Negative finding on lumber export, from consistent secondary sources; no period manifest checked. Coordinate source: GNIS 248966 (San Simeon populated place); Davidson 1889 (on-disk fulltext); GNIS 248967 San Simeon Bay 35.63969,-121.18881",
+   "notes": "Negative finding on lumber export, from consistent secondary sources; no period manifest checked. Coordinate source: GNIS 248966 (San Simeon populated place); Davidson 1889; GNIS 248967 San Simeon Bay 35.63969,-121.18881.",
    "photo": {
     "url": "../assets/photos/lumber-ports/san-simeon.jpg",
     "credit": "Plate: 'Cutting In a Whale — San Simeon Bay,' from Goode, The Fisheries and Fishery Industries of the United States (1887), via Wikimedia Commons · 1887 publication",
@@ -5616,7 +5616,7 @@
     "first": 1859,
     "last": 1880
    },
-   "notes": "Based on Cambria Historical Society narrative; no period shipping records checked. Coordinate source: GNIS 1703081 (Leffingwell Cove, Cambria quad); GNIS 244714 Leffingwell Creek mouth 35.58136,-121.11880",
+   "notes": "Based on Cambria Historical Society narrative; no period shipping records checked. Coordinate source: GNIS 1703081 (Leffingwell Cove, Cambria quad); GNIS 244714 Leffingwell Creek mouth 35.58136,-121.11880.",
    "symbol": "chute"
   },
   {
@@ -5710,7 +5710,7 @@
    ],
    "photo": {
     "url": "../assets/photos/lumber-ports/san-francisco-lumber-wharves-and-yards-the-receiving-end.jpg",
-    "credit": "\"Unloading a lumber schooner, San Francisco, California,\" stereograph by C.H. Graves / Universal Photo Art Co., 1905 — Library of Congress · 1905",
+    "credit": "\"Unloading a lumber schooner, San Francisco, California,\" stereograph by C.H. Graves / Universal Photo Art Co., 1905; Library of Congress · 1905",
     "alt": "San Francisco lumber wharves and yards (the receiving end)"
    },
    "symbol": "anchor",
@@ -5803,7 +5803,7 @@
    ],
    "photo": {
     "url": "../assets/photos/lumber-ports/oakland-estuary-lumber-yards.jpg",
-    "credit": "\"Oaklands' 'Water-Front', April 1st, 1908\" — panoramic photograph, Library of Congress, Panoramic Photographs Collection · 1908",
+    "credit": "\"Oaklands' 'Water-Front', April 1st, 1908\", panoramic photograph, Library of Congress, Panoramic Photographs Collection · 1908",
     "alt": "Oakland (estuary lumber yards)"
    },
    "symbol": "anchor",
@@ -6037,10 +6037,10 @@
      "url": "https://archive.org/details/historyofhumbold00irvi"
     }
    ],
-   "notes": "Coordinate source: GNIS 230949 (Port Kenyon populated place, Ferndale quad); Wikipedia 'Port Kenyon, California' 40.595,-124.27972 agrees",
+   "notes": "Coordinate source: GNIS 230949 (Port Kenyon populated place, Ferndale quad); Wikipedia 'Port Kenyon, California' 40.595,-124.27972 agrees.",
    "photo": {
     "url": "../assets/photos/lumber-ports/port-kenyon.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, Palmquist Collection — \"Mary D. Hume tied up at the Port Kenyon Wharf,\" photo by Nathan Bixby Strong, c. 1890s · c. 1890s",
+    "credit": "Cal Poly Humboldt Library Special Collections, Palmquist Collection, \"Mary D. Hume tied up at the Port Kenyon Wharf,\" photo by Nathan Bixby Strong, c. 1890s · c. 1890s",
     "alt": "Port Kenyon (Salt River, Ferndale)"
    },
    "symbol": "riverbar"
@@ -6112,7 +6112,7 @@
      "url": "https://archive.org/details/californiatanbar75jeps"
     }
    ],
-   "notes": "Secondary sourcing; period-source confirmation still pending (Coast Pilot 1909 southern pages, Monterey county histories). Coordinate source: GNIS 1661124 (Notleys Landing populated place, Soberanes Point quad); Wikipedia 'Notleys Landing, California' 36.39833,-121.90361 agrees",
+   "notes": "Secondary sourcing; period-source confirmation still pending (Coast Pilot 1909 southern pages, Monterey county histories). Coordinate source: GNIS 1661124 (Notleys Landing populated place, Soberanes Point quad); Wikipedia 'Notleys Landing, California' 36.39833,-121.90361 agrees.",
    "photo": {
     "url": "../assets/photos/lumber-ports/notleys-landing.jpg",
     "credit": "Notley's Landing village, Big Sur coast, photo by Louis S. Slevin, 1914 · 1914",
@@ -6178,7 +6178,7 @@
      "url": "https://archive.org/details/naturalhistoryof00hens"
     }
    ],
-   "notes": "Popular sourcing only; verify dates against Monterey county histories before citing in print. Coordinate source: GNIS 277447 (Partington Cove, bay, Partington Ridge quad); GNIS 272884 Partington Point 36.17524,-121.69801 adjacent",
+   "notes": "Popular sourcing only; verify dates against Monterey county histories before citing in print. Coordinate source: GNIS 277447 (Partington Cove, bay, Partington Ridge quad); GNIS 272884 Partington Point 36.17524,-121.69801 adjacent.",
    "symbol": "chute"
   },
   {
@@ -6233,10 +6233,10 @@
    "tags": [
     "thayer"
    ],
-   "notes": "Coordinate source: GNIS 1656006 (Fairhaven populated place, Eureka quad); HAER CA-61 (C.A. Thayer) data pages",
+   "notes": "Coordinate source: GNIS 1656006 (Fairhaven populated place, Eureka quad); HAER CA-61 (C.A. Thayer) data pages.",
    "photo": {
     "url": "../assets/photos/lumber-ports/bendixsen-shipyard-fairhaven.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, A.W. Ericson Photograph Collection — \"Bendixsen's Ship Yard,\" 1892 (schooner on the ways, possibly O.M. Kellogg) · 1892",
+    "credit": "Cal Poly Humboldt Library Special Collections, A.W. Ericson Photograph Collection, \"Bendixsen's Ship Yard,\" 1892 (schooner on the ways, possibly O.M. Kellogg) · 1892",
     "alt": "Bendixsen shipyard, Fairhaven, birthplace of C.A. Thayer"
    },
    "symbol": "shipyard"
@@ -6289,10 +6289,10 @@
      "url": "https://archive.org/details/historyofmendoci00palm"
     }
    ],
-   "notes": "Coordinate source: GNIS 227343 (Little River stream, primary point = mouth/cove); kelleyhousemuseum.org 'A Vanished Landmark at Little River'; GNIS 1658981 Little River town 39.27073,-123.78835",
+   "notes": "Coordinate source: GNIS 227343 (Little River stream, primary point = mouth/cove); kelleyhousemuseum.org 'A Vanished Landmark at Little River'; GNIS 1658981 Little River town 39.27073,-123.78835.",
    "photo": {
     "url": "../assets/photos/lumber-ports/peterson-shipyard-little-river.jpg",
-    "credit": "John P. Soule stereoview, 'Little River Harbor, Mendocino Co.', Robert N. Dennis Collection, New York Public Library, via Wikimedia Commons — the harbor where Peterson's beach yard built its schooners · ca. 1875",
+    "credit": "John P. Soule stereoview, 'Little River Harbor, Mendocino Co.', Robert N. Dennis Collection, New York Public Library, via Wikimedia Commons; the harbor where Peterson's beach yard built its schooners · ca. 1875",
     "alt": "Thomas Peterson shipyard, Little River"
    },
    "symbol": "shipyard"
@@ -6495,10 +6495,10 @@
      "url": "https://archive.org/details/lighthouseslifeb00shan"
     }
    ],
-   "notes": "Coordinate source: Wikipedia 'Point Arena Light' (geotagged article coordinate); GNIS 253765 Point Arena cape 38.95574,-123.74141 corroborates",
+   "notes": "Coordinate source: Wikipedia 'Point Arena Light' (geotagged article coordinate); GNIS 253765 Point Arena cape 38.95574,-123.74141 corroborates.",
    "photo": {
     "url": "../assets/photos/lumber-ports/point-arena-lighthouse.jpg",
-    "credit": "Original 1870 brick tower, Point Arena Light Station (destroyed 1906) — U.S. Coast Guard Historian's Office · 1870-1906",
+    "credit": "Original 1870 brick tower, Point Arena Light Station (destroyed 1906); U.S. Coast Guard Historian's Office · 1870-1906",
     "alt": "Point Arena Lighthouse"
    },
    "symbol": "lighthouse"
@@ -6539,10 +6539,10 @@
      "url": "https://archive.org/details/lighthouseslifeb00shan"
     }
    ],
-   "notes": "Coordinate source: Wikipedia 'Trinidad Head Light' (geotagged article coordinate); GNIS 255158 Trinidad Head 41.05374,-124.15340 corroborates",
+   "notes": "Coordinate source: Wikipedia 'Trinidad Head Light' (geotagged article coordinate); GNIS 255158 Trinidad Head 41.05374,-124.15340 corroborates.",
    "photo": {
     "url": "../assets/photos/lumber-ports/trinidad-head-lighthouse.jpg",
-    "credit": "Cal Poly Humboldt Library Special Collections, A.W. Ericson Photograph Collection — \"Trinidad Lighthouse and part of Trinidad Head\" · c. 1890s-1900s",
+    "credit": "Cal Poly Humboldt Library Special Collections, A.W. Ericson Photograph Collection, \"Trinidad Lighthouse and part of Trinidad Head\" · c. 1890s-1900s",
     "alt": "Trinidad Head Lighthouse"
    },
    "symbol": "lighthouse"
@@ -6571,10 +6571,10 @@
      "ia_leaf_url": null
     }
    ],
-   "notes": "Coordinate source: Wikipedia 'St. George Reef Light' (geotagged article coordinate); GNIS 276899 North West Seal Rock 41.83734,-124.37731 corroborates",
+   "notes": "Coordinate source: Wikipedia 'St. George Reef Light' (geotagged article coordinate); GNIS 276899 North West Seal Rock 41.83734,-124.37731 corroborates.",
    "photo": {
     "url": "../assets/photos/lumber-ports/st-george-reef-lighthouse.jpg",
-    "credit": "Construction-era plate (engraving, not a photograph): 'St. George's Reef Light Station' — view from the SW showing the rock and the cableway landing men from the schooner La Ninfa, c.1880s · 1884",
+    "credit": "Construction-era plate (engraving, not a photograph): 'St. George's Reef Light Station', view from the SW showing the rock and the cableway landing men from the schooner La Ninfa, c.1880s · 1884",
     "alt": "St. George Reef Lighthouse"
    },
    "symbol": "lighthouse"
@@ -6609,10 +6609,10 @@
      "url": "https://ohp.parks.ca.gov/ListedResources/Detail/N1723"
     }
    ],
-   "notes": "Coordinate source: Wikipedia 'Point Cabrillo Light' (geotagged article coordinate); GNIS 230848 Cabrillo Point 39.34934,-123.82835 corroborates",
+   "notes": "Coordinate source: Wikipedia 'Point Cabrillo Light' (geotagged article coordinate); GNIS 230848 Cabrillo Point 39.34934,-123.82835 corroborates.",
    "photo": {
     "url": "../assets/photos/lumber-ports/point-cabrillo-lighthouse.png",
-    "credit": "Point Cabrillo Lighthouse under construction, 1909 — reproduced in The Keeper's Log 23:4 (2007) · 1909",
+    "credit": "Point Cabrillo Lighthouse under construction, 1909, reproduced in The Keeper's Log 23:4 (2007) · 1909",
     "alt": "Point Cabrillo Lighthouse"
    },
    "symbol": "lighthouse"
@@ -6653,10 +6653,10 @@
      "url": "https://archive.org/details/lighthouseslifeb00shan"
     }
    ],
-   "notes": "Coordinate source: Wikipedia 'Punta Gorda Light' (geotagged article coordinate); GNIS 231095 Punta Gorda cape 40.26125,-124.36283 for the point itself",
+   "notes": "Coordinate source: Wikipedia 'Punta Gorda Light' (geotagged article coordinate); GNIS 231095 Punta Gorda cape 40.26125,-124.36283 for the point itself.",
    "photo": {
     "url": "../assets/photos/lumber-ports/punta-gorda-lighthouse.jpg",
-    "credit": "Punta Gorda Light Station — U.S. Coast Guard photo, USCG Historian's Office · USCG service era (pre-1951)",
+    "credit": "Punta Gorda Light Station; U.S. Coast Guard photo, USCG Historian's Office · USCG service era (pre-1951)",
     "alt": "Punta Gorda Lighthouse"
    },
    "symbol": "lighthouse"
@@ -7205,7 +7205,7 @@
       "confidence": "circa"
      },
      "summary": "Morgan Rock (pier crossed the rock; leveled shelf with in-situ wooden planks, Feature 3 of CA-MEN-3852H).",
-     "notes": "Waypoint source: GNIS 229055 Morgan Rock (Arch); NRHP §7: pier and trough chute alignment over Morgan Rock matches Peterson 1885 map; precision: place"
+     "notes": "Waypoint source: GNIS 229055 Morgan Rock (Arch); NRHP §7: pier and trough chute alignment over Morgan Rock matches Peterson 1885 map; precision: place."
     },
     {
      "id": "bear-harbor-first-landing-rail-line-at-m-coastal-terrace-rail-landing-area-15-acr",
@@ -7222,7 +7222,7 @@
       "confidence": "circa"
      },
      "summary": "Coastal-terrace rail/landing area (15-acre site, rail-to-pier transition = Feature 1).",
-     "notes": "Waypoint source: GNIS 1666467 Bear Harbor (Bay) as terrace anchor; NRHP §7: site 'west of Briceland Thorn Road and about 1,200 feet northwest of Orchard Camp'; precision: area; reconstructed"
+     "notes": "Waypoint source: GNIS 1666467 Bear Harbor (Bay) as terrace anchor; NRHP §7: site 'west of Briceland Thorn Road and about 1,200 feet northwest of Orchard Camp'; precision: area; reconstructed."
     }
    ],
    "notes": "Distinct from the BH&ER: separate NRHP contributing site (MEN-3852H, 'lumber rail line, circa 1885 to 1889') at the first landing; the 1892-93 railroad served the second landing (MEN-2149H). Horse haulage is documented on the second landing's coastal stretch; motive power on the 1885-89 line is not stated; do not label it 'horse tram' as fact."

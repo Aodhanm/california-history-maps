@@ -50,7 +50,7 @@
    "date": {
     "iso": null,
     "display": "1769–1846",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     36.6002,
@@ -249,7 +249,7 @@
    "date": {
     "iso": null,
     "display": "founded 1777",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     37.3382,
@@ -349,7 +349,7 @@
    "date": {
     "iso": null,
     "display": "founded 1781",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     34.0537,
@@ -469,7 +469,7 @@
    "date": {
     "iso": null,
     "display": "founded 1797",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     36.9797,
@@ -591,7 +591,7 @@
    "date": {
     "iso": null,
     "display": "est. 1839",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     38.5722,
@@ -642,7 +642,7 @@
    "date": {
     "iso": null,
     "display": "founded 1776",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     37.797459,
@@ -715,7 +715,7 @@
    "date": {
     "iso": null,
     "display": "founded 1782",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     34.4221,
@@ -795,7 +795,7 @@
    "date": {
     "iso": null,
     "display": "founded 1769",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     32.758611,
@@ -851,7 +851,7 @@
    "date": {
     "iso": null,
     "display": "founded 1697",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     26.0115,
@@ -958,7 +958,7 @@
    "date": {
     "iso": null,
     "display": "founded 1770",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     36.5433,
@@ -1043,7 +1043,7 @@
    "date": {
     "iso": null,
     "display": "founded 1769",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     32.7844,
@@ -1111,7 +1111,7 @@
    "date": {
     "iso": null,
     "display": "founded 1776",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     33.5017,
@@ -1180,7 +1180,7 @@
    "date": {
     "iso": null,
     "display": "founded 1771",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     34.0967,
@@ -1253,7 +1253,7 @@
    "date": {
     "iso": null,
     "display": "founded 1771",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     36.0144,
@@ -1337,7 +1337,7 @@
    "date": {
     "iso": null,
     "display": "founded 1772",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     35.281,
@@ -1423,7 +1423,7 @@
    "date": {
     "iso": null,
     "display": "founded 1776",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     37.7644,
@@ -1486,7 +1486,7 @@
    "date": {
     "iso": null,
     "display": "founded 1777",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     37.3496,
@@ -1554,7 +1554,7 @@
    "date": {
     "iso": null,
     "display": "founded 1782",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     34.2805,
@@ -1611,7 +1611,7 @@
    "date": {
     "iso": null,
     "display": "founded 1786",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     34.4378,
@@ -1678,7 +1678,7 @@
    "date": {
     "iso": null,
     "display": "founded 1791",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     36.9797,
@@ -1729,7 +1729,7 @@
    "date": {
     "iso": null,
     "display": "founded 1797",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     36.8455,
@@ -1781,7 +1781,7 @@
    "date": {
     "iso": null,
     "display": "founded 1798",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     33.2318,
@@ -1844,7 +1844,7 @@
    "date": {
     "iso": null,
     "display": "founded 1787",
-    "confidence": "exact"
+    "confidence": "year"
    },
    "coords": [
     34.6724,
@@ -2176,7 +2176,7 @@
    "date": {
     "iso": null,
     "display": "1790–1828",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     36.595556,
@@ -2244,7 +2244,7 @@
    "date": {
     "iso": null,
     "display": "1791–1814",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     36.4046,
@@ -2307,7 +2307,7 @@
    "date": {
     "iso": null,
     "display": "1816–1829",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     37.533933,
@@ -2352,7 +2352,7 @@
    "date": {
     "iso": null,
     "display": "1802–1831",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     35.7472,
@@ -2415,7 +2415,7 @@
    "date": {
     "iso": null,
     "display": "1814–1846",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     34.2733,
@@ -2472,7 +2472,7 @@
    "date": {
     "iso": null,
     "display": "1814–1834",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     34.5964,
@@ -2535,7 +2535,7 @@
    "date": {
     "iso": null,
     "display": "1828–1840",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     37.9735,
@@ -2592,7 +2592,7 @@
    "date": {
     "iso": null,
     "display": "1828–1835",
-    "confidence": "exact"
+    "confidence": "range"
    },
    "coords": [
     38.2939,
