@@ -79,6 +79,8 @@
 .tb-map:focus-visible { outline-offset: -4px; }
 .subject { position: relative; scroll-margin-top: var(--tab-h); }
 .opener { position: relative; height: 26vh; height: 26svh; min-height: 196px; max-height: 292px; overflow: hidden; background: #3b342c; isolation: isolate; }
+
+@media (min-width: 761px) { #routes .opener { height: 46vh; height: 46svh; max-height: 430px; } }
 .op-art { position: absolute; left: 0; right: 0; top: -16%; bottom: -16%; transform: translate3d(0, var(--py, 0px), 0); will-change: transform; }
 .op-scrim { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(ellipse 52% 150% at 0% 100%, rgba(16, 11, 7, .66) 0%, rgba(16, 11, 7, .44) 38%, rgba(16, 11, 7, .14) 66%, rgba(16, 11, 7, 0) 86%), linear-gradient(0deg, rgba(16, 11, 7, .26), rgba(16, 11, 7, 0) 52%); }
 .op-in { position: relative; z-index: 2; height: 100%; display: flex; align-items: flex-end; padding-bottom: 1.45rem; color: #fff; pointer-events: none; padding-right: calc(var(--gut) + min(27rem, 40vw) + 1.75rem); }
