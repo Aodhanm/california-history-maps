@@ -50,9 +50,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, "data", "*.json"))):
         ids.add(fid)
         c = f.get("coords")
         # default box = the Californias; possession-acts spans Balboa (Panama) to Unalaska
-        # spanish-illinois-plains covers the Illinois Country, Upper Louisiana, the Plains and the Rockies
-        lat_lo, lat_hi, lon_lo, lon_hi = ((5, 62, -167, -75) if name.startswith("possession-acts") else
-                                          (30, 50, -115, -84) if name.startswith("spanish-illinois-plains") else (22, 45, -127, -108))
+        lat_lo, lat_hi, lon_lo, lon_hi = (5, 62, -167, -75) if name.startswith("possession-acts") else (22, 45, -127, -108)
         if (not isinstance(c, list) or len(c) != 2 or
                 not (lat_lo <= c[0] <= lat_hi) or not (lon_lo <= c[1] <= lon_hi)):
             # 22°N reaches Cabo San Lucas (Cochrane's 1822 Baja raids are registered)
