@@ -2484,7 +2484,7 @@
    "layer": "l1811",
    "color": "#3b7dd8",
    "path_confidence": "interpretive",
-   "summary": "Fr. Ramón Abella, with Fr. Buenaventura Fortuni and Sergeant José Sánchez in military command, took several boats from San Francisco through Carquinez into the Delta, wandered the tule channels south to the Old River country near the later Tracy, then turned north into the Sacramento below Rio Vista before going home. Cook says the party was lost for days at a time and that only spots, not the course, can be identified.",
+   "summary": "Fr. Ramón Abella, with Fr. Buenaventura Fortuni and Sergeant José Sánchez, who Bancroft says seems to have commanded, took several boats from San Francisco through Carquinez into the Delta, wandered the tule channels south to the Old River country near the later Tracy, then turned north into the Sacramento below Rio Vista before going home. Cook says Abella 'substantially admits that he was lost for days at a time', and that the party touched only 'at spots which can be identified'.",
    "sources": [
     {
      "citation": "Abella, Diario de un registro de los ríos grandes, 15–31 Oct. 1811, MS copy in the hand of Gervasio Argüello (Bancroft Library); trans. in Cook, Colonial Expeditions to the Interior of California: Central Valley, 1800–1820 (UC Anthropological Records 16:6, 1960), ch. V, with notes 17–54.",
@@ -4040,7 +4040,7 @@
    "layer": "l1817",
    "color": "#17a2a2",
    "path_confidence": "interpretive",
-   "summary": "Two launches, the presidio's San Rafael, called la fina, under Lieutenant Luis Argüello, and Mission San José's San José, called la pescadora, with Frs. Narciso Durán and Ramón Abella, went up the Sacramento to about the later Freeport, cut a cross on an oak, came down, and returned through the Mokelumne sloughs and the San Joaquin. Cook calls it the last purely exploratory effort in the Delta.",
+   "summary": "Two launches, the San Rafael or La Fina with Lieutenant Luis Argüello, commandant of the presidio, and the San José or La Pescadora with Frs. Narciso Durán and Ramón Abella, went up the Sacramento to about the later Freeport, cut a cross on an oak, came down, and returned through the Mokelumne sloughs and the San Joaquin. Cook calls it the last purely exploratory effort in the Delta.",
    "sources": [
     {
      "citation": "Durán, Diario de la expedición de reconocimiento hecha en el mes de Mayo de 1817, autograph MS, Bancroft Library (Cowan Collection); ed. Charles E. Chapman, Expedition on the Sacramento and San Joaquin Rivers in 1817 (Publications of the Academy of Pacific Coast History 2:5, 1911), Spanish and English.",
@@ -27662,7 +27662,7 @@
    "layer": "russia-ventures",
    "color": "#6d3fa0",
    "path_confidence": "interpretive",
-   "summary": "On his second Russian voyage round the world, Otto von Kotzebue set out from San Francisco on 18 November 1824 with a barcasse and a shallop, the presidio's pilot Marco and a soldier, in company with the Aleut bidarkas, to examine the rivers that enter the bay. Twenty-three miles from the river mouth he reached the confluence, chose the river 'which flows from the north, and is called Sacramento', and went up it until the current and a north wind stopped him at 38° 27′ by his reckoning. The Indians of the mission told him the Sacramento rose in a great lake; he guessed that the Slavianka, the river by Ross, might be an arm of it.",
+   "summary": "On his voyage round the world of 1823 to 1826, Otto von Kotzebue set out from San Francisco on 18 November 1824 with a barcasse and a shallop, the Indian pilot Marco and a soldier from the presidio, in company with the Aleutian flotilla, to examine the nearby rivers. Twenty-three miles from the river mouth he reached the confluence, chose the river 'which flows from the north, and is called Sacramento', and went up it until the current and a north wind stopped him at 38° 27′ by his reckoning. The Indians of the mission told him the Sacramento rose in a great lake; he guessed that the Slavianka, the river by Ross, might be an arm of it.",
    "sources": [
     {
      "citation": "Otto von Kotzebue, A New Voyage Round the World, in the Years 1823, 24, 25, and 26, vol. II (London, 1830), 136–146.",
@@ -88414,7 +88414,7 @@
    "led_by": "Fr. Ramón Abella",
    "people": [
     "Fr. Buenaventura Fortuni",
-    "Sergeant José Sánchez, in military command"
+    "Sergeant José Sánchez, who Bancroft says seems to have commanded the expedition"
    ],
    "known_sources": [
     {
@@ -88586,9 +88586,9 @@
   "kotzebue-1824": {
    "title": "Kotzebue up the Sacramento by boat",
    "dates": "from 18 November 1824",
-   "led_by": "Captain Otto von Kotzebue, on his second Russian voyage round the world",
+   "led_by": "Captain Otto von Kotzebue, on his voyage round the world of 1823 to 1826",
    "people": [
-    "the presidio's pilot, Marco, and a soldier",
+    "the Indian pilot Marco, and a soldier from the presidio",
     "Aleut hunters in their bidarkas"
    ],
    "known_sources": [
