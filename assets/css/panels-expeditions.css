@@ -1,0 +1,101 @@
+/* Spanish Expeditions in California map only (maps/northern-expeditions.html): loaded after panels.css. Kept apart so the other panels maps are unchanged. */
+
+/* northern-expeditions draft: expedition names on lines, hover names on pins, the expedition key (additive) */
+.route-name-label { background: rgba(255,255,255,.82); border: none; box-shadow: none; font-size: .72rem; font-weight: 700; padding: 0 4px; border-radius: 3px; white-space: nowrap; }
+.route-name-label::before { display: none; }
+.rlabels-off .route-name-label { display: none; }
+.pin-tip { font-size: .76rem; max-width: 260px; white-space: normal; line-height: 1.3; }
+.line-key { max-height: 46vh; overflow-y: auto; }
+.line-key .lrow { display: flex; align-items: center; gap: 6px; margin: 1px 0; font-size: .74rem; }
+.line-key .lrow svg { flex: none; }
+.line-key.closed .krows { display: none; }
+.pin-tip .tip-sub { color: #6b6257; font-size: .7rem; }
+
+/* northern-expeditions draft, 2026-12-30: labels for pins off their line; follow-one-line key */
+.orphan-label { background: rgba(255,255,255,0.95); border: 1px solid #cdbfa6; border-radius: 3px; padding: 2px 6px;
+  font: 600 11px/1.3 system-ui, -apple-system, sans-serif; color: #3a3328; box-shadow: 0 1px 2px rgba(0,0,0,.15); white-space: nowrap; }
+.line-key .lrow { cursor: pointer; border-radius: 3px; padding: 0 3px; }
+.line-key .lrow:hover { background: #efe8da; }
+.line-key .lrow.active { background: #e6dcc6; font-weight: 700; }
+.line-key .khint { font-size: 11px; color: #7a6a55; font-style: italic; margin: 0 0 4px; }
+
+/* expedition card + smooth focus (northern-expeditions draft, 2026-12-30) */
+.leaflet-pane path.xfade { transition: stroke-opacity .2s ease, fill-opacity .2s ease; }
+.leaflet-marker-icon { transition: opacity .2s ease; }
+.leaflet-tooltip.orphan-label, .leaflet-tooltip.route-name-label { transition: opacity .2s ease; }
+.xp-panel { position: absolute; top: 10px; right: 10px; bottom: 10px; width: 360px; max-width: calc(100% - 20px); z-index: 1001;
+  overflow-y: auto; background: #fffdf8; border: 1px solid #d8ccb4; border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,.18);
+  padding: 14px 16px 18px; font: 13px/1.45 system-ui, -apple-system, sans-serif; color: #2f2a22; }
+.xp-panel[hidden] { display: none; }
+.xp-close { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 22px; line-height: 1; color: #7a6a55; cursor: pointer; }
+.xp-head { border-left: 6px solid #999; padding-left: 10px; margin: 0 22px 10px 0; }
+.xp-head h3 { margin: 0; font: 600 17px/1.25 Georgia, serif; }
+.xp-dates { margin: 3px 0 0; color: #6b5c45; font-weight: 600; }
+.xp-panel h4 { margin: 14px 0 5px; font: 700 11px/1.2 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #7a6a55; }
+.xp-desc { margin: 0; }
+.xp-people { margin: 0; padding-left: 18px; }
+.xp-party, .xp-note { margin: 4px 0; color: #6b5c45; font-size: 12px; }
+.xp-stops { margin: 0; padding-left: 20px; }
+.xp-stops li { cursor: pointer; padding: 1px 0; }
+.xp-stops li:hover { background: #f1eadb; }
+.xp-d { color: #6b5c45; font-weight: 600; }
+.xp-panel .source { margin: 4px 0; font-size: 12px; }
+@media (max-width: 640px) { .xp-panel { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; max-height: 58%; } }
+.xp-segs { margin: 0; padding-left: 20px; font-size: 12px; }
+.xp-segs li { margin: 3px 0; }
+.xp-segs li.inf { color: #5a4a36; }
+.xp-ev { color: #7a6a55; }
+.xp-inf { color: #8a3b2a; font-style: italic; }
+.line-key .lrow-note { font-size: 11px; color: #6b5c45; border-top: 1px solid #e3d9c4; margin-top: 4px; padding-top: 4px; }
+/* stops and camps by zoom; guesses; how-sure box (2026-12-31) */
+#map.stops-off .xstop, #map.camps-off .xcamp { display: none; }
+.guess-pin span { display: block; width: 100%; height: 100%; box-sizing: border-box; border: 1.5px solid; border-radius: 50%; background: #fff;
+  font: 700 10px/1 system-ui, sans-serif; text-align: center; padding-top: 1px; }
+.guess-pin.xcamp span { font-size: 8px; border-width: 1.5px; }
+.popup .sure { margin: 6px 0 4px; padding: 5px 7px; border-left: 3px solid #b9a888; background: #faf6ee; font-size: .8rem; line-height: 1.35; }
+.popup .sure-conjectural { border-left-color: #c0603f; }
+.popup .sure-exact, .popup .sure-place { border-left-color: #6b8f5a; }
+
+/* bibliography panel (northern-expeditions draft) */
+.bib-box { max-width: 780px; max-height: 76vh; overflow: auto; text-align: left; }
+.bib-box h3 { margin: 0 0 .4em; font-size: 1.1em; }
+.bib-box h4 { margin: 1em 0 .3em; font-size: .78em; text-transform: uppercase; letter-spacing: .07em; color: #6b6257; }
+.bib-box ul { padding-left: 1.1em; margin: 0; }
+.bib-box li { margin: .3em 0; font-size: .9em; line-height: 1.4; }
+.bib-box .bib-use { color: #6b6257; }
+
+/* the bibliography button sits to the left of 'Cite this map' (both are absolutely placed in .map-head) */
+.map-head #bib-btn { right: 150px; }
+@media (max-width: 640px) { .map-head #bib-btn { right: auto; left: 14px; top: auto; bottom: 8px; } }
+
+/* nation emblem on the expedition card (northern-expeditions draft) */
+.xp-head .xp-emblem { float: right; max-width: 64px; max-height: 78px; margin: 0 0 6px 10px; }
+.xp-emblem-credit { font-size: .72em; color: #8a7f70; margin: .8em 0 0; line-height: 1.35; }
+
+.popup .pop-emblem { float: right; width: 54px; margin: 2px 0 6px 10px; }
+
+/* the master switch for the non-Spanish layers */
+label.master-switch { display: block; padding: 4px 0 6px; margin-bottom: 4px; border-bottom: 1px solid #e3d9c8; }
+
+/* the nation-grouped expedition key (northern-expeditions draft) */
+.nat-key { width: 232px; max-height: 58vh; overflow-y: auto; }
+.nat-key .khint { font-size: .68rem; color: #8a7f70; margin: 0 0 4px; line-height: 1.3; }
+.nat-key label.knat { display: flex; align-items: center; gap: 6px; margin: 7px 0 2px; padding-top: 5px; border-top: 1px solid #e6dccb; font: 600 .76rem/1.2 Georgia, serif; color: #3b2f22; cursor: pointer; }
+.nat-key label.knat:first-of-type { border-top: none; padding-top: 0; }
+.nat-key label.knat img { height: 18px; width: auto; max-width: 26px; }
+.nat-key label.knat input { margin: 0; }
+.nat-key .ksub { font-size: .64rem; letter-spacing: .06em; text-transform: uppercase; color: #8a7f70; margin: 3px 0 1px 20px; }
+.nat-key .lrow { font-size: .72rem; margin: 0 0 0 20px; line-height: 1.25; cursor: pointer; }
+.nat-key .knote { font-size: .68rem; color: #8a7f70; margin: 0 0 2px 20px; }
+.nat-key .lrow-note { font-size: .68rem; margin-top: 6px; }
+
+.nat-key .kgrp { border-top: 1px solid #e6dccb; padding: 4px 0 2px; }
+.nat-key .kgrp:first-of-type { border-top: none; }
+.nat-key .knat { display: flex; align-items: center; gap: 6px; font: 600 .76rem/1.2 Georgia, serif; color: #3b2f22; }
+.nat-key .knat img { height: 18px; width: auto; max-width: 26px; }
+.nat-key .knat input { margin: 0; cursor: pointer; }
+.nat-key .kname { cursor: pointer; flex: 1; }
+.nat-key .kcount { font: 400 .66rem system-ui, sans-serif; color: #8a7f70; }
+.nat-key .kexp { float: right; color: #8a7f70; font-size: .7rem; }
+.nat-key .kgrp:not(.open) .kgrows { display: none; }
+.nat-key .kgrows { padding: 2px 0 2px; }

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spanish Expeditions in California, 1542 to 1823 · Atlas of Alta California</title>
+<meta name="description" content="The main Spanish overland expeditions in California, the boats on the rivers, and where the ships landed, 1542 to 1823, with diary citations and Archives of California record anchors.">
+<meta property="og:title" content="Spanish Expeditions in California, 1542 to 1823">
+<meta property="og:site_name" content="Atlas of Alta California">
+<meta property="og:description" content="The main Spanish overland expeditions in California, the boats on the rivers, and where the ships landed, 1542 to 1823, with diary citations and Archives of California record anchors.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/panels.css?v=4">
+<link rel="stylesheet" href="../assets/css/panels-expeditions.css?v=1">
+<link rel="canonical" href="https://maps.archivesofcalifornia.com/maps/northern-expeditions.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Spanish Expeditions in California, 1542 to 1823", "description": "The main Spanish overland expeditions in California, the boats on the rivers, and where the ships landed, 1542 to 1823, with diary citations and Archives of California record anchors.", "url": "https://maps.archivesofcalifornia.com/maps/northern-expeditions.html", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Person", "@id": "https://aodhancoyne.com/#person", "name": "Aodhan Coyne", "url": "https://aodhancoyne.com/", "sameAs": "https://orcid.org/0009-0002-8630-3768"}, "publisher": {"@type": "Person", "@id": "https://aodhancoyne.com/#person", "name": "Aodhan Coyne", "url": "https://aodhancoyne.com/", "sameAs": "https://orcid.org/0009-0002-8630-3768"}, "isPartOf": "https://maps.archivesofcalifornia.com/", "isBasedOn": "https://archivesofcalifornia.com/", "inLanguage": "en", "temporalCoverage": "1542/1846", "spatialCoverage": {"@type": "Place", "name": "California"}, "abstract": "The main Spanish expeditions in California from 1769 to 1823, overland from San Diego and the Colorado, into the great valley and north of San Francisco Bay, with the boats that went up the rivers; and, from 1542 on, the places where ships landed, marked by the acts of possession and by the other recorded landings, Spanish and Russian. Each line joins points the diaries fix. Between them it takes the easiest walking line over the ground, a least-cost path on modern elevation data (Tobler's hiking function), and runs straight only where no ridge or canyon lies between; Anza's road of 1775 and 1776 follows the National Park Service's historic corridor for the Anza trail. A line with a white centre is a boat. Hollow pins are placements the sources do not fix. The stops and text of the San Francisco Bay and Zalvidea and Moraga routes, and the acts of possession, come unchanged from their own maps; the lines of those routes are redrawn here by the same rule. Courses on the rivers and sloughs follow today's channels, traced from OpenStreetMap (© OpenStreetMap contributors, ODbL); the Delta has been leveed and cut since, so they are close approximations of the channels the boats used, not records of them. Where several expeditions used the same road or river they are drawn side by side, like lines on a transit map.", "variableMeasured": "31 route courses and 242 stops, each cited to its source"}</script>
+</head>
+<body class="map-page panels-page" data-panel="northern">
+<header class="site-header">
+  <a class="brand" href="../index.html">Atlas of Alta California</a>
+  <nav aria-label="Site">
+    <a href="../index.html">Maps</a>
+    <a href="../gallery/index.html">Gallery</a>
+    <a href="../index.html#about">About</a>
+    <a href="../sources.html">Sources</a>
+    <a href="../index.html#data">Data</a>
+  </nav>
+</header>
+<div class="map-head">
+  <h1 id="map-title">Spanish Expeditions in California, 1542 to 1823</h1>
+  <p class="subtitle">The overland expeditions, the boats on the rivers, and where the ships landed; every course a reconstruction, every anchor labeled.</p>
+</div>
+<details class="headfold">
+<summary><span class="arr">▸</span> Map notes, layers &amp; baylands <span id="feat-count-mirror" class="fcmirror"></span></summary>
+<div class="panel-note" id="panel-note"></div>
+<div class="base-controls">
+  <label><input type="checkbox" id="baylands-toggle" checked> Pre-1850 baylands (SFEI, ca. 1800)</label>
+  <label>opacity <input type="range" id="baylands-opacity" min="0" max="100" value="80" style="vertical-align:middle"></label>
+  <span id="feat-count"></span>
+</div>
+<div class="layer-boxes" id="layer-boxes"></div>
+</details>
+<script>
+(function(){var d=document.querySelector('.headfold');
+ d.addEventListener('toggle',function(){d.querySelector('.arr').textContent=d.open?'\u25be':'\u25b8';});
+ // mirror the feature count onto the folded bar
+ var mo=new MutationObserver(function(){var c=document.getElementById('feat-count').textContent;
+   document.getElementById('feat-count-mirror').textContent=c?('\u00b7 '+c):'';});
+ mo.observe(document.getElementById('feat-count'),{childList:true,characterData:true,subtree:true});
+})();
+</script>
+<div id="map" role="application" aria-label="Interactive historical map"></div>
+<p class="baylands-credit">Historical baylands drawn live from the State of California (CDFW BIOS ds3201) public map service: the San Francisco Estuary Institute’s historical ecology compilation of habitats at European contact, traced largely from 1850s U.S. Coast Survey T-sheets. © SFEI; served by CDFW; not redistributed by this site. Coverage is the San Francisco Estuary.</p>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="../assets/js/panels-engine-expeditions.js?v=1"></script>
+</body>
+</html>
